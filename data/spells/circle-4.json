@@ -42,7 +42,7 @@
     "level": 4,
     "school": "Abjuração",
     "casting_time": "1 ação",
-    "range": "9,1 m",
+    "range": "Pessoal (aura de 9,1 m)",
     "components": [
       "V"
     ],
@@ -76,7 +76,7 @@
     "level": 4,
     "school": "Abjuração",
     "casting_time": "1 ação",
-    "range": "9,1 m",
+    "range": "Pessoal (aura de 9,1 m)",
     "components": [
       "V"
     ],
@@ -375,14 +375,14 @@
     "concentration": true,
     "ritual": false,
     "summary": "Manipula uma grande massa de água por meio de quatro efeitos diferentes.",
-    "description": "Você controla água livre em um cubo de até 30 m por lado e escolhe um efeito: elevar o nível e provocar inundação; abrir uma passagem em uma massa de água; redirecionar o fluxo de um curso de água; ou criar um redemoinho que puxa criaturas e pode causar dano contundente. Enquanto a magia durar, pode usar uma ação para repetir ou trocar o efeito.",
+    "description": "Você controla água livre em um cubo de até 30 m por lado e escolhe um efeito: elevar o nível da água e inundar margens; abrir uma vala na água; redirecionar o fluxo; ou criar um redemoinho. No redemoinho, criaturas e objetos na água a até 7,6 m são puxados 3 m em direção ao vórtice. Uma criatura que entre nele pela primeira vez no turno ou comece o turno nele faz um teste de Força; na falha, sofre 2d8 de dano contundente e fica presa, enquanto no sucesso sofre metade e não fica presa. Como ação, você pode repetir ou trocar o efeito.",
     "effect_summary": "",
     "saving_throw": "Força",
     "attack_type": null,
     "damage": {
       "formula": "2d8",
       "type": "contundente",
-      "application": "Criaturas atingidas pelo redemoinho; teste de Força conforme o efeito."
+      "application": "Criatura que entra no vórtice pela primeira vez no turno ou começa o turno nele; na falha no teste de Força sofre 2d8 e fica presa, no sucesso sofre metade e não fica presa."
     },
     "healing": null,
     "conditions": [],
@@ -999,7 +999,7 @@
     "concentration": true,
     "ritual": false,
     "summary": "Assume uma forma primal ou de grande árvore para receber poderes naturais.",
-    "description": "Como ação bônus, transforme-se em uma das formas. Na forma de Fera Primal, seu deslocamento aumenta 3 m, você recebe visão no escuro de 36,6 m, tem vantagem em ataques baseados em Força e causa 1d6 de dano de força adicional em ataques corpo a corpo com arma. Na forma de Grande Árvore, recebe 10 pontos de vida temporários, vantagem em testes de Constituição e impõe desvantagem nos testes de resistência de inimigos a até 4,5 m contra suas magias.",
+    "description": "Como ação bônus, transforme-se em uma das formas. Na forma de Fera Primal, seu deslocamento aumenta 3 m, você recebe visão no escuro de 36,6 m, tem vantagem em ataques baseados em Força e causa 1d6 de dano de força adicional em ataques corpo a corpo com arma. Na forma de Grande Árvore, recebe 10 pontos de vida temporários, tem vantagem em testes de resistência de Constituição e em jogadas de ataque baseadas em Destreza e Sabedoria. Enquanto estiver no chão, o terreno a até 4,5 m de você é terreno difícil para seus inimigos.",
     "effect_summary": "",
     "saving_throw": null,
     "attack_type": null,
