@@ -2,6 +2,6 @@
   {
     "id": "caido",
     "name": "Caído",
-    "summary": "A criatura fica no chão. Seus ataques corpo a corpo contra ela têm vantagem se o atacante estiver a até 1,5 m; ataques à distância contra ela têm desvantagem. A criatura tem desvantagem nas próprias jogadas de ataque. Para se levantar, gasta metade do deslocamento."
+    "summary": "A criatura fica no chão. Jogadas de ataque contra ela têm vantagem se o atacante estiver a até 1,5 m; caso contrário, têm desvantagem. A criatura tem desvantagem nas próprias jogadas de ataque. Para se levantar, gasta metade do deslocamento."
   }
 ]
