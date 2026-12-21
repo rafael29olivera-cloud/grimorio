@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111827">
+  <meta name="description" content="Grimório de magias de D&D 5ª edição. Pesquise por magia, classe, subclasse, círculo e fonte.">
+  <title>Grimório — D&D 5ª edição</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Marcellus&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="./" aria-label="Página inicial do Grimório">
+      <span class="brand-mark" aria-hidden="true">✦</span>
+      <span class="brand-copy">
+        <strong>GRIMÓRIO</strong>
+        <small>D&amp;D · 5ª edição</small>
+      </span>
+    </a>
+    <span class="edition-tag">REFERÊNCIA 2014</span>
+  </header>
+
+  <main class="page-shell">
+    <section id="library-view" class="library-view">
+      <div class="intro">
+        <p class="eyebrow">BIBLIOTECA DE MAGIAS</p>
+        <h1>Encontre uma magia.</h1>
+        <p class="intro-copy">Pesquise pelo nome ou filtre por classe, subclasse, círculo e livro.</p>
+      </div>
+
+      <section class="filter-panel" aria-label="Pesquisa e filtros">
+        <label class="search-box" for="spell-search">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+          <input id="spell-search" type="search" placeholder="Pesquisar pelo nome da magia..." autocomplete="off">
+          <kbd>/</kbd>
+        </label>
+
+        <div class="filters-grid">
+          <label class="filter-field">
+            <span>Classe</span>
+            <select id="class-filter">
+              <option value="">Todas as classes</option>
+            </select>
+          </label>
+          <label class="filter-field">
+            <span>Subclasse</span>
+            <select id="subclass-filter" disabled>
+              <option value="">Escolha uma classe primeiro</option>
+            </select>
+          </label>
+          <label class="filter-field">
+            <span>Círculo</span>
+            <select id="level-filter">
+              <option value="">Todos os círculos</option>
+              <option value="0">Truques · 0º</option>
+              <option value="1">1º círculo</option>
+              <option value="2">2º círculo</option>
+              <option value="3">3º círculo</option>
+              <option value="4">4º círculo</option>
+              <option value="5">5º círculo</option>
+              <option value="6">6º círculo</option>
+              <option value="7">7º círculo</option>
+              <option value="8">8º círculo</option>
+              <option value="9">9º círculo</option>
+            </select>
+          </label>
+          <label class="filter-field">
+            <span>Livro / fonte</span>
+            <select id="source-filter">
+              <option value="">Todas as fontes</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="filter-footer">
+          <p id="result-count" class="result-count" aria-live="polite">Preparando o catálogo...</p>
+          <button id="clear-filters" class="text-button" type="button">Limpar filtros</button>
+        </div>
+      </section>
+
+      <section id="results-region" class="results-region" aria-label="Resultados da pesquisa">
+        <div id="spell-results"></div>
+      </section>
+
+      <aside class="library-note">
+        <span class="note-icon" aria-hidden="true">✧</span>
+        <p>O catálogo será preenchido e conferido por etapas, começando pelos truques. Nenhuma magia foi cadastrada nesta fase de estruturação.</p>
+      </aside>
+    </section>
+
+    <section id="detail-view" class="detail-view" hidden aria-live="polite">
+      <button id="back-to-library" class="back-button" type="button">
+        <span aria-hidden="true">←</span> Voltar à pesquisa
+      </button>
+      <div id="spell-detail-content"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>GRIMÓRIO</span>
+    <span>Projeto independente · D&amp;D 5e (2014)</span>
+  </footer>
+</body>
+</html>
