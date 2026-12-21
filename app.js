@@ -125,7 +125,8 @@
     return rows.some(function (row) {
       if (classId && row.class_id !== classId) return false;
       if (row.subclass_id) return Boolean(subclassId && row.subclass_id === subclassId);
-      return row.type !== "special_access";
+      if (row.type === "special_access") return Boolean(subclassId);
+      return true;
     });
   }
 
@@ -153,7 +154,8 @@
     const visible = rows.filter(function (row) {
       if (classId && row.class_id !== classId) return false;
       if (row.subclass_id) return Boolean(subclassId && row.subclass_id === subclassId);
-      return row.type !== "special_access";
+      if (row.type === "special_access") return Boolean(subclassId);
+      return true;
     });
     const labels = [];
     visible.forEach(function (row) {
