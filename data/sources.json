@@ -88,5 +88,29 @@
     "name": "Strixhaven: A Curriculum of Chaos (2021)",
     "original_title": "Strixhaven: A Curriculum of Chaos",
     "year": 2021
+  },
+  {
+    "id": "lost-lab-2019",
+    "name": "Lost Laboratory of Kwalish (2019)",
+    "original_title": "Lost Laboratory of Kwalish",
+    "year": 2019
+  },
+  {
+    "id": "spelljammer-2022",
+    "name": "Spelljammer: Adventures in Space (2022)",
+    "original_title": "Spelljammer: Adventures in Space",
+    "year": 2022
+  },
+  {
+    "id": "planescape-2023",
+    "name": "Planescape: Adventures in the Multiverse (2023)",
+    "original_title": "Planescape: Adventures in the Multiverse",
+    "year": 2023
+  },
+  {
+    "id": "book-many-things-2023",
+    "name": "The Book of Many Things (2023)",
+    "original_title": "The Book of Many Things",
+    "year": 2023
   }
 ]
