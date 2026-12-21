@@ -16361,7 +16361,7 @@
     "type": "always_prepared",
     "subclass_id": "wildfire",
     "feature_name": "Magias do Círculo do Fogo Selvagem",
-    "minimum_level": 5,
+    "minimum_level": 9,
     "source_id": "tasha-2020",
     "note": "Sempre preparadas; não contam no limite de magias preparadas."
   },
