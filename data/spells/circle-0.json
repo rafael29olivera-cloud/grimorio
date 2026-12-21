@@ -758,8 +758,8 @@
     "concentration": false,
     "ritual": false,
     "summary": "Encanta até três pedrinhas para serem arremessadas como projéteis mágicos.",
-    "description": "Toque de uma a três pedrinhas e imbua-as com magia. Você ou outra criatura pode arremessar uma delas ou lançá-la com uma funda, fazendo um ataque mágico à distância. Um arremesso manual tem alcance de 18 m. Em um acerto, causa 1d6 + seu modificador do atributo de conjuração de dano de concussão. Se outra pessoa fizer o ataque, ela usa seu bônus de ataque mágico. A magia termina em cada pedra depois que ela é usada, acerte ou erre.",
-    "effect_summary": "Até três pedras podem ser preparadas por conjuração. Conjurar novamente encerra o encantamento das pedras restantes.",
+    "description": "Toque de uma a três pedrinhas e as imbua com magia. Você ou outra criatura pode fazer um ataque mágico à distância com uma pedra, arremessando-a ou usando uma funda. Arremessada com a mão, a pedra alcança até 18 m. Em um acerto, causa 1d6 + seu modificador de atributo de conjuração de dano de concussão. Se outra criatura fizer o ataque, ela usa o seu modificador de atributo de conjuração no lugar do próprio para a jogada de ataque. A magia termina na pedra depois do ataque, acertando ou errando. Se conjurar a magia novamente, as pedras ainda encantadas pela conjuração anterior perdem o efeito.",
+    "effect_summary": "O ataque é uma jogada de ataque mágico à distância. Quando outro personagem usa a pedra, ele utiliza o modificador de conjuração do personagem que criou as pedras; o dano também soma esse modificador.",
     "saving_throw": null,
     "attack_type": "Ataque mágico à distância",
     "damage": {
@@ -939,8 +939,8 @@
     "concentration": false,
     "ritual": false,
     "summary": "Move terra solta ou altera a aparência de um pequeno trecho de solo.",
-    "description": "Escolha uma área de terra solta que caiba em um cubo de 1,5 m. Você pode escavá-la e depositá-la em outro ponto a até 1,5 m, moldar cores ou formas simples na terra ou torná-la terreno difícil/normal. Alterações de aparência e terreno duram até 1 hora. O movimento da terra não tem força suficiente para causar dano.",
-    "effect_summary": "Não move pedra sólida nem terra usada ou vestida por criaturas. Até dois efeitos não instantâneos podem permanecer ativos; você pode encerrá-los com uma ação.",
+    "description": "Escolha uma área de terra solta que caiba em um cubo de 1,5 m. Você pode deslocar essa terra para outro ponto a até 1,5 m, criar formas ou padrões simples na terra ou na pedra, ou alterar o terreno de terra solta, tornando-o terreno difícil ou normal. As mudanças de cor, forma e terreno duram até 1 hora; o deslocamento da terra ocorre instantaneamente.",
+    "effect_summary": "A magia não move pedra sólida nem terra que esteja sendo carregada ou usada por uma criatura. Os efeitos não instantâneos podem permanecer ativos em até duas áreas ao mesmo tempo; você pode encerrar um deles com uma ação.",
     "saving_throw": null,
     "attack_type": null,
     "damage": null,
@@ -1013,8 +1013,8 @@
     "concentration": false,
     "ritual": false,
     "summary": "Executa pequenos truques mágicos e efeitos sensoriais de utilidade.",
-    "description": "A magia pode criar um efeito sensorial inofensivo, acender ou apagar uma chama pequena, limpar ou sujar um objeto, aquecer ou resfriar material inanimado, produzir um sabor ou aroma, criar um símbolo ou marca simples ou formar um pequeno objeto/ilusão na mão. Efeitos não instantâneos duram até 1 hora; você pode manter até três deles ativos simultaneamente.",
-    "effect_summary": "São efeitos menores, incapazes de causar dano ou produzir objetos de valor significativo. Se conjurar mais efeitos persistentes, os mais antigos podem terminar.",
+    "description": "Produz um pequeno efeito mágico à sua escolha: cria um sinal sensorial inofensivo; acende ou apaga uma vela, tocha ou pequena fogueira; limpa ou suja um objeto de até 0,03 m³; aquece, resfria ou dá sabor a material inanimado por até 1 hora; cria uma marca ou símbolo simples por até 1 hora; ou forma um pequeno objeto não mágico ou uma imagem ilusória que caiba na sua mão e desapareça ao fim da duração. Você pode manter até três efeitos não instantâneos ativos ao mesmo tempo.",
+    "effect_summary": "São truques menores: não causam dano, não criam objetos valiosos e não substituem ferramentas ou outras magias.",
     "saving_throw": null,
     "attack_type": null,
     "damage": null,
@@ -1247,7 +1247,7 @@
       "type": "necrótico"
     },
     "conditions": [
-      "prone"
+      "caido"
     ],
     "upcast": null,
     "scaling": "O dano aumenta para 2d4 no 5º nível, 3d4 no 11º e 4d4 no 17º.",
