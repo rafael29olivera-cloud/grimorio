@@ -61,10 +61,12 @@
         "enum": [
           "V",
           "S",
-          "M"
+          "M",
+          "R"
         ]
       },
-      "uniqueItems": true
+      "uniqueItems": true,
+      "description": "V = verbal, S = somático, M = material, R = componente de royalties específico de algumas magias de cenário."
     },
     "material_components": {
       "type": [
