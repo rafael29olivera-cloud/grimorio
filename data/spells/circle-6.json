@@ -1593,7 +1593,9 @@
       "application": "Cada ataque com arma que acertar durante a transformação."
     },
     "healing": null,
-    "conditions": [],
+    "conditions": [
+      "exhaustion"
+    ],
     "upcast": null,
     "scaling": null,
     "source_id": "xanathar-2017",
