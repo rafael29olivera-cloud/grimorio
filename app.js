@@ -293,6 +293,7 @@
       '</p><div class="detail-badges">' + badges + '</div></div>' +
       '<div class="detail-grid">' + stats + "</div>";
 
+    html += section("Componente material", spell.material_components);
     html += section("Resumo", spell.summary);
     html += section("Descrição e funcionamento", spell.description);
     html += section("Efeitos e limitações", spell.effect_summary);
