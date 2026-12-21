@@ -66,6 +66,7 @@
       always_prepared: "Sempre preparada",
       additional_known: "Magia adicional conhecida/preparada",
       subclass_choice: "Opção de característica de subclasse",
+      subclass_option: "Opção especial da subclasse",
       special_access: "Acesso especial"
     };
     return labels[type] || "Acesso";
