@@ -786,7 +786,7 @@
     "summary": "Inscreve runa explosiva ou armazena magia para ativar sob condição.",
     "description": "Inscreva glifo em superfície ou objeto fechado. Escolha gatilho. Runa explosiva causa 5d8 de ácido, frio, fogo, elétrico ou trovejante em esfera de 6 m; ou armazene magia preparada até 3º círculo que afete uma criatura ou área. Se o objeto for movido mais de 3 m, o glifo se rompe.",
     "effect_summary": "+1d8 na explosão por nível acima do 3º; pode armazenar magia de círculo igual ao espaço.",
-    "saving_throw": null,
+    "saving_throw": "Destreza",
     "attack_type": null,
     "damage": {
       "formula": "5d8",
