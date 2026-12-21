@@ -175,7 +175,8 @@
     "scaling": null,
     "source_id": "elemental-evil-2015",
     "source_ids": [
-      "elemental-evil-2015"
+      "elemental-evil-2015",
+      "xanathar-2017"
     ],
     "tags": [
       "utilidade",
@@ -214,7 +215,8 @@
     "scaling": "O dano aumenta para 2d8 no 5º nível, 3d8 no 11º e 4d8 no 17º.",
     "source_id": "elemental-evil-2015",
     "source_ids": [
-      "elemental-evil-2015"
+      "elemental-evil-2015",
+      "xanathar-2017"
     ],
     "tags": [
       "dano",
@@ -470,7 +472,8 @@
     "scaling": "O dano aumenta para 2d6 no 5º nível, 3d6 no 11º e 4d6 no 17º.",
     "source_id": "elemental-evil-2015",
     "source_ids": [
-      "elemental-evil-2015"
+      "elemental-evil-2015",
+      "xanathar-2017"
     ],
     "tags": [
       "dano",
@@ -581,7 +584,8 @@
     "scaling": null,
     "source_id": "elemental-evil-2015",
     "source_ids": [
-      "elemental-evil-2015"
+      "elemental-evil-2015",
+      "xanathar-2017"
     ],
     "tags": [
       "controle",
@@ -767,7 +771,8 @@
     "scaling": null,
     "source_id": "elemental-evil-2015",
     "source_ids": [
-      "elemental-evil-2015"
+      "elemental-evil-2015",
+      "xanathar-2017"
     ],
     "tags": [
       "dano",
@@ -944,7 +949,8 @@
     "scaling": null,
     "source_id": "elemental-evil-2015",
     "source_ids": [
-      "elemental-evil-2015"
+      "elemental-evil-2015",
+      "xanathar-2017"
     ],
     "tags": [
       "utilidade",
@@ -1283,7 +1289,8 @@
     "scaling": null,
     "source_id": "elemental-evil-2015",
     "source_ids": [
-      "elemental-evil-2015"
+      "elemental-evil-2015",
+      "xanathar-2017"
     ],
     "tags": [
       "utilidade",
@@ -1549,7 +1556,8 @@
     "scaling": "O dano aumenta para 2d6 no 5º nível, 3d6 no 11º e 4d6 no 17º.",
     "source_id": "elemental-evil-2015",
     "source_ids": [
-      "elemental-evil-2015"
+      "elemental-evil-2015",
+      "xanathar-2017"
     ],
     "tags": [
       "dano",
