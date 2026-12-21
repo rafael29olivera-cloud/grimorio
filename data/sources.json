@@ -6,16 +6,22 @@
     "year": 2014
   },
   {
-    "id": "dmg-2014",
-    "name": "Guia do Mestre (2014)",
-    "original_title": "Dungeon Master's Guide",
-    "year": 2014
-  },
-  {
     "id": "scag-2015",
     "name": "Guia de Aventureiros da Costa da Espada (2015)",
     "original_title": "Sword Coast Adventurer's Guide",
     "year": 2015
+  },
+  {
+    "id": "elemental-evil-2015",
+    "name": "Elemental Evil Player's Companion (2015)",
+    "original_title": "Elemental Evil Player's Companion",
+    "year": 2015
+  },
+  {
+    "id": "guildmasters-ravnica-2018",
+    "name": "Guildmasters' Guide to Ravnica (2018)",
+    "original_title": "Guildmasters' Guide to Ravnica",
+    "year": 2018
   },
   {
     "id": "xanathar-2017",
@@ -42,6 +48,12 @@
     "year": 2020
   },
   {
+    "id": "dmg-2014",
+    "name": "Guia do Mestre (2014)",
+    "original_title": "Dungeon Master's Guide",
+    "year": 2014
+  },
+  {
     "id": "van-richten-2021",
     "name": "Van Richten's Guide to Ravenloft (2021)",
     "original_title": "Van Richten's Guide to Ravenloft",
@@ -58,17 +70,5 @@
     "name": "Bigby's Glory of the Giants (2023)",
     "original_title": "Bigby's Glory of the Giants",
     "year": 2023
-  },
-  {
-    "id": "ee-player-companion-2015",
-    "name": "Elemental Evil Player's Companion (2015)",
-    "original_title": "Elemental Evil Player's Companion",
-    "year": 2015
-  },
-  {
-    "id": "ggr-2018",
-    "name": "Guildmasters' Guide to Ravnica (2018)",
-    "original_title": "Guildmasters' Guide to Ravnica",
-    "year": 2018
   }
 ]
