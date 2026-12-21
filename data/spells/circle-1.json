@@ -1372,7 +1372,11 @@
     "effect_summary": "Concentração. Espaços de 3º ou 4º círculo permitem manter até 8 horas; espaços de 5º ou superior, até 24 horas.",
     "saving_throw": null,
     "attack_type": null,
-    "damage": null,
+    "damage": {
+      "formula": "1d6 adicional",
+      "type": "mesmo tipo do ataque com arma",
+      "application": "Cada vez que você acerta o alvo marcado com um ataque com arma."
+    },
     "healing": null,
     "conditions": [],
     "upcast": "Espaços de 3º/4º círculo: até 8 horas; 5º ou superior: até 24 horas.",
@@ -2285,7 +2289,11 @@
     "effect_summary": "O dano adicional aumenta em 1d6 por nível do espaço acima do 1º.",
     "saving_throw": null,
     "attack_type": null,
-    "damage": null,
+    "damage": {
+      "formula": "1d6 adicional",
+      "type": "tipo elemental que desencadeou a magia",
+      "application": "Uma vez, no primeiro ataque corpo a corpo que acertar no próximo turno."
+    },
     "healing": null,
     "conditions": [],
     "upcast": "Dano adicional do próximo ataque corpo a corpo +1d6 por nível acima do 1º.",
@@ -2625,7 +2633,11 @@
     "effect_summary": "Concentração; o dano adicional só pode ser aplicado uma vez.",
     "saving_throw": null,
     "attack_type": null,
-    "damage": null,
+    "damage": {
+      "formula": "1d8 adicional",
+      "type": "força",
+      "application": "Uma vez, no ataque com arma para o qual você recebe vantagem."
+    },
     "healing": null,
     "conditions": [],
     "upcast": null,
@@ -2661,7 +2673,11 @@
     "effect_summary": "Concentração. O dano por turno aumenta em 2d4 por nível do espaço acima do 1º.",
     "saving_throw": "Destreza",
     "attack_type": null,
-    "damage": null,
+    "damage": {
+      "formula": "2d4 por turno",
+      "type": "ácido",
+      "application": "No início do turno de cada criatura coberta pelo ácido; o efeito termina quando ela usa uma ação para remover o ácido ou a concentração acaba."
+    },
     "healing": null,
     "conditions": [],
     "upcast": "Dano por turno +2d4 por nível acima do 1º.",
