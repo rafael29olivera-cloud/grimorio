@@ -300,7 +300,7 @@
       "V",
       "S"
     ],
-    "material_components": null,
+    "material_components": "uma baga de azevinho por criatura conjurada",
     "duration": "Concentração, até 1 hora",
     "concentration": true,
     "ritual": false,
@@ -336,14 +336,14 @@
       "S",
       "M"
     ],
-    "material_components": "uma munição ou arma arremessável",
+    "material_components": "uma peça de munição ou uma arma de arremesso",
     "duration": "Instantânea",
     "concentration": false,
     "ritual": false,
     "summary": "Multiplica munição ou arma arremessada em cone de projéteis.",
-    "description": "Arremesse arma não mágica ou dispare munição não mágica para gerar cópias espectrais em cone de 18 m. Cada criatura faz teste de Destreza; falha sofre 3d8 do tipo da arma/munição, sucesso metade.",
+    "description": "Arremesse uma arma não mágica ou dispare uma munição não mágica para gerar cópias espectrais em um cone de 18 m. Cada criatura na área faz um teste de Destreza; sofre 3d8 de dano do mesmo tipo da arma ou munição na falha, ou metade no sucesso.",
     "effect_summary": "",
-    "saving_throw": null,
+    "saving_throw": "Destreza",
     "attack_type": null,
     "damage": {
       "formula": "3d8",
@@ -851,14 +851,14 @@
     "concentration": true,
     "ritual": false,
     "summary": "Abre região de escuridão alienígena que causa frio e ácido.",
-    "description": "Esfera de 6 m de raio de escuridão sobrenatural surge a até 45 m. Terreno difícil e completamente obscurecida. Criaturas que começam o turno nela sofrem 2d6 frio. As que terminam o turno nela fazem teste de Destreza; falha sofre 2d6 ácido.",
+    "description": "Uma esfera de 6 m de raio de escuridão sobrenatural surge a até 45 m. A área é terreno difícil e completamente obscurecida; nenhuma luz a ilumina. Criaturas que começam o turno nela sofrem 2d6 de dano de frio. Criaturas que terminam o turno nela fazem um teste de Destreza; falha sofrem 2d6 de dano ácido, sucesso metade.",
     "effect_summary": "",
-    "saving_throw": null,
+    "saving_throw": "Destreza",
     "attack_type": null,
     "damage": {
       "formula": "2d6 frio + 2d6 ácido",
       "type": "frio e ácido",
-      "application": "Frio no início do turno na esfera; ácido no fim do turno nela e falha no teste."
+      "application": "2d6 frio ao começar o turno na esfera; 2d6 ácido ao terminar o turno nela, com teste de Destreza para reduzir o ácido à metade."
     },
     "healing": null,
     "conditions": [],
@@ -1791,14 +1791,14 @@
     "concentration": true,
     "ritual": false,
     "summary": "Ergue barreira de vento que desvia projéteis e dispersa vapores.",
-    "description": "Crie parede de vento de até 15 m de comprimento, 4,5 m de altura e 30 cm de espessura. Projéteis comuns são desviados, ataques à distância que atravessam têm desvantagem e gases são dispersos. Criatura Pequena ou menor não atravessa; quem tenta passar faz teste de Força ou sofre 3d8 contundente.",
+    "description": "Crie uma parede de vento de até 15 m de comprimento, 4,5 m de altura e 30 cm de espessura. Projéteis comuns são desviados, ataques à distância que a atravessam têm desvantagem e gases são dispersos. Criaturas Pequenas ou menores não atravessam. Uma criatura que tentar passar faz um teste de Força; se falhar, sofre 3d8 de dano contundente e não atravessa; se passar, sofre metade do dano e atravessa.",
     "effect_summary": "",
-    "saving_throw": null,
+    "saving_throw": "Força",
     "attack_type": null,
     "damage": {
       "formula": "3d8",
       "type": "contundente",
-      "application": "Criatura que tenta atravessar e falha no teste de Força."
+      "application": "Criatura que tenta atravessar a parede; falha no teste de Força sofre o dano completo e não passa, sucesso sofre metade e atravessa."
     },
     "healing": null,
     "conditions": [],
@@ -1936,7 +1936,7 @@
       "V",
       "S"
     ],
-    "material_components": null,
+    "material_components": "um pedaço de pederneira",
     "duration": "Concentração, até 1 hora",
     "concentration": true,
     "ritual": false,
@@ -2171,7 +2171,7 @@
       "V",
       "S"
     ],
-    "material_components": null,
+    "material_components": "um pedaço de corda e um pequeno pedaço de madeira",
     "duration": "8 horas",
     "concentration": false,
     "ritual": false,
@@ -2498,7 +2498,7 @@
     "components": [
       "V"
     ],
-    "material_components": null,
+    "material_components": "uma pequena quantidade de maquiagem",
     "duration": "Concentração, até 1 hora",
     "concentration": true,
     "ritual": false,
@@ -2572,7 +2572,7 @@
     "components": [
       "V"
     ],
-    "material_components": null,
+    "material_components": "um pequeno apito de prata",
     "duration": "1 hora",
     "concentration": false,
     "ritual": false,
@@ -2642,7 +2642,7 @@
       "S",
       "M"
     ],
-    "material_components": "carta de baralho representando um ladino",
+    "material_components": "uma carta de baralho que represente um bobo da corte",
     "duration": "Instantânea",
     "concentration": false,
     "ritual": false,
@@ -2681,7 +2681,7 @@
       "V",
       "S"
     ],
-    "material_components": null,
+    "material_components": "uma pitada de cinzas",
     "duration": "Concentração, até 1 minuto",
     "concentration": true,
     "ritual": false,
@@ -2722,7 +2722,7 @@
       "S",
       "M"
     ],
-    "material_components": "fragmento de pedra, madeira ou outro material de construção",
+    "material_components": "um fragmento de pedra, madeira ou outro material de construção",
     "duration": "24 horas",
     "concentration": false,
     "ritual": false,
