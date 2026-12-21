@@ -83,13 +83,13 @@
       "S",
       "M"
     ],
-    "material_components": "Uma arma corpo a corpo que valha pelo menos 1 PO.",
+    "material_components": "Uma arma corpo a corpo que valha pelo menos 1 PP (peça de prata).",
     "duration": "1 rodada",
     "concentration": false,
     "ritual": false,
     "summary": "Incorpora energia trovejante a um ataque feito com uma arma corpo a corpo.",
     "description": "Durante a conjuração, faça um ataque corpo a corpo com a arma usada contra uma criatura a até 1,5 m. Se acertar, o ataque causa seus efeitos normais e envolve o alvo em energia trovejante até o início do seu próximo turno. Se o alvo se mover voluntariamente pelo menos 1,5 m antes disso, recebe 1d8 de dano trovejante e a energia termina.",
-    "effect_summary": "O ataque inicial usa a arma; a magia não substitui o dano normal da arma. O dano de movimento só acontece se o alvo se deslocar voluntariamente a distância indicada.",
+    "effect_summary": "O ataque inicial usa a arma; a magia não substitui o dano normal da arma. O dano de movimento só acontece se o alvo se deslocar voluntariamente a distância indicada. O componente material é uma arma corpo a corpo com valor mínimo de 1 PP.",
     "saving_throw": null,
     "attack_type": "Ataque corpo a corpo com arma",
     "damage": {
@@ -175,8 +175,7 @@
     "scaling": null,
     "source_id": "elemental-evil-2015",
     "source_ids": [
-      "elemental-evil-2015",
-      "xanathar-2017"
+      "elemental-evil-2015"
     ],
     "tags": [
       "utilidade",
@@ -215,8 +214,7 @@
     "scaling": "O dano aumenta para 2d8 no 5º nível, 3d8 no 11º e 4d8 no 17º.",
     "source_id": "elemental-evil-2015",
     "source_ids": [
-      "elemental-evil-2015",
-      "xanathar-2017"
+      "elemental-evil-2015"
     ],
     "tags": [
       "dano",
@@ -472,8 +470,7 @@
     "scaling": "O dano aumenta para 2d6 no 5º nível, 3d6 no 11º e 4d6 no 17º.",
     "source_id": "elemental-evil-2015",
     "source_ids": [
-      "elemental-evil-2015",
-      "xanathar-2017"
+      "elemental-evil-2015"
     ],
     "tags": [
       "dano",
@@ -494,13 +491,13 @@
       "S",
       "M"
     ],
-    "material_components": "Uma arma corpo a corpo que valha pelo menos 1 PO.",
+    "material_components": "Uma arma corpo a corpo que valha pelo menos 1 PP (peça de prata).",
     "duration": "Instantânea",
     "concentration": false,
     "ritual": false,
     "summary": "Combina um ataque com arma e chamas verdes que podem saltar para outra criatura próxima.",
     "description": "Faça um ataque corpo a corpo com a arma usada na conjuração contra uma criatura a até 1,5 m. Se acertar, o alvo recebe os efeitos normais do ataque. Você pode fazer chamas saltarem para outra criatura à sua escolha que esteja a até 1,5 m do primeiro alvo; essa segunda criatura sofre dano ígneo igual ao seu modificador do atributo de conjuração.",
-    "effect_summary": "A criatura secundária não faz teste de resistência nem sofre uma segunda jogada de ataque; o dano é aplicado quando o primeiro ataque acerta.",
+    "effect_summary": "A criatura secundária não faz teste de resistência nem sofre uma segunda jogada de ataque; o dano é aplicado quando o primeiro ataque acerta. O componente material é uma arma corpo a corpo com valor mínimo de 1 PP.",
     "saving_throw": null,
     "attack_type": "Ataque corpo a corpo com arma",
     "damage": {
@@ -584,8 +581,7 @@
     "scaling": null,
     "source_id": "elemental-evil-2015",
     "source_ids": [
-      "elemental-evil-2015",
-      "xanathar-2017"
+      "elemental-evil-2015"
     ],
     "tags": [
       "controle",
@@ -771,8 +767,7 @@
     "scaling": null,
     "source_id": "elemental-evil-2015",
     "source_ids": [
-      "elemental-evil-2015",
-      "xanathar-2017"
+      "elemental-evil-2015"
     ],
     "tags": [
       "dano",
@@ -949,8 +944,7 @@
     "scaling": null,
     "source_id": "elemental-evil-2015",
     "source_ids": [
-      "elemental-evil-2015",
-      "xanathar-2017"
+      "elemental-evil-2015"
     ],
     "tags": [
       "utilidade",
@@ -1289,8 +1283,7 @@
     "scaling": null,
     "source_id": "elemental-evil-2015",
     "source_ids": [
-      "elemental-evil-2015",
-      "xanathar-2017"
+      "elemental-evil-2015"
     ],
     "tags": [
       "utilidade",
@@ -1317,10 +1310,14 @@
     "ritual": false,
     "summary": "Encanta um porrete ou bordão para usar seu atributo de conjuração e causar dano maior.",
     "description": "A madeira da arma segurada recebe poder natural. Durante a duração, você usa seu atributo de conjuração no lugar de Força nas jogadas de ataque e dano com essa arma, e o dado de dano dela passa a ser 1d8. A arma também se torna mágica se ainda não for. A magia termina se você conjurá-la novamente ou soltar a arma.",
-    "effect_summary": "O dado da arma passa a 1d8, mas os bônus de magia ou outras propriedades continuam sendo aplicados normalmente.",
+    "effect_summary": "O dado de dano da arma passa a 1d8 e a arma se torna mágica. O atributo de conjuração substitui Força nas jogadas de ataque e dano.",
     "saving_throw": null,
     "attack_type": null,
-    "damage": null,
+    "damage": {
+      "formula": "1d8 + modificador do atributo de conjuração",
+      "type": "concussão",
+      "application": "Ataques corpo a corpo feitos com o porrete ou bordão encantado; use o atributo de conjuração no lugar de Força."
+    },
     "conditions": [],
     "upcast": null,
     "scaling": null,
@@ -1552,8 +1549,7 @@
     "scaling": "O dano aumenta para 2d6 no 5º nível, 3d6 no 11º e 4d6 no 17º.",
     "source_id": "elemental-evil-2015",
     "source_ids": [
-      "elemental-evil-2015",
-      "xanathar-2017"
+      "elemental-evil-2015"
     ],
     "tags": [
       "dano",
