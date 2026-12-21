@@ -1,1 +1,1617 @@
-[]
+[
+  {
+    "id": "acid-splash",
+    "name": "Ácido Espirrado",
+    "level": 0,
+    "school": "Conjuração",
+    "casting_time": "Ação",
+    "range": "18 m (60 pés)",
+    "components": [
+      "V",
+      "S"
+    ],
+    "material_components": null,
+    "duration": "Instantânea",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Arremessa ácido contra uma criatura — ou contra duas criaturas próximas uma da outra.",
+    "description": "Escolha uma criatura que você veja no alcance, ou duas criaturas que estejam a até 1,5 m uma da outra. Cada alvo faz um teste de resistência de Destreza; quem falhar sofre dano de ácido.",
+    "effect_summary": "",
+    "damage": "1d6 ácido por alvo",
+    "attack_or_save": "Teste de resistência de Destreza",
+    "saving_throw": "Destreza",
+    "conditions": [],
+    "upcast": null,
+    "scaling": "O dano aumenta em 1d6 nos níveis de personagem 5 (2d6), 11 (3d6) e 17 (4d6).",
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 211,
+    "tags": [
+      "dano",
+      "ácido",
+      "área pequena"
+    ]
+  },
+  {
+    "id": "blade-ward",
+    "name": "Proteção contra Lâminas",
+    "level": 0,
+    "school": "Abjuração",
+    "casting_time": "Ação",
+    "range": "Pessoal",
+    "components": [
+      "V",
+      "S"
+    ],
+    "material_components": null,
+    "duration": "1 rodada",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Protege você contra golpes de armas.",
+    "description": "Você traça um selo protetor no ar. Até o fim do seu próximo turno, você recebe resistência contra dano de concussão, perfurante e cortante causado por ataques com armas. A proteção não reduz dano de outras fontes desses tipos.",
+    "effect_summary": "",
+    "damage": "Sem dano causado",
+    "attack_or_save": "Não exige ataque nem teste de resistência",
+    "saving_throw": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 218,
+    "tags": [
+      "defesa",
+      "resistência"
+    ]
+  },
+  {
+    "id": "booming-blade",
+    "name": "Lâmina Trovejante",
+    "level": 0,
+    "school": "Evocação",
+    "casting_time": "Ação",
+    "range": "Pessoal (raio de 1,5 m)",
+    "components": [
+      "S",
+      "M"
+    ],
+    "material_components": "Uma arma corpo a corpo que valha pelo menos 1 po.",
+    "duration": "1 rodada",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Você realiza um ataque corpo a corpo com arma e deixa o alvo envolvido por energia trovejante.",
+    "description": "Como parte da conjuração, faça um ataque corpo a corpo com uma arma que valha pelo menos 1 po contra uma criatura a até 1,5 m. Se acertar, o ataque causa seu dano normal e o alvo fica envolto em energia até o início do seu próximo turno. Se ele se deslocar voluntariamente pelo menos 1,5 m antes disso, a energia explode e causa dano trovejante. Deslocamento forçado não aciona esse efeito.",
+    "effect_summary": "",
+    "damage": "No 1º ao 4º nível: 1d8 trovejante se o alvo se mover voluntariamente. A partir do 5º nível, o ataque inicial também recebe +1d8 trovejante e a explosão passa a 2d8; no 11º, +2d8 no ataque e 3d8 na explosão; no 17º, +3d8 no ataque e 4d8 na explosão.",
+    "attack_or_save": "Ataque corpo a corpo com arma; dano adicional condicionado ao movimento",
+    "saving_throw": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": "A progressão depende do nível total do personagem: 5º, 11º e 17º. Veja o campo Dano para os valores de cada etapa.",
+    "source_id": "scag-2015",
+    "source_ids": [
+      "scag-2015",
+      "tasha-2020"
+    ],
+    "source_page": 142,
+    "tags": [
+      "dano",
+      "trovejante",
+      "ataque com arma",
+      "controle"
+    ]
+  },
+  {
+    "id": "chill-touch",
+    "name": "Toque Arrepiante",
+    "level": 0,
+    "school": "Necromancia",
+    "casting_time": "Ação",
+    "range": "36 m (120 pés)",
+    "components": [
+      "V",
+      "S"
+    ],
+    "material_components": null,
+    "duration": "1 rodada",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Um ataque mágico à distância causa dano necrótico e dificulta que o alvo recupere pontos de vida.",
+    "description": "Faça um ataque mágico à distância contra uma criatura no alcance. Ao acertar, ela sofre dano necrótico e não pode recuperar pontos de vida até o início do seu próximo turno. Se o alvo for um morto-vivo, ele também faz seus ataques contra você com desvantagem até o fim do seu próximo turno.",
+    "effect_summary": "",
+    "damage": "1d8 necrótico",
+    "attack_or_save": "Ataque mágico à distância",
+    "saving_throw": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": "O dano aumenta em 1d8 nos níveis de personagem 5 (2d8), 11 (3d8) e 17 (4d8).",
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 221,
+    "tags": [
+      "dano",
+      "necrótico",
+      "anti-cura"
+    ]
+  },
+  {
+    "id": "control-flames",
+    "name": "Controlar Chamas",
+    "level": 0,
+    "school": "Transmutação",
+    "casting_time": "Ação",
+    "range": "18 m (60 pés)",
+    "components": [
+      "S"
+    ],
+    "material_components": null,
+    "duration": "Instantânea ou 1 hora",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Manipula uma chama não mágica pequena, alterando sua forma, intensidade ou aparência.",
+    "description": "Escolha uma chama não mágica visível que caiba em um cubo de 1,5 m. Você pode ampliá-la em uma direção se houver combustível, apagá-la, alterar a intensidade ou a cor da luz emitida, ou formar figuras animadas nas chamas. As mudanças de luz e as figuras duram até 1 hora; ampliar e apagar são efeitos instantâneos. Você pode manter até três efeitos não instantâneos criados por esta magia e encerrar um deles usando uma ação.",
+    "effect_summary": "",
+    "damage": "Sem dano causado",
+    "attack_or_save": "Alguns usos não exigem teste; o deslocamento da chama depende de haver combustível.",
+    "saving_throw": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "ee-player-companion-2015",
+    "source_ids": [
+      "ee-player-companion-2015",
+      "xanathar-2017"
+    ],
+    "source_page": null,
+    "tags": [
+      "utilidade",
+      "fogo",
+      "manipulação"
+    ]
+  },
+  {
+    "id": "create-bonfire",
+    "name": "Criar Fogueira",
+    "level": 0,
+    "school": "Conjuração",
+    "casting_time": "Ação",
+    "range": "18 m (60 pés)",
+    "components": [
+      "V",
+      "S"
+    ],
+    "material_components": null,
+    "duration": "Concentração, até 1 minuto",
+    "concentration": true,
+    "ritual": false,
+    "summary": "Cria uma fogueira mágica em um espaço no chão; criaturas que permaneçam nela podem sofrer dano repetidamente.",
+    "description": "Escolha um ponto no chão que você veja. Uma fogueira mágica ocupa um cubo de 1,5 m. Uma criatura que esteja no espaço quando a magia surge, entre nele pela primeira vez em um turno ou termine seu turno ali faz um teste de Destreza; em caso de falha, sofre dano de fogo. A fogueira também incendeia objetos inflamáveis desprotegidos no espaço.",
+    "effect_summary": "",
+    "damage": "1d8 fogo a cada ocorrência que exija teste",
+    "attack_or_save": "Teste de resistência de Destreza",
+    "saving_throw": "Destreza",
+    "conditions": [],
+    "upcast": null,
+    "scaling": "O dano aumenta em 1d8 nos níveis de personagem 5 (2d8), 11 (3d8) e 17 (4d8).",
+    "source_id": "ee-player-companion-2015",
+    "source_ids": [
+      "ee-player-companion-2015",
+      "xanathar-2017"
+    ],
+    "source_page": null,
+    "tags": [
+      "dano",
+      "fogo",
+      "área",
+      "concentração"
+    ]
+  },
+  {
+    "id": "dancing-lights",
+    "name": "Luzes Dançantes",
+    "level": 0,
+    "school": "Evocação",
+    "casting_time": "Ação",
+    "range": "36 m (120 pés)",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "material_components": "Um pouco de fósforo, madeira-de-bruxo ou um verme luminoso.",
+    "duration": "Concentração, até 1 minuto",
+    "concentration": true,
+    "ritual": false,
+    "summary": "Cria até quatro luzes flutuantes que iluminam e podem ser movidas.",
+    "description": "Crie até quatro luzes do tamanho de tochas, cada uma iluminando 3 m ao redor, ou combine-as em uma forma humanoide luminosa. As luzes podem ficar separadas, mas devem permanecer dentro do alcance e a no máximo 6 m umas das outras. Com uma ação bônus, você pode mover as luzes até 18 m para novos pontos dentro do alcance.",
+    "effect_summary": "",
+    "damage": "Sem dano causado",
+    "attack_or_save": "Não exige ataque nem teste de resistência",
+    "saving_throw": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 230,
+    "tags": [
+      "utilidade",
+      "luz"
+    ]
+  },
+  {
+    "id": "druidcraft",
+    "name": "Druidismo",
+    "level": 0,
+    "school": "Transmutação",
+    "casting_time": "Ação",
+    "range": "9 m (30 pés)",
+    "components": [
+      "V",
+      "S"
+    ],
+    "material_components": null,
+    "duration": "Instantânea",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Produz pequenos sinais naturais e efeitos sensoriais ligados ao ambiente.",
+    "description": "Você pode prever o clima da região para as próximas 24 horas, fazer uma flor desabrochar ou uma semente germinar, criar um efeito sensorial inofensivo — como o som de um animal ou o cheiro de uma planta — ou acender/apagar uma pequena chama não mágica. Os efeitos são modestos e não causam dano.",
+    "effect_summary": "",
+    "damage": "Sem dano causado",
+    "attack_or_save": "Não exige ataque nem teste de resistência",
+    "saving_throw": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 236,
+    "tags": [
+      "utilidade",
+      "natureza"
+    ]
+  },
+  {
+    "id": "eldritch-blast",
+    "name": "Rajada Mística",
+    "level": 0,
+    "school": "Evocação",
+    "casting_time": "Ação",
+    "range": "36 m (120 pés)",
+    "components": [
+      "V",
+      "S"
+    ],
+    "material_components": null,
+    "duration": "Instantânea",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Dispara raios de energia mística; cada raio exige um ataque mágico à distância separado.",
+    "description": "Faça um ataque mágico à distância para cada raio criado. Cada raio que acertar causa dano de energia de força. Você pode direcionar todos contra o mesmo alvo ou dividir os raios entre criaturas diferentes, fazendo uma jogada de ataque para cada um.",
+    "effect_summary": "",
+    "damage": "1d10 de força por raio",
+    "attack_or_save": "Ataque mágico à distância; uma jogada por raio",
+    "saving_throw": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": "A quantidade de raios aumenta com o nível total do personagem: 1 raio até o 4º nível, 2 no 5º, 3 no 11º e 4 no 17º. Cada raio causa 1d10; a magia não aumenta o dado de dano. Invocações como Explosão Agonizante são aplicadas separadamente conforme suas regras.",
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 237,
+    "tags": [
+      "dano",
+      "força",
+      "raios múltiplos"
+    ]
+  },
+  {
+    "id": "encode-thoughts",
+    "name": "Codificar Pensamentos",
+    "level": 0,
+    "school": "Encantamento",
+    "casting_time": "Ação",
+    "range": "Pessoal",
+    "components": [
+      "S"
+    ],
+    "material_components": null,
+    "duration": "8 horas",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Transforma uma lembrança, ideia ou mensagem em um fio luminoso de pensamento que pode ser transportado.",
+    "description": "Você extrai uma memória, ideia ou mensagem da própria mente e a registra em um pequeno fio semissólido e luminoso. O fio é leve, pode ser segurado e transportado, mas permanece parado se for deixado em algum lugar. Se estiver concentrado em uma magia ou habilidade que permita ler ou manipular pensamentos, você pode registrar pensamentos lidos em vez dos seus. Ao conjurar a magia enquanto segura um fio criado por ela, você recebe imediatamente o conteúdo registrado.",
+    "effect_summary": "",
+    "damage": "Sem dano causado",
+    "attack_or_save": "Não exige ataque nem teste de resistência",
+    "saving_throw": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "ggr-2018",
+    "source_ids": [
+      "ggr-2018"
+    ],
+    "source_page": null,
+    "tags": [
+      "utilidade",
+      "mente",
+      "acesso especial"
+    ]
+  },
+  {
+    "id": "fire-bolt",
+    "name": "Raio de Fogo",
+    "level": 0,
+    "school": "Evocação",
+    "casting_time": "Ação",
+    "range": "36 m (120 pés)",
+    "components": [
+      "V",
+      "S"
+    ],
+    "material_components": null,
+    "duration": "Instantânea",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Dispara um projétil de fogo contra uma criatura ou objeto.",
+    "description": "Faça um ataque mágico à distância contra uma criatura ou objeto no alcance. Ao acertar, o alvo sofre dano de fogo. Um objeto inflamável que não esteja sendo vestido ou carregado pode pegar fogo.",
+    "effect_summary": "",
+    "damage": "1d10 fogo",
+    "attack_or_save": "Ataque mágico à distância",
+    "saving_throw": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": "O dano aumenta em 1d10 nos níveis de personagem 5 (2d10), 11 (3d10) e 17 (4d10).",
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 242,
+    "tags": [
+      "dano",
+      "fogo"
+    ]
+  },
+  {
+    "id": "friends",
+    "name": "Amizade",
+    "level": 0,
+    "school": "Encantamento",
+    "casting_time": "Ação",
+    "range": "Pessoal",
+    "components": [
+      "S",
+      "M"
+    ],
+    "material_components": "Uma pequena quantidade de maquiagem aplicada ao rosto durante a conjuração.",
+    "duration": "Concentração, até 1 minuto",
+    "concentration": true,
+    "ritual": false,
+    "summary": "Melhora temporariamente sua capacidade de influenciar uma criatura que ainda não seja hostil.",
+    "description": "Escolha uma criatura que não seja hostil a você. Enquanto a magia durar, você tem vantagem em testes de Carisma direcionados a ela. Quando o efeito termina, a criatura percebe que foi influenciada magicamente e passa a ficar hostil a você; a reação concreta depende da situação e do julgamento do Mestre.",
+    "effect_summary": "",
+    "damage": "Sem dano causado",
+    "attack_or_save": "Não exige ataque nem teste de resistência",
+    "saving_throw": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 244,
+    "tags": [
+      "social",
+      "encantamento",
+      "concentração"
+    ]
+  },
+  {
+    "id": "frostbite",
+    "name": "Mordida do Frio",
+    "level": 0,
+    "school": "Evocação",
+    "casting_time": "Ação",
+    "range": "18 m (60 pés)",
+    "components": [
+      "V",
+      "S"
+    ],
+    "material_components": null,
+    "duration": "Instantânea",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Congela momentaneamente um inimigo, causando dano de frio e atrapalhando seu próximo ataque com arma.",
+    "description": "Escolha uma criatura que você veja no alcance. Ela faz um teste de resistência de Constituição; se falhar, sofre dano de frio e tem desvantagem na próxima jogada de ataque com arma que fizer antes do fim do próximo turno dela.",
+    "effect_summary": "",
+    "damage": "1d6 frio",
+    "attack_or_save": "Teste de resistência de Constituição",
+    "saving_throw": "Constituição",
+    "conditions": [],
+    "upcast": null,
+    "scaling": "O dano aumenta em 1d6 nos níveis de personagem 5 (2d6), 11 (3d6) e 17 (4d6).",
+    "source_id": "ee-player-companion-2015",
+    "source_ids": [
+      "ee-player-companion-2015",
+      "xanathar-2017"
+    ],
+    "source_page": null,
+    "tags": [
+      "dano",
+      "frio",
+      "debuff"
+    ]
+  },
+  {
+    "id": "green-flame-blade",
+    "name": "Lâmina de Chama Verde",
+    "level": 0,
+    "school": "Evocação",
+    "casting_time": "Ação",
+    "range": "Pessoal (raio de 1,5 m)",
+    "components": [
+      "S",
+      "M"
+    ],
+    "material_components": "Uma arma corpo a corpo que valha pelo menos 1 po.",
+    "duration": "Instantânea",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Você ataca com uma arma corpo a corpo e pode fazer chamas saltarem do alvo para outro inimigo próximo.",
+    "description": "Como parte da conjuração, faça um ataque corpo a corpo com uma arma que valha pelo menos 1 po contra uma criatura a até 1,5 m. Se acertar, causa o dano normal da arma e pode fazer fogo verde atingir outra criatura visível a até 1,5 m do primeiro alvo. Essa segunda criatura sofre dano de fogo igual ao seu modificador de atributo de conjuração.",
+    "effect_summary": "",
+    "damage": "Alvo inicial: dano normal da arma; alvo secundário: modificador de conjuração em fogo. A partir do 5º nível, acrescente 1d8 de fogo ao primeiro alvo e 1d8 + modificador ao segundo; no 11º, ambos recebem 2d8 (o segundo também soma o modificador); no 17º, ambos recebem 3d8 (o segundo também soma o modificador).",
+    "attack_or_save": "Ataque corpo a corpo com arma",
+    "saving_throw": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": "A progressão do dano adicional ocorre nos níveis totais 5, 11 e 17.",
+    "source_id": "scag-2015",
+    "source_ids": [
+      "scag-2015",
+      "tasha-2020"
+    ],
+    "source_page": 142,
+    "tags": [
+      "dano",
+      "fogo",
+      "ataque com arma",
+      "área"
+    ]
+  },
+  {
+    "id": "guidance",
+    "name": "Orientação",
+    "level": 0,
+    "school": "Adivinhação",
+    "casting_time": "Ação",
+    "range": "Toque",
+    "components": [
+      "V",
+      "S"
+    ],
+    "material_components": null,
+    "duration": "Concentração, até 1 minuto",
+    "concentration": true,
+    "ritual": false,
+    "summary": "Concede uma pequena ajuda mágica para um teste de atributo.",
+    "description": "Toque uma criatura voluntária. Antes que a magia termine, ela pode rolar 1d4 e somar o resultado a um teste de atributo à sua escolha. A criatura decide usar o bônus depois de fazer o teste, mas antes de o Mestre declarar o resultado final.",
+    "effect_summary": "",
+    "damage": "Sem dano causado",
+    "attack_or_save": "Não exige ataque nem teste de resistência",
+    "saving_throw": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 248,
+    "tags": [
+      "suporte",
+      "teste de atributo",
+      "concentração"
+    ]
+  },
+  {
+    "id": "gust",
+    "name": "Rajada de Vento",
+    "level": 0,
+    "school": "Transmutação",
+    "casting_time": "Ação",
+    "range": "9 m (30 pés)",
+    "components": [
+      "V",
+      "S"
+    ],
+    "material_components": null,
+    "duration": "Instantânea",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Controla uma corrente de ar para empurrar uma criatura, mover um objeto leve ou produzir um efeito sensorial.",
+    "description": "Escolha um ponto que você veja no alcance e produza um dos efeitos: uma criatura Média ou menor faz um teste de Força ou é empurrada até 1,5 m para longe de você; um objeto solto de até 2,3 kg é empurrado até 3 m; ou surge um pequeno efeito sensorial de vento, como folhas farfalhando ou uma janela batendo.",
+    "effect_summary": "",
+    "damage": "Sem dano causado",
+    "attack_or_save": "Teste de resistência de Força apenas para resistir ao empurrão",
+    "saving_throw": "Força (apenas no efeito de empurrar)",
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "ee-player-companion-2015",
+    "source_ids": [
+      "ee-player-companion-2015",
+      "xanathar-2017"
+    ],
+    "source_page": null,
+    "tags": [
+      "utilidade",
+      "vento",
+      "movimento"
+    ]
+  },
+  {
+    "id": "infestation",
+    "name": "Infestação",
+    "level": 0,
+    "school": "Conjuração",
+    "casting_time": "Ação",
+    "range": "9 m (30 pés)",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "material_components": "Uma pulga viva.",
+    "duration": "Instantânea",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Uma nuvem de parasitas causa dano venenoso e pode deslocar o alvo em uma direção aleatória.",
+    "description": "Escolha uma criatura que você veja. Ela faz um teste de resistência de Constituição; em caso de falha, sofre dano de veneno e, se puder se mover e tiver deslocamento de pelo menos 1,5 m, desloca-se 1,5 m em uma direção aleatória. Esse movimento não provoca ataques de oportunidade; se houver obstáculo na direção sorteada, o alvo não se move.",
+    "effect_summary": "",
+    "damage": "1d6 veneno",
+    "attack_or_save": "Teste de resistência de Constituição",
+    "saving_throw": "Constituição",
+    "conditions": [],
+    "upcast": null,
+    "scaling": "O dano aumenta em 1d6 nos níveis de personagem 5 (2d6), 11 (3d6) e 17 (4d6).",
+    "source_id": "xanathar-2017",
+    "source_ids": [
+      "xanathar-2017"
+    ],
+    "source_page": 158,
+    "tags": [
+      "dano",
+      "veneno",
+      "movimento"
+    ]
+  },
+  {
+    "id": "light",
+    "name": "Luz",
+    "level": 0,
+    "school": "Evocação",
+    "casting_time": "Ação",
+    "range": "Toque",
+    "components": [
+      "V",
+      "M"
+    ],
+    "material_components": "Um vaga-lume ou material fosforescente.",
+    "duration": "1 hora",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Faz um objeto emitir luz intensa e uma área adicional de penumbra.",
+    "description": "Toque um objeto que não seja maior que 3 m em qualquer dimensão. Ele passa a emitir luz plena em um raio de 6 m e penumbra por mais 6 m. Se o objeto estiver sendo segurado ou vestido por uma criatura hostil, ela pode fazer um teste de Destreza para evitar o efeito. A magia termina se você conjurá-la novamente ou dispensá-la.",
+    "effect_summary": "",
+    "damage": "Sem dano causado",
+    "attack_or_save": "Pode exigir teste de resistência de Destreza se o objeto estiver com criatura hostil",
+    "saving_throw": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 255,
+    "tags": [
+      "utilidade",
+      "luz"
+    ]
+  },
+  {
+    "id": "lightning-lure",
+    "name": "Isca Relampejante",
+    "level": 0,
+    "school": "Evocação",
+    "casting_time": "Ação",
+    "range": "Pessoal (raio de 4,5 m)",
+    "components": [
+      "V"
+    ],
+    "material_components": null,
+    "duration": "Instantânea",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Um chicote de eletricidade puxa uma criatura em sua direção e pode feri-la ao aproximá-la.",
+    "description": "Escolha uma criatura visível a até 4,5 m. Ela faz um teste de resistência de Força; se falhar, é puxada em linha reta até 3 m em sua direção. Se terminar a puxada a até 1,5 m de você, sofre dano elétrico.",
+    "effect_summary": "",
+    "damage": "1d8 elétrico, somente se o alvo terminar a puxada a até 1,5 m",
+    "attack_or_save": "Teste de resistência de Força",
+    "saving_throw": "Força",
+    "conditions": [],
+    "upcast": null,
+    "scaling": "O dano aumenta em 1d8 nos níveis de personagem 5 (2d8), 11 (3d8) e 17 (4d8).",
+    "source_id": "scag-2015",
+    "source_ids": [
+      "scag-2015",
+      "tasha-2020"
+    ],
+    "source_page": null,
+    "tags": [
+      "dano",
+      "elétrico",
+      "movimento"
+    ]
+  },
+  {
+    "id": "mage-hand",
+    "name": "Mão Mágica",
+    "level": 0,
+    "school": "Conjuração",
+    "casting_time": "Ação",
+    "range": "9 m (30 pés)",
+    "components": [
+      "V",
+      "S"
+    ],
+    "material_components": null,
+    "duration": "1 minuto",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Cria uma mão espectral capaz de manipular objetos à distância.",
+    "description": "Uma mão espectral aparece em um ponto escolhido no alcance. Você pode usar sua ação para mover a mão e fazê-la manipular objetos leves, abrir portas ou recipientes destrancados, guardar ou retirar um objeto de um recipiente aberto, ou despejar o conteúdo de um frasco. Ela não pode atacar, ativar itens mágicos nem carregar mais de 4,5 kg. A mão desaparece se ficar a mais de 9 m de você ou se você conjurar a magia novamente.",
+    "effect_summary": "",
+    "damage": "Sem dano causado",
+    "attack_or_save": "Não exige ataque nem teste de resistência",
+    "saving_throw": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 256,
+    "tags": [
+      "utilidade",
+      "manipulação"
+    ]
+  },
+  {
+    "id": "magic-stone",
+    "name": "Pedra Mágica",
+    "level": 0,
+    "school": "Transmutação",
+    "casting_time": "Ação bônus",
+    "range": "Toque",
+    "components": [
+      "V",
+      "S"
+    ],
+    "material_components": null,
+    "duration": "1 minuto",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Encanta até três pedrinhas para que possam ser arremessadas como projéteis mágicos.",
+    "description": "Toque de uma a três pedrinhas e imbua-as de magia. Você ou outra criatura pode arremessar uma delas ou lançá-la com uma funda, fazendo um ataque mágico à distância. O alcance de arremesso é 18 m. Quem fizer o ataque usa seu modificador de atributo de conjuração, não o próprio, para a jogada de ataque e para o dano. A magia termina em cada pedra assim que ela é usada, acertando ou errando.",
+    "effect_summary": "",
+    "damage": "1d6 + modificador de conjuração de dano de concussão por pedra",
+    "attack_or_save": "Ataque mágico à distância",
+    "saving_throw": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": "Não possui progressão por nível de personagem.",
+    "source_id": "ee-player-companion-2015",
+    "source_ids": [
+      "ee-player-companion-2015",
+      "xanathar-2017"
+    ],
+    "source_page": null,
+    "tags": [
+      "dano",
+      "concussão",
+      "ação bônus"
+    ]
+  },
+  {
+    "id": "mending",
+    "name": "Consertar",
+    "level": 0,
+    "school": "Transmutação",
+    "casting_time": "1 minuto",
+    "range": "Toque",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "material_components": "Dois ímãs.",
+    "duration": "Instantânea",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Repara uma quebra ou rasgo em um objeto.",
+    "description": "Você une uma única quebra ou rasgo em um objeto que toque, desde que a ruptura não seja maior que 30 cm em qualquer dimensão. O conserto não restaura peças ausentes nem reverte danos mais amplos; a magia também pode reparar uma rachadura em um objeto mágico, mas não restaura propriedades mágicas perdidas.",
+    "effect_summary": "",
+    "damage": "Sem dano causado",
+    "attack_or_save": "Não exige ataque nem teste de resistência",
+    "saving_throw": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 259,
+    "tags": [
+      "utilidade",
+      "reparo"
+    ]
+  },
+  {
+    "id": "message",
+    "name": "Mensagem",
+    "level": 0,
+    "school": "Transmutação",
+    "casting_time": "Ação",
+    "range": "36 m (120 pés)",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "material_components": "Um pequeno pedaço de fio de cobre.",
+    "duration": "1 rodada",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Permite enviar um sussurro mágico a uma criatura distante, que pode responder.",
+    "description": "Aponte para uma criatura no alcance e sussurre uma mensagem. Somente ela ouve; pode responder imediatamente em um sussurro que apenas você escuta. A magia pode contornar obstáculos, mas uma barreira de chumbo, um bloqueio mágico ou uma camada de pedra de pelo menos 30 cm, metal comum de pelo menos 2,5 cm ou madeira de pelo menos 90 cm impede o caminho.",
+    "effect_summary": "",
+    "damage": "Sem dano causado",
+    "attack_or_save": "Não exige ataque nem teste de resistência",
+    "saving_throw": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 259,
+    "tags": [
+      "comunicação",
+      "utilidade"
+    ]
+  },
+  {
+    "id": "mind-sliver",
+    "name": "Lasca Mental",
+    "level": 0,
+    "school": "Encantamento",
+    "casting_time": "Ação",
+    "range": "18 m (60 pés)",
+    "components": [
+      "V"
+    ],
+    "material_components": null,
+    "duration": "1 rodada",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Um ataque psíquico fere a mente e enfraquece o próximo teste de resistência do alvo.",
+    "description": "Escolha uma criatura que você veja no alcance. Ela faz um teste de resistência de Inteligência; se falhar, sofre dano psíquico e subtrai 1d4 do próximo teste de resistência que fizer antes do fim do seu próximo turno.",
+    "effect_summary": "",
+    "damage": "1d6 psíquico",
+    "attack_or_save": "Teste de resistência de Inteligência",
+    "saving_throw": "Inteligência",
+    "conditions": [],
+    "upcast": null,
+    "scaling": "O dano aumenta em 1d6 nos níveis de personagem 5 (2d6), 11 (3d6) e 17 (4d6).",
+    "source_id": "tasha-2020",
+    "source_ids": [
+      "tasha-2020"
+    ],
+    "source_page": 108,
+    "tags": [
+      "dano",
+      "psíquico",
+      "debuff"
+    ]
+  },
+  {
+    "id": "minor-illusion",
+    "name": "Ilusão Menor",
+    "level": 0,
+    "school": "Ilusão",
+    "casting_time": "Ação",
+    "range": "9 m (30 pés)",
+    "components": [
+      "S",
+      "M"
+    ],
+    "material_components": "Um pouco de lã.",
+    "duration": "1 minuto",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Cria um som ou uma imagem pequena para enganar os sentidos.",
+    "description": "Escolha criar um som ou uma imagem de um objeto dentro de um cubo de 1,5 m. O som pode variar de um sussurro a um grito e pode persistir durante a duração. A imagem não produz som, luz, cheiro ou outro efeito sensorial; a interação física revela que é uma ilusão. Uma criatura pode usar sua ação para examiná-la e, com um teste de Investigação bem-sucedido contra sua CD de magia, identificar a ilusão.",
+    "effect_summary": "",
+    "damage": "Sem dano causado",
+    "attack_or_save": "Não exige ataque nem teste de resistência; a imagem pode ser examinada com Investigação",
+    "saving_throw": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 260,
+    "tags": [
+      "ilusão",
+      "engano",
+      "utilidade"
+    ]
+  },
+  {
+    "id": "mold-earth",
+    "name": "Moldar a Terra",
+    "level": 0,
+    "school": "Transmutação",
+    "casting_time": "Ação",
+    "range": "9 m (30 pés)",
+    "components": [
+      "S"
+    ],
+    "material_components": null,
+    "duration": "Instantânea ou 1 hora",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Move terra solta, altera sua aparência ou transforma o solo em terreno difícil.",
+    "description": "Escolha uma porção de terra ou pedra solta que caiba em um cubo de 1,5 m. Você pode escavar e deslocar a terra solta até 1,5 m, criar desenhos, letras ou mudanças de cor e textura que duram 1 hora, ou tornar o solo em terreno difícil — ou devolver à condição normal um terreno difícil criado por esta magia. O deslocamento não tem força suficiente para causar dano.",
+    "effect_summary": "",
+    "damage": "Sem dano causado",
+    "attack_or_save": "Não exige ataque nem teste de resistência",
+    "saving_throw": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "ee-player-companion-2015",
+    "source_ids": [
+      "ee-player-companion-2015",
+      "xanathar-2017"
+    ],
+    "source_page": null,
+    "tags": [
+      "utilidade",
+      "terra",
+      "terreno"
+    ]
+  },
+  {
+    "id": "poison-spray",
+    "name": "Jato Venenoso",
+    "level": 0,
+    "school": "Conjuração",
+    "casting_time": "Ação",
+    "range": "3 m (10 pés)",
+    "components": [
+      "V",
+      "S"
+    ],
+    "material_components": null,
+    "duration": "Instantânea",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Projeta um jato de veneno contra uma criatura próxima.",
+    "description": "Escolha uma criatura que você veja no alcance. Ela faz um teste de resistência de Constituição; se falhar, sofre dano de veneno. O efeito exige que o alvo esteja muito próximo.",
+    "effect_summary": "",
+    "damage": "1d12 veneno",
+    "attack_or_save": "Teste de resistência de Constituição",
+    "saving_throw": "Constituição",
+    "conditions": [],
+    "upcast": null,
+    "scaling": "O dano aumenta em 1d12 nos níveis de personagem 5 (2d12), 11 (3d12) e 17 (4d12).",
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 266,
+    "tags": [
+      "dano",
+      "veneno",
+      "curto alcance"
+    ]
+  },
+  {
+    "id": "prestidigitation",
+    "name": "Prestidigitação",
+    "level": 0,
+    "school": "Transmutação",
+    "casting_time": "Ação",
+    "range": "3 m (10 pés)",
+    "components": [
+      "V",
+      "S"
+    ],
+    "material_components": null,
+    "duration": "Até 1 hora",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Realiza pequenos truques mágicos e efeitos sensoriais inofensivos.",
+    "description": "Você pode criar um efeito sensorial breve, acender ou apagar uma chama pequena, limpar ou sujar um objeto, aquecer, resfriar ou alterar o sabor de material inerte, criar uma marca ou símbolo por 1 hora, ou produzir um pequeno objeto ilusório. Efeitos instantâneos podem ser mantidos em até três ocorrências; efeitos não instantâneos também têm limite de três ativos. A magia não causa dano.",
+    "effect_summary": "",
+    "damage": "Sem dano causado",
+    "attack_or_save": "Não exige ataque nem teste de resistência",
+    "saving_throw": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 267,
+    "tags": [
+      "utilidade",
+      "truques"
+    ]
+  },
+  {
+    "id": "primal-savagery",
+    "name": "Selvageria Primitiva",
+    "level": 0,
+    "school": "Transmutação",
+    "casting_time": "Ação",
+    "range": "Pessoal (alcance corpo a corpo)",
+    "components": [
+      "S"
+    ],
+    "material_components": null,
+    "duration": "Instantânea",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Seus dentes ou unhas ficam revestidos de ácido para um ataque mágico corpo a corpo.",
+    "description": "Suas unhas ou dentes se transformam brevemente em lâminas ácidas. Faça um ataque mágico corpo a corpo contra uma criatura a até 1,5 m. Se acertar, ela sofre dano de ácido.",
+    "effect_summary": "",
+    "damage": "1d10 ácido",
+    "attack_or_save": "Ataque mágico corpo a corpo",
+    "saving_throw": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": "O dano aumenta em 1d10 nos níveis de personagem 5 (2d10), 11 (3d10) e 17 (4d10).",
+    "source_id": "xanathar-2017",
+    "source_ids": [
+      "xanathar-2017"
+    ],
+    "source_page": 163,
+    "tags": [
+      "dano",
+      "ácido",
+      "ataque corpo a corpo"
+    ]
+  },
+  {
+    "id": "produce-flame",
+    "name": "Produzir Chama",
+    "level": 0,
+    "school": "Conjuração",
+    "casting_time": "Ação",
+    "range": "Pessoal",
+    "components": [
+      "V",
+      "S"
+    ],
+    "material_components": null,
+    "duration": "10 minutos",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Cria uma chama na mão que ilumina e pode ser arremessada contra um inimigo.",
+    "description": "Uma chama aparece em sua mão e permanece enquanto a magia durar. Ela ilumina 3 m com luz plena e mais 3 m com penumbra. Você pode usar uma ação para arremessá-la contra uma criatura a até 9 m, fazendo um ataque mágico à distância; ao acertar, causa dano de fogo e a magia termina.",
+    "effect_summary": "",
+    "damage": "1d8 fogo quando arremessada",
+    "attack_or_save": "Ataque mágico à distância",
+    "saving_throw": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": "O dano aumenta em 1d8 nos níveis de personagem 5 (2d8), 11 (3d8) e 17 (4d8).",
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 269,
+    "tags": [
+      "dano",
+      "fogo",
+      "luz"
+    ]
+  },
+  {
+    "id": "ray-of-frost",
+    "name": "Raio de Gelo",
+    "level": 0,
+    "school": "Evocação",
+    "casting_time": "Ação",
+    "range": "18 m (60 pés)",
+    "components": [
+      "V",
+      "S"
+    ],
+    "material_components": null,
+    "duration": "Instantânea",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Um raio de frio causa dano e reduz temporariamente o deslocamento do alvo.",
+    "description": "Faça um ataque mágico à distância contra uma criatura no alcance. Ao acertar, ela sofre dano de frio e tem seu deslocamento reduzido em 3 m até o início do seu próximo turno.",
+    "effect_summary": "",
+    "damage": "1d8 frio",
+    "attack_or_save": "Ataque mágico à distância",
+    "saving_throw": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": "O dano aumenta em 1d8 nos níveis de personagem 5 (2d8), 11 (3d8) e 17 (4d8).",
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 271,
+    "tags": [
+      "dano",
+      "frio",
+      "redução de deslocamento"
+    ]
+  },
+  {
+    "id": "resistance",
+    "name": "Resistência",
+    "level": 0,
+    "school": "Abjuração",
+    "casting_time": "Ação",
+    "range": "Toque",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "material_components": "Um manto em miniatura.",
+    "duration": "Concentração, até 1 minuto",
+    "concentration": true,
+    "ritual": false,
+    "summary": "Concede uma proteção momentânea para ajudar a superar um teste de resistência.",
+    "description": "Toque uma criatura voluntária. Antes que a magia termine, ela pode rolar 1d4 e somar o resultado a um teste de resistência à sua escolha. O dado é usado uma única vez e deve ser decidido antes de o Mestre anunciar se o teste teve sucesso.",
+    "effect_summary": "",
+    "damage": "Sem dano causado",
+    "attack_or_save": "Não exige ataque nem teste de resistência",
+    "saving_throw": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 272,
+    "tags": [
+      "suporte",
+      "teste de resistência",
+      "concentração"
+    ]
+  },
+  {
+    "id": "sacred-flame",
+    "name": "Chama Sagrada",
+    "level": 0,
+    "school": "Evocação",
+    "casting_time": "Ação",
+    "range": "18 m (60 pés)",
+    "components": [
+      "V",
+      "S"
+    ],
+    "material_components": null,
+    "duration": "Instantânea",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Uma chama radiante atinge uma criatura e atravessa a proteção oferecida por cobertura parcial.",
+    "description": "Escolha uma criatura que você veja no alcance. Ela faz um teste de resistência de Destreza; se falhar, sofre dano radiante. Para esse teste, a criatura não recebe benefício de meia cobertura nem de cobertura de três quartos.",
+    "effect_summary": "",
+    "damage": "1d8 radiante",
+    "attack_or_save": "Teste de resistência de Destreza",
+    "saving_throw": "Destreza",
+    "conditions": [],
+    "upcast": null,
+    "scaling": "O dano aumenta em 1d8 nos níveis de personagem 5 (2d8), 11 (3d8) e 17 (4d8).",
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 272,
+    "tags": [
+      "dano",
+      "radiante"
+    ]
+  },
+  {
+    "id": "sapping-sting",
+    "name": "Ferrão Enfraquecedor",
+    "level": 0,
+    "school": "Necromancia",
+    "casting_time": "Ação",
+    "range": "9 m (30 pés)",
+    "components": [
+      "V",
+      "S"
+    ],
+    "material_components": null,
+    "duration": "Instantânea",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Enfraquece a vitalidade de uma criatura, causando dano necrótico e derrubando-a.",
+    "description": "Escolha uma criatura que você veja no alcance. Ela faz um teste de resistência de Constituição; se falhar, sofre dano necrótico e fica caída. A magia não exige que o alvo seja de um tamanho específico.",
+    "effect_summary": "",
+    "damage": "1d4 necrótico",
+    "attack_or_save": "Teste de resistência de Constituição",
+    "saving_throw": "Constituição",
+    "conditions": [
+      "caido"
+    ],
+    "upcast": null,
+    "scaling": "O dano aumenta em 1d4 nos níveis de personagem 5 (2d4), 11 (3d4) e 17 (4d4).",
+    "source_id": "wildemount-2020",
+    "source_ids": [
+      "wildemount-2020"
+    ],
+    "source_page": 189,
+    "tags": [
+      "dano",
+      "necrótico",
+      "condição",
+      "dunamancia"
+    ]
+  },
+  {
+    "id": "shape-water",
+    "name": "Moldar Água",
+    "level": 0,
+    "school": "Transmutação",
+    "casting_time": "Ação",
+    "range": "9 m (30 pés)",
+    "components": [
+      "S"
+    ],
+    "material_components": null,
+    "duration": "Instantânea ou 1 hora",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Move e remodela uma porção de água ou altera sua aparência.",
+    "description": "Escolha água visível que caiba em um cubo de 1,5 m. Você pode deslocá-la até 1,5 m em qualquer direção, formar figuras simples e animá-las, mudar cor ou opacidade, ou congelá-la desde que nenhuma criatura esteja nela. Figuras e mudanças de aparência duram 1 hora; o deslocamento é instantâneo e não tem força para causar dano. Você pode manter até dois efeitos não instantâneos desta magia.",
+    "effect_summary": "",
+    "damage": "Sem dano causado",
+    "attack_or_save": "Não exige ataque nem teste de resistência",
+    "saving_throw": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "ee-player-companion-2015",
+    "source_ids": [
+      "ee-player-companion-2015",
+      "xanathar-2017"
+    ],
+    "source_page": null,
+    "tags": [
+      "utilidade",
+      "água",
+      "controle ambiental"
+    ]
+  },
+  {
+    "id": "shillelagh",
+    "name": "Clava Mágica",
+    "level": 0,
+    "school": "Transmutação",
+    "casting_time": "Ação bônus",
+    "range": "Toque",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "material_components": "Folha de visco, folha de trevo e uma clava ou bordão.",
+    "duration": "1 minuto",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Reveste uma clava ou bordão com magia, alterando seu dano e o atributo usado nos ataques.",
+    "description": "Toque uma clava ou bordão que esteja segurando. Até a magia terminar, a arma se torna mágica, seu dado de dano passa a ser 1d8 se ainda não for maior, e você pode usar seu atributo de conjuração em vez de Força nas jogadas de ataque e dano com ela. A magia termina se você conjurá-la novamente ou soltar a arma.",
+    "effect_summary": "",
+    "damage": "A arma causa 1d8 + modificador do atributo de conjuração (ou mantém um dado maior que já possua)",
+    "attack_or_save": "Ataque corpo a corpo com arma",
+    "saving_throw": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": "Não possui progressão por nível de personagem.",
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 275,
+    "tags": [
+      "arma",
+      "dano",
+      "ação bônus",
+      "magia"
+    ]
+  },
+  {
+    "id": "shocking-grasp",
+    "name": "Toque Chocante",
+    "level": 0,
+    "school": "Evocação",
+    "casting_time": "Ação",
+    "range": "Toque",
+    "components": [
+      "V",
+      "S"
+    ],
+    "material_components": null,
+    "duration": "Instantânea",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Um toque elétrico causa dano e impede que o alvo reaja imediatamente.",
+    "description": "Faça um ataque mágico corpo a corpo contra uma criatura. Você tem vantagem na jogada de ataque se o alvo estiver usando armadura de metal. Ao acertar, ele sofre dano elétrico e não pode realizar reações até o início do próximo turno dele.",
+    "effect_summary": "",
+    "damage": "1d8 elétrico",
+    "attack_or_save": "Ataque mágico corpo a corpo",
+    "saving_throw": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": "O dano aumenta em 1d8 nos níveis de personagem 5 (2d8), 11 (3d8) e 17 (4d8).",
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 275,
+    "tags": [
+      "dano",
+      "elétrico",
+      "nega reações"
+    ]
+  },
+  {
+    "id": "spare-the-dying",
+    "name": "Poupar os Moribundos",
+    "level": 0,
+    "school": "Necromancia",
+    "casting_time": "Ação",
+    "range": "Toque",
+    "components": [
+      "V",
+      "S"
+    ],
+    "material_components": null,
+    "duration": "Instantânea",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Estabiliza uma criatura viva que esteja com 0 pontos de vida.",
+    "description": "Toque uma criatura viva com 0 pontos de vida. Ela fica estável e deixa de fazer testes de resistência contra a morte enquanto permanecer nessa condição. A magia não restaura pontos de vida e não funciona em mortos-vivos ou constructos.",
+    "effect_summary": "",
+    "damage": "Sem dano causado",
+    "attack_or_save": "Não exige ataque nem teste de resistência",
+    "saving_throw": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 277,
+    "tags": [
+      "suporte",
+      "estabilização",
+      "cura"
+    ]
+  },
+  {
+    "id": "sword-burst",
+    "name": "Explosão de Espadas",
+    "level": 0,
+    "school": "Conjuração",
+    "casting_time": "Ação",
+    "range": "Pessoal (raio de 1,5 m)",
+    "components": [
+      "V"
+    ],
+    "material_components": null,
+    "duration": "Instantânea",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Uma roda de lâminas espectrais atinge todas as outras criaturas muito próximas de você.",
+    "description": "Você cria um círculo momentâneo de lâminas espectrais ao seu redor. Cada outra criatura a até 1,5 m faz um teste de resistência de Destreza; quem falhar sofre dano de força.",
+    "effect_summary": "",
+    "damage": "1d6 força por criatura",
+    "attack_or_save": "Teste de resistência de Destreza",
+    "saving_throw": "Destreza",
+    "conditions": [],
+    "upcast": null,
+    "scaling": "O dano aumenta em 1d6 nos níveis de personagem 5 (2d6), 11 (3d6) e 17 (4d6).",
+    "source_id": "scag-2015",
+    "source_ids": [
+      "scag-2015",
+      "tasha-2020"
+    ],
+    "source_page": 143,
+    "tags": [
+      "dano",
+      "força",
+      "área"
+    ]
+  },
+  {
+    "id": "thaumaturgy",
+    "name": "Taumaturgia",
+    "level": 0,
+    "school": "Transmutação",
+    "casting_time": "Ação",
+    "range": "9 m (30 pés)",
+    "components": [
+      "V"
+    ],
+    "material_components": null,
+    "duration": "Até 1 minuto",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Produz pequenas manifestações sobrenaturais, como voz ampliada, tremores ou alterações visuais.",
+    "description": "Escolha um efeito menor: sua voz fica muito mais alta por até 1 minuto; chamas tremulam ou mudam de cor; o chão treme de forma inofensiva; um som surge de um ponto; uma porta ou janela destrancada bate; ou seus olhos mudam de aparência. Você pode manter até três efeitos não instantâneos ao mesmo tempo.",
+    "effect_summary": "",
+    "damage": "Sem dano causado",
+    "attack_or_save": "Não exige ataque nem teste de resistência",
+    "saving_throw": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 282,
+    "tags": [
+      "utilidade",
+      "divino",
+      "efeitos sensoriais"
+    ]
+  },
+  {
+    "id": "thorn-whip",
+    "name": "Chicote de Espinhos",
+    "level": 0,
+    "school": "Transmutação",
+    "casting_time": "Ação",
+    "range": "9 m (30 pés)",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "material_components": "O caule de uma planta com espinhos.",
+    "duration": "Instantânea",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Um chicote vegetal atinge uma criatura, causa dano perfurante e pode puxá-la.",
+    "description": "Faça um ataque mágico corpo a corpo contra uma criatura no alcance. Ao acertar, ela sofre dano perfurante. Se for Grande ou menor, você também pode puxá-la até 3 m em sua direção.",
+    "effect_summary": "",
+    "damage": "1d6 perfurante",
+    "attack_or_save": "Ataque mágico corpo a corpo",
+    "saving_throw": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": "O dano aumenta em 1d6 nos níveis de personagem 5 (2d6), 11 (3d6) e 17 (4d6).",
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 282,
+    "tags": [
+      "dano",
+      "perfurante",
+      "movimento"
+    ]
+  },
+  {
+    "id": "thunderclap",
+    "name": "Estrondo",
+    "level": 0,
+    "school": "Evocação",
+    "casting_time": "Ação",
+    "range": "Pessoal (raio de 1,5 m)",
+    "components": [
+      "S"
+    ],
+    "material_components": null,
+    "duration": "Instantânea",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Uma explosão de som atinge as criaturas próximas e pode ser ouvida a grande distância.",
+    "description": "Você cria um estalo trovejante audível a até 30 m. Cada outra criatura a até 1,5 m faz um teste de resistência de Constituição; quem falhar sofre dano trovejante.",
+    "effect_summary": "",
+    "damage": "1d6 trovejante",
+    "attack_or_save": "Teste de resistência de Constituição",
+    "saving_throw": "Constituição",
+    "conditions": [],
+    "upcast": null,
+    "scaling": "O dano aumenta em 1d6 nos níveis de personagem 5 (2d6), 11 (3d6) e 17 (4d6).",
+    "source_id": "ee-player-companion-2015",
+    "source_ids": [
+      "ee-player-companion-2015",
+      "xanathar-2017"
+    ],
+    "source_page": 22,
+    "tags": [
+      "dano",
+      "trovejante",
+      "área",
+      "som"
+    ]
+  },
+  {
+    "id": "toll-the-dead",
+    "name": "Dobrar dos Mortos",
+    "level": 0,
+    "school": "Necromancia",
+    "casting_time": "Ação",
+    "range": "18 m (60 pés)",
+    "components": [
+      "V",
+      "S"
+    ],
+    "material_components": null,
+    "duration": "Instantânea",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Um sino fúnebre atinge a mente de uma criatura; o dano é maior se ela já estiver ferida.",
+    "description": "Escolha uma criatura que você veja no alcance. Ela faz um teste de resistência de Sabedoria; se falhar, sofre dano necrótico. Se já tiver perdido qualquer quantidade de pontos de vida, o dado de dano é maior.",
+    "effect_summary": "",
+    "damage": "1d8 necrótico se estiver com todos os PV; 1d12 necrótico se já tiver perdido PV",
+    "attack_or_save": "Teste de resistência de Sabedoria",
+    "saving_throw": "Sabedoria",
+    "conditions": [],
+    "upcast": null,
+    "scaling": "O dano aumenta um dado nos níveis 5 (2d8 ou 2d12), 11 (3d8 ou 3d12) e 17 (4d8 ou 4d12).",
+    "source_id": "xanathar-2017",
+    "source_ids": [
+      "xanathar-2017"
+    ],
+    "source_page": 169,
+    "tags": [
+      "dano",
+      "necrótico",
+      "alvo ferido"
+    ]
+  },
+  {
+    "id": "true-strike",
+    "name": "Ataque Certeiro",
+    "level": 0,
+    "school": "Adivinhação",
+    "casting_time": "Ação",
+    "range": "9 m (30 pés)",
+    "components": [
+      "S"
+    ],
+    "material_components": null,
+    "duration": "Concentração, até 1 rodada",
+    "concentration": true,
+    "ritual": false,
+    "summary": "Você observa um alvo para antecipar seus movimentos e melhorar seu próximo ataque contra ele.",
+    "description": "Escolha uma criatura que você veja no alcance. Até o fim da magia, você lê seus movimentos; no seu próximo turno, terá vantagem na primeira jogada de ataque que fizer contra esse alvo, desde que a magia ainda não tenha terminado.",
+    "effect_summary": "",
+    "damage": "Sem dano causado",
+    "attack_or_save": "Não exige ataque nem teste de resistência",
+    "saving_throw": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 284,
+    "tags": [
+      "suporte",
+      "vantagem",
+      "concentração"
+    ]
+  },
+  {
+    "id": "vicious-mockery",
+    "name": "Zombaria Viciosa",
+    "level": 0,
+    "school": "Encantamento",
+    "casting_time": "Ação",
+    "range": "18 m (60 pés)",
+    "components": [
+      "V"
+    ],
+    "material_components": null,
+    "duration": "Instantânea",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Uma insulto carregado de magia causa dano psíquico e atrapalha o próximo ataque do alvo.",
+    "description": "Escolha uma criatura que possa ouvir você e que esteja no alcance. Ela faz um teste de resistência de Sabedoria; se falhar, sofre dano psíquico e tem desvantagem na próxima jogada de ataque que fizer antes do fim do próximo turno dela.",
+    "effect_summary": "",
+    "damage": "1d4 psíquico",
+    "attack_or_save": "Teste de resistência de Sabedoria",
+    "saving_throw": "Sabedoria",
+    "conditions": [],
+    "upcast": null,
+    "scaling": "O dano aumenta em 1d4 nos níveis de personagem 5 (2d4), 11 (3d4) e 17 (4d4).",
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 285,
+    "tags": [
+      "dano",
+      "psíquico",
+      "debuff"
+    ]
+  },
+  {
+    "id": "word-of-radiance",
+    "name": "Palavra Radiante",
+    "level": 0,
+    "school": "Evocação",
+    "casting_time": "Ação",
+    "range": "1,5 m",
+    "components": [
+      "V",
+      "M"
+    ],
+    "material_components": "Um símbolo sagrado.",
+    "duration": "Instantânea",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Uma palavra divina irradia luz ardente e fere as criaturas escolhidas ao seu redor.",
+    "description": "Você pronuncia uma palavra divina. Cada criatura à sua escolha que você consiga ver a até 1,5 m faz um teste de resistência de Constituição; quem falhar sofre dano radiante.",
+    "effect_summary": "",
+    "damage": "1d6 radiante por criatura",
+    "attack_or_save": "Teste de resistência de Constituição",
+    "saving_throw": "Constituição",
+    "conditions": [],
+    "upcast": null,
+    "scaling": "O dano aumenta em 1d6 nos níveis de personagem 5 (2d6), 11 (3d6) e 17 (4d6).",
+    "source_id": "xanathar-2017",
+    "source_ids": [
+      "xanathar-2017"
+    ],
+    "source_page": 171,
+    "tags": [
+      "dano",
+      "radiante",
+      "área"
+    ]
+  }
+]
