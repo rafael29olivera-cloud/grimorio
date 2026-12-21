@@ -183,6 +183,13 @@
         "null"
       ],
       "description": "Tipo de jogada de ataque realizada pela magia, quando aplicável."
+    },
+    "healing": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Resumo dos pontos de vida restaurados pela magia, quando aplicável."
     }
   },
   "additionalProperties": false
