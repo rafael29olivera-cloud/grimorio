@@ -18,6 +18,12 @@ O repositório começa pela estrutura da aplicação. O catálogo de magias aind
 - `data/conditions.json`: glossário de condições.
 - `data/spells/circle-0.json` a `circle-9.json`: registros separados por círculo.
 
+## Filtros e navegação
+
+A página apresenta o catálogo completo quando nenhum filtro está ativo. A pesquisa textual localiza magias pelo nome e pelos resumos. Os filtros podem ser combinados: classe, subclasse, círculo e fonte. Ao escolher apenas uma classe, entram também as magias que ela recebe por subclasses; ao selecionar uma subclasse, permanecem as opções gerais da classe e as específicas daquela subclasse. O botão **Ver grimório completo** remove todos os filtros.
+
+O seletor de subclasses foi preenchido com as 117 subclasses/especializações já catalogadas no Compêndio de Personagens. Os projetos continuam independentes: os dados foram copiados para este repositório e serão mantidos aqui.
+
 ## Modelo previsto para cada magia
 
 Cada registro de magia poderá conter:
@@ -30,7 +36,7 @@ Cada registro de magia poderá conter:
 - Progressão quando conjurada em círculos superiores.
 - Fonte bibliográfica e página.
 
-As permissões de acesso ficam em `data/access.json`, e não duplicadas dentro do cadastro da magia. Tipos previstos: `class_list`, `expanded_list`, `always_prepared`, `additional_known` e `special_access`. Uma relação pode ter `subclass_id` para representar uma concessão específica de subclasse.
+O formato de cada registro está documentado em `data/spell-schema.json`. As permissões de acesso ficam em `data/access.json`, e não duplicadas dentro do cadastro da magia. Tipos previstos: `class_list`, `expanded_list`, `always_prepared`, `additional_known` e `special_access`. Uma relação pode ter `subclass_id` para representar uma concessão específica de subclasse.
 
 ## Desenvolvimento
 
