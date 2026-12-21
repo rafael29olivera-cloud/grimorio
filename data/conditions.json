@@ -38,5 +38,15 @@
     "id": "incapacitated",
     "name": "Incapacitado",
     "summary": "A criatura não pode realizar ações nem reações."
+  },
+  {
+    "id": "deafened",
+    "name": "Surdo",
+    "summary": "A criatura não consegue ouvir e falha automaticamente em testes que dependam da audição."
+  },
+  {
+    "id": "paralyzed",
+    "name": "Paralisado",
+    "summary": "A criatura fica incapacitada, não pode se mover nem falar, falha em testes de resistência de Força e Destreza; ataques contra ela têm vantagem e ataques corpo a corpo que acertem a até 1,5 m são críticos."
   }
 ]
