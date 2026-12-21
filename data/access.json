@@ -2649,8 +2649,8 @@
     "class_id": "fighter",
     "type": "special_access",
     "subclass_id": "eldritch-knight",
-    "note": "Antecedente Dimir: a tabela de magias da guilda acrescenta esta magia à lista da classe se o personagem possuir Conjuração ou Magia de Pacto.",
-    "minimum_level": 1,
+    "note": "Antecedente de guilda de Ravnica: adiciona esta magia à lista da classe de conjuração do personagem, caso possua Conjuração (por exemplo, Cavaleiro Arcano). Não é automaticamente conhecida ou preparada.",
+    "minimum_level": 3,
     "feature_name": "Magias da Guilda Dimir",
     "source_id": "guildmasters-ravnica-2018"
   },
@@ -2659,8 +2659,8 @@
     "class_id": "rogue",
     "type": "special_access",
     "subclass_id": "arcane-trickster",
-    "note": "Antecedente Dimir: a tabela de magias da guilda acrescenta esta magia à lista da classe se o personagem possuir Conjuração ou Magia de Pacto.",
-    "minimum_level": 1,
+    "note": "Antecedente de guilda de Ravnica: adiciona esta magia à lista da classe de conjuração do personagem, caso possua Conjuração (por exemplo, Trapaceiro Arcano). Não é automaticamente conhecida ou preparada.",
+    "minimum_level": 3,
     "feature_name": "Magias da Guilda Dimir",
     "source_id": "guildmasters-ravnica-2018"
   },
@@ -3040,8 +3040,9 @@
     "type": "special_access",
     "feature_name": "Magias da Guilda Dimir",
     "source_id": "guildmasters-ravnica-2018",
-    "note": "O antecedente da Guilda Dimir adiciona Mãos Mágicas e Codificar Pensamentos à lista da classe de conjuração do personagem, caso ele possua a característica Conjuração ou Magia de Pacto.",
-    "subclass_id": "eldritch-knight"
+    "note": "Antecedente de guilda de Ravnica: adiciona esta magia à lista da classe de conjuração do personagem, caso possua Conjuração (por exemplo, Cavaleiro Arcano). Não é automaticamente conhecida ou preparada.",
+    "subclass_id": "eldritch-knight",
+    "minimum_level": 3
   },
   {
     "spell_id": "mage-hand",
@@ -3049,8 +3050,9 @@
     "type": "special_access",
     "feature_name": "Magias da Guilda Dimir",
     "source_id": "guildmasters-ravnica-2018",
-    "note": "O antecedente da Guilda Dimir adiciona Mãos Mágicas e Codificar Pensamentos à lista da classe de conjuração do personagem, caso ele possua a característica Conjuração ou Magia de Pacto.",
-    "subclass_id": "arcane-trickster"
+    "note": "Antecedente de guilda de Ravnica: adiciona esta magia à lista da classe de conjuração do personagem, caso possua Conjuração (por exemplo, Trapaceiro Arcano). Não é automaticamente conhecida ou preparada.",
+    "subclass_id": "arcane-trickster",
+    "minimum_level": 3
   },
   {
     "spell_id": "mage-hand",
@@ -5099,7 +5101,7 @@
     "subclass_id": "genie",
     "feature_name": "Lista Expandida do Gênio",
     "source_id": "tasha-2020",
-    "note": "Disponível ao Bruxo do Gênio cujo patrono é do tipo Dao; não é automaticamente conhecida.",
+    "note": "Magia da lista expandida geral do Gênio, disponível a todos os tipos de patrono; não é automaticamente conhecida.",
     "minimum_level": 1
   },
   {
@@ -7625,7 +7627,9 @@
     "type": "special_access",
     "feature_name": "Magias da Guilda Azorius",
     "source_id": "guildmasters-ravnica-2018",
-    "note": "Antecedente de guilda de Ravnica: a magia é adicionada à lista da classe se o personagem tiver Conjuração ou Magia de Pacto; não é automaticamente conhecida ou preparada."
+    "note": "Antecedente de guilda de Ravnica: adiciona esta magia à lista da classe de conjuração do personagem, caso possua Conjuração (por exemplo, Cavaleiro Arcano). Não é automaticamente conhecida ou preparada.",
+    "subclass_id": "eldritch-knight",
+    "minimum_level": 3
   },
   {
     "spell_id": "command",
@@ -7649,7 +7653,9 @@
     "type": "special_access",
     "feature_name": "Magias da Guilda Azorius",
     "source_id": "guildmasters-ravnica-2018",
-    "note": "Antecedente de guilda de Ravnica: a magia é adicionada à lista da classe se o personagem tiver Conjuração ou Magia de Pacto; não é automaticamente conhecida ou preparada."
+    "note": "Antecedente de guilda de Ravnica: adiciona esta magia à lista da classe de conjuração do personagem, caso possua Conjuração (por exemplo, Trapaceiro Arcano). Não é automaticamente conhecida ou preparada.",
+    "subclass_id": "arcane-trickster",
+    "minimum_level": 3
   },
   {
     "spell_id": "command",
@@ -7713,7 +7719,9 @@
     "type": "special_access",
     "feature_name": "Magias da Guilda Azorius",
     "source_id": "guildmasters-ravnica-2018",
-    "note": "Antecedente de guilda de Ravnica: a magia é adicionada à lista da classe se o personagem tiver Conjuração ou Magia de Pacto; não é automaticamente conhecida ou preparada."
+    "note": "Antecedente de guilda de Ravnica: adiciona esta magia à lista da classe de conjuração do personagem, caso possua Conjuração (por exemplo, Cavaleiro Arcano). Não é automaticamente conhecida ou preparada.",
+    "subclass_id": "eldritch-knight",
+    "minimum_level": 3
   },
   {
     "spell_id": "ensnaring-strike",
@@ -7737,7 +7745,9 @@
     "type": "special_access",
     "feature_name": "Magias da Guilda Azorius",
     "source_id": "guildmasters-ravnica-2018",
-    "note": "Antecedente de guilda de Ravnica: a magia é adicionada à lista da classe se o personagem tiver Conjuração ou Magia de Pacto; não é automaticamente conhecida ou preparada."
+    "note": "Antecedente de guilda de Ravnica: adiciona esta magia à lista da classe de conjuração do personagem, caso possua Conjuração (por exemplo, Trapaceiro Arcano). Não é automaticamente conhecida ou preparada.",
+    "subclass_id": "arcane-trickster",
+    "minimum_level": 3
   },
   {
     "spell_id": "ensnaring-strike",
@@ -7801,7 +7811,9 @@
     "type": "special_access",
     "feature_name": "Magias da Guilda Boros",
     "source_id": "guildmasters-ravnica-2018",
-    "note": "Antecedente de guilda de Ravnica: a magia é adicionada à lista da classe se o personagem tiver Conjuração ou Magia de Pacto; não é automaticamente conhecida ou preparada."
+    "note": "Antecedente de guilda de Ravnica: adiciona esta magia à lista da classe de conjuração do personagem, caso possua Conjuração (por exemplo, Cavaleiro Arcano). Não é automaticamente conhecida ou preparada.",
+    "subclass_id": "eldritch-knight",
+    "minimum_level": 3
   },
   {
     "spell_id": "guiding-bolt",
@@ -7825,7 +7837,9 @@
     "type": "special_access",
     "feature_name": "Magias da Guilda Boros",
     "source_id": "guildmasters-ravnica-2018",
-    "note": "Antecedente de guilda de Ravnica: a magia é adicionada à lista da classe se o personagem tiver Conjuração ou Magia de Pacto; não é automaticamente conhecida ou preparada."
+    "note": "Antecedente de guilda de Ravnica: adiciona esta magia à lista da classe de conjuração do personagem, caso possua Conjuração (por exemplo, Trapaceiro Arcano). Não é automaticamente conhecida ou preparada.",
+    "subclass_id": "arcane-trickster",
+    "minimum_level": 3
   },
   {
     "spell_id": "guiding-bolt",
@@ -7889,7 +7903,9 @@
     "type": "special_access",
     "feature_name": "Magias da Guilda Boros",
     "source_id": "guildmasters-ravnica-2018",
-    "note": "Antecedente de guilda de Ravnica: a magia é adicionada à lista da classe se o personagem tiver Conjuração ou Magia de Pacto; não é automaticamente conhecida ou preparada."
+    "note": "Antecedente de guilda de Ravnica: adiciona esta magia à lista da classe de conjuração do personagem, caso possua Conjuração (por exemplo, Cavaleiro Arcano). Não é automaticamente conhecida ou preparada.",
+    "subclass_id": "eldritch-knight",
+    "minimum_level": 3
   },
   {
     "spell_id": "heroism",
@@ -7913,7 +7929,9 @@
     "type": "special_access",
     "feature_name": "Magias da Guilda Boros",
     "source_id": "guildmasters-ravnica-2018",
-    "note": "Antecedente de guilda de Ravnica: a magia é adicionada à lista da classe se o personagem tiver Conjuração ou Magia de Pacto; não é automaticamente conhecida ou preparada."
+    "note": "Antecedente de guilda de Ravnica: adiciona esta magia à lista da classe de conjuração do personagem, caso possua Conjuração (por exemplo, Trapaceiro Arcano). Não é automaticamente conhecida ou preparada.",
+    "subclass_id": "arcane-trickster",
+    "minimum_level": 3
   },
   {
     "spell_id": "heroism",
@@ -7977,7 +7995,9 @@
     "type": "special_access",
     "feature_name": "Magias da Guilda Dimir",
     "source_id": "guildmasters-ravnica-2018",
-    "note": "Antecedente de guilda de Ravnica: a magia é adicionada à lista da classe se o personagem tiver Conjuração ou Magia de Pacto; não é automaticamente conhecida ou preparada."
+    "note": "Antecedente de guilda de Ravnica: adiciona esta magia à lista da classe de conjuração do personagem, caso possua Conjuração (por exemplo, Cavaleiro Arcano). Não é automaticamente conhecida ou preparada.",
+    "subclass_id": "eldritch-knight",
+    "minimum_level": 3
   },
   {
     "spell_id": "disguise-self",
@@ -8001,7 +8021,9 @@
     "type": "special_access",
     "feature_name": "Magias da Guilda Dimir",
     "source_id": "guildmasters-ravnica-2018",
-    "note": "Antecedente de guilda de Ravnica: a magia é adicionada à lista da classe se o personagem tiver Conjuração ou Magia de Pacto; não é automaticamente conhecida ou preparada."
+    "note": "Antecedente de guilda de Ravnica: adiciona esta magia à lista da classe de conjuração do personagem, caso possua Conjuração (por exemplo, Trapaceiro Arcano). Não é automaticamente conhecida ou preparada.",
+    "subclass_id": "arcane-trickster",
+    "minimum_level": 3
   },
   {
     "spell_id": "disguise-self",
@@ -8065,7 +8087,9 @@
     "type": "special_access",
     "feature_name": "Magias da Guilda Dimir",
     "source_id": "guildmasters-ravnica-2018",
-    "note": "Antecedente de guilda de Ravnica: a magia é adicionada à lista da classe se o personagem tiver Conjuração ou Magia de Pacto; não é automaticamente conhecida ou preparada."
+    "note": "Antecedente de guilda de Ravnica: adiciona esta magia à lista da classe de conjuração do personagem, caso possua Conjuração (por exemplo, Cavaleiro Arcano). Não é automaticamente conhecida ou preparada.",
+    "subclass_id": "eldritch-knight",
+    "minimum_level": 3
   },
   {
     "spell_id": "sleep",
@@ -8089,7 +8113,9 @@
     "type": "special_access",
     "feature_name": "Magias da Guilda Dimir",
     "source_id": "guildmasters-ravnica-2018",
-    "note": "Antecedente de guilda de Ravnica: a magia é adicionada à lista da classe se o personagem tiver Conjuração ou Magia de Pacto; não é automaticamente conhecida ou preparada."
+    "note": "Antecedente de guilda de Ravnica: adiciona esta magia à lista da classe de conjuração do personagem, caso possua Conjuração (por exemplo, Trapaceiro Arcano). Não é automaticamente conhecida ou preparada.",
+    "subclass_id": "arcane-trickster",
+    "minimum_level": 3
   },
   {
     "spell_id": "sleep",
@@ -8153,7 +8179,9 @@
     "type": "special_access",
     "feature_name": "Magias da Guilda Golgari",
     "source_id": "guildmasters-ravnica-2018",
-    "note": "Antecedente de guilda de Ravnica: a magia é adicionada à lista da classe se o personagem tiver Conjuração ou Magia de Pacto; não é automaticamente conhecida ou preparada."
+    "note": "Antecedente de guilda de Ravnica: adiciona esta magia à lista da classe de conjuração do personagem, caso possua Conjuração (por exemplo, Cavaleiro Arcano). Não é automaticamente conhecida ou preparada.",
+    "subclass_id": "eldritch-knight",
+    "minimum_level": 3
   },
   {
     "spell_id": "entangle",
@@ -8177,7 +8205,9 @@
     "type": "special_access",
     "feature_name": "Magias da Guilda Golgari",
     "source_id": "guildmasters-ravnica-2018",
-    "note": "Antecedente de guilda de Ravnica: a magia é adicionada à lista da classe se o personagem tiver Conjuração ou Magia de Pacto; não é automaticamente conhecida ou preparada."
+    "note": "Antecedente de guilda de Ravnica: adiciona esta magia à lista da classe de conjuração do personagem, caso possua Conjuração (por exemplo, Trapaceiro Arcano). Não é automaticamente conhecida ou preparada.",
+    "subclass_id": "arcane-trickster",
+    "minimum_level": 3
   },
   {
     "spell_id": "entangle",
@@ -8241,7 +8271,9 @@
     "type": "special_access",
     "feature_name": "Magias da Guilda Golgari",
     "source_id": "guildmasters-ravnica-2018",
-    "note": "Antecedente de guilda de Ravnica: a magia é adicionada à lista da classe se o personagem tiver Conjuração ou Magia de Pacto; não é automaticamente conhecida ou preparada."
+    "note": "Antecedente de guilda de Ravnica: adiciona esta magia à lista da classe de conjuração do personagem, caso possua Conjuração (por exemplo, Cavaleiro Arcano). Não é automaticamente conhecida ou preparada.",
+    "subclass_id": "eldritch-knight",
+    "minimum_level": 3
   },
   {
     "spell_id": "ray-of-sickness",
@@ -8265,7 +8297,9 @@
     "type": "special_access",
     "feature_name": "Magias da Guilda Golgari",
     "source_id": "guildmasters-ravnica-2018",
-    "note": "Antecedente de guilda de Ravnica: a magia é adicionada à lista da classe se o personagem tiver Conjuração ou Magia de Pacto; não é automaticamente conhecida ou preparada."
+    "note": "Antecedente de guilda de Ravnica: adiciona esta magia à lista da classe de conjuração do personagem, caso possua Conjuração (por exemplo, Trapaceiro Arcano). Não é automaticamente conhecida ou preparada.",
+    "subclass_id": "arcane-trickster",
+    "minimum_level": 3
   },
   {
     "spell_id": "ray-of-sickness",
@@ -8329,7 +8363,9 @@
     "type": "special_access",
     "feature_name": "Magias da Guilda Gruul",
     "source_id": "guildmasters-ravnica-2018",
-    "note": "Antecedente de guilda de Ravnica: a magia é adicionada à lista da classe se o personagem tiver Conjuração ou Magia de Pacto; não é automaticamente conhecida ou preparada."
+    "note": "Antecedente de guilda de Ravnica: adiciona esta magia à lista da classe de conjuração do personagem, caso possua Conjuração (por exemplo, Cavaleiro Arcano). Não é automaticamente conhecida ou preparada.",
+    "subclass_id": "eldritch-knight",
+    "minimum_level": 3
   },
   {
     "spell_id": "compelled-duel",
@@ -8353,7 +8389,9 @@
     "type": "special_access",
     "feature_name": "Magias da Guilda Gruul",
     "source_id": "guildmasters-ravnica-2018",
-    "note": "Antecedente de guilda de Ravnica: a magia é adicionada à lista da classe se o personagem tiver Conjuração ou Magia de Pacto; não é automaticamente conhecida ou preparada."
+    "note": "Antecedente de guilda de Ravnica: adiciona esta magia à lista da classe de conjuração do personagem, caso possua Conjuração (por exemplo, Trapaceiro Arcano). Não é automaticamente conhecida ou preparada.",
+    "subclass_id": "arcane-trickster",
+    "minimum_level": 3
   },
   {
     "spell_id": "compelled-duel",
@@ -8417,7 +8455,9 @@
     "type": "special_access",
     "feature_name": "Magias da Guilda Gruul",
     "source_id": "guildmasters-ravnica-2018",
-    "note": "Antecedente de guilda de Ravnica: a magia é adicionada à lista da classe se o personagem tiver Conjuração ou Magia de Pacto; não é automaticamente conhecida ou preparada."
+    "note": "Antecedente de guilda de Ravnica: adiciona esta magia à lista da classe de conjuração do personagem, caso possua Conjuração (por exemplo, Cavaleiro Arcano). Não é automaticamente conhecida ou preparada.",
+    "subclass_id": "eldritch-knight",
+    "minimum_level": 3
   },
   {
     "spell_id": "speak-with-animals",
@@ -8441,7 +8481,9 @@
     "type": "special_access",
     "feature_name": "Magias da Guilda Gruul",
     "source_id": "guildmasters-ravnica-2018",
-    "note": "Antecedente de guilda de Ravnica: a magia é adicionada à lista da classe se o personagem tiver Conjuração ou Magia de Pacto; não é automaticamente conhecida ou preparada."
+    "note": "Antecedente de guilda de Ravnica: adiciona esta magia à lista da classe de conjuração do personagem, caso possua Conjuração (por exemplo, Trapaceiro Arcano). Não é automaticamente conhecida ou preparada.",
+    "subclass_id": "arcane-trickster",
+    "minimum_level": 3
   },
   {
     "spell_id": "speak-with-animals",
@@ -8505,7 +8547,9 @@
     "type": "special_access",
     "feature_name": "Magias da Guilda Gruul",
     "source_id": "guildmasters-ravnica-2018",
-    "note": "Antecedente de guilda de Ravnica: a magia é adicionada à lista da classe se o personagem tiver Conjuração ou Magia de Pacto; não é automaticamente conhecida ou preparada."
+    "note": "Antecedente de guilda de Ravnica: adiciona esta magia à lista da classe de conjuração do personagem, caso possua Conjuração (por exemplo, Cavaleiro Arcano). Não é automaticamente conhecida ou preparada.",
+    "subclass_id": "eldritch-knight",
+    "minimum_level": 3
   },
   {
     "spell_id": "thunderwave",
@@ -8529,7 +8573,9 @@
     "type": "special_access",
     "feature_name": "Magias da Guilda Gruul",
     "source_id": "guildmasters-ravnica-2018",
-    "note": "Antecedente de guilda de Ravnica: a magia é adicionada à lista da classe se o personagem tiver Conjuração ou Magia de Pacto; não é automaticamente conhecida ou preparada."
+    "note": "Antecedente de guilda de Ravnica: adiciona esta magia à lista da classe de conjuração do personagem, caso possua Conjuração (por exemplo, Trapaceiro Arcano). Não é automaticamente conhecida ou preparada.",
+    "subclass_id": "arcane-trickster",
+    "minimum_level": 3
   },
   {
     "spell_id": "thunderwave",
@@ -8593,7 +8639,9 @@
     "type": "special_access",
     "feature_name": "Magias da Guilda Izzet",
     "source_id": "guildmasters-ravnica-2018",
-    "note": "Antecedente de guilda de Ravnica: a magia é adicionada à lista da classe se o personagem tiver Conjuração ou Magia de Pacto; não é automaticamente conhecida ou preparada."
+    "note": "Antecedente de guilda de Ravnica: adiciona esta magia à lista da classe de conjuração do personagem, caso possua Conjuração (por exemplo, Cavaleiro Arcano). Não é automaticamente conhecida ou preparada.",
+    "subclass_id": "eldritch-knight",
+    "minimum_level": 3
   },
   {
     "spell_id": "chaos-bolt",
@@ -8617,7 +8665,9 @@
     "type": "special_access",
     "feature_name": "Magias da Guilda Izzet",
     "source_id": "guildmasters-ravnica-2018",
-    "note": "Antecedente de guilda de Ravnica: a magia é adicionada à lista da classe se o personagem tiver Conjuração ou Magia de Pacto; não é automaticamente conhecida ou preparada."
+    "note": "Antecedente de guilda de Ravnica: adiciona esta magia à lista da classe de conjuração do personagem, caso possua Conjuração (por exemplo, Trapaceiro Arcano). Não é automaticamente conhecida ou preparada.",
+    "subclass_id": "arcane-trickster",
+    "minimum_level": 3
   },
   {
     "spell_id": "chaos-bolt",
@@ -8681,7 +8731,9 @@
     "type": "special_access",
     "feature_name": "Magias da Guilda Izzet",
     "source_id": "guildmasters-ravnica-2018",
-    "note": "Antecedente de guilda de Ravnica: a magia é adicionada à lista da classe se o personagem tiver Conjuração ou Magia de Pacto; não é automaticamente conhecida ou preparada."
+    "note": "Antecedente de guilda de Ravnica: adiciona esta magia à lista da classe de conjuração do personagem, caso possua Conjuração (por exemplo, Cavaleiro Arcano). Não é automaticamente conhecida ou preparada.",
+    "subclass_id": "eldritch-knight",
+    "minimum_level": 3
   },
   {
     "spell_id": "create-or-destroy-water",
@@ -8705,7 +8757,9 @@
     "type": "special_access",
     "feature_name": "Magias da Guilda Izzet",
     "source_id": "guildmasters-ravnica-2018",
-    "note": "Antecedente de guilda de Ravnica: a magia é adicionada à lista da classe se o personagem tiver Conjuração ou Magia de Pacto; não é automaticamente conhecida ou preparada."
+    "note": "Antecedente de guilda de Ravnica: adiciona esta magia à lista da classe de conjuração do personagem, caso possua Conjuração (por exemplo, Trapaceiro Arcano). Não é automaticamente conhecida ou preparada.",
+    "subclass_id": "arcane-trickster",
+    "minimum_level": 3
   },
   {
     "spell_id": "create-or-destroy-water",
@@ -8769,7 +8823,9 @@
     "type": "special_access",
     "feature_name": "Magias da Guilda Izzet",
     "source_id": "guildmasters-ravnica-2018",
-    "note": "Antecedente de guilda de Ravnica: a magia é adicionada à lista da classe se o personagem tiver Conjuração ou Magia de Pacto; não é automaticamente conhecida ou preparada."
+    "note": "Antecedente de guilda de Ravnica: adiciona esta magia à lista da classe de conjuração do personagem, caso possua Conjuração (por exemplo, Cavaleiro Arcano). Não é automaticamente conhecida ou preparada.",
+    "subclass_id": "eldritch-knight",
+    "minimum_level": 3
   },
   {
     "spell_id": "unseen-servant",
@@ -8793,7 +8849,9 @@
     "type": "special_access",
     "feature_name": "Magias da Guilda Izzet",
     "source_id": "guildmasters-ravnica-2018",
-    "note": "Antecedente de guilda de Ravnica: a magia é adicionada à lista da classe se o personagem tiver Conjuração ou Magia de Pacto; não é automaticamente conhecida ou preparada."
+    "note": "Antecedente de guilda de Ravnica: adiciona esta magia à lista da classe de conjuração do personagem, caso possua Conjuração (por exemplo, Trapaceiro Arcano). Não é automaticamente conhecida ou preparada.",
+    "subclass_id": "arcane-trickster",
+    "minimum_level": 3
   },
   {
     "spell_id": "unseen-servant",
@@ -8857,7 +8915,9 @@
     "type": "special_access",
     "feature_name": "Magias da Guilda Orzhov",
     "source_id": "guildmasters-ravnica-2018",
-    "note": "Antecedente de guilda de Ravnica: a magia é adicionada à lista da classe se o personagem tiver Conjuração ou Magia de Pacto; não é automaticamente conhecida ou preparada."
+    "note": "Antecedente de guilda de Ravnica: adiciona esta magia à lista da classe de conjuração do personagem, caso possua Conjuração (por exemplo, Cavaleiro Arcano). Não é automaticamente conhecida ou preparada.",
+    "subclass_id": "eldritch-knight",
+    "minimum_level": 3
   },
   {
     "spell_id": "command",
@@ -8881,7 +8941,9 @@
     "type": "special_access",
     "feature_name": "Magias da Guilda Orzhov",
     "source_id": "guildmasters-ravnica-2018",
-    "note": "Antecedente de guilda de Ravnica: a magia é adicionada à lista da classe se o personagem tiver Conjuração ou Magia de Pacto; não é automaticamente conhecida ou preparada."
+    "note": "Antecedente de guilda de Ravnica: adiciona esta magia à lista da classe de conjuração do personagem, caso possua Conjuração (por exemplo, Trapaceiro Arcano). Não é automaticamente conhecida ou preparada.",
+    "subclass_id": "arcane-trickster",
+    "minimum_level": 3
   },
   {
     "spell_id": "command",
@@ -8945,7 +9007,9 @@
     "type": "special_access",
     "feature_name": "Magias da Guilda Orzhov",
     "source_id": "guildmasters-ravnica-2018",
-    "note": "Antecedente de guilda de Ravnica: a magia é adicionada à lista da classe se o personagem tiver Conjuração ou Magia de Pacto; não é automaticamente conhecida ou preparada."
+    "note": "Antecedente de guilda de Ravnica: adiciona esta magia à lista da classe de conjuração do personagem, caso possua Conjuração (por exemplo, Cavaleiro Arcano). Não é automaticamente conhecida ou preparada.",
+    "subclass_id": "eldritch-knight",
+    "minimum_level": 3
   },
   {
     "spell_id": "illusory-script",
@@ -8969,7 +9033,9 @@
     "type": "special_access",
     "feature_name": "Magias da Guilda Orzhov",
     "source_id": "guildmasters-ravnica-2018",
-    "note": "Antecedente de guilda de Ravnica: a magia é adicionada à lista da classe se o personagem tiver Conjuração ou Magia de Pacto; não é automaticamente conhecida ou preparada."
+    "note": "Antecedente de guilda de Ravnica: adiciona esta magia à lista da classe de conjuração do personagem, caso possua Conjuração (por exemplo, Trapaceiro Arcano). Não é automaticamente conhecida ou preparada.",
+    "subclass_id": "arcane-trickster",
+    "minimum_level": 3
   },
   {
     "spell_id": "illusory-script",
@@ -9033,7 +9099,9 @@
     "type": "special_access",
     "feature_name": "Magias da Guilda Rakdos",
     "source_id": "guildmasters-ravnica-2018",
-    "note": "Antecedente de guilda de Ravnica: a magia é adicionada à lista da classe se o personagem tiver Conjuração ou Magia de Pacto; não é automaticamente conhecida ou preparada."
+    "note": "Antecedente de guilda de Ravnica: adiciona esta magia à lista da classe de conjuração do personagem, caso possua Conjuração (por exemplo, Cavaleiro Arcano). Não é automaticamente conhecida ou preparada.",
+    "subclass_id": "eldritch-knight",
+    "minimum_level": 3
   },
   {
     "spell_id": "burning-hands",
@@ -9057,7 +9125,9 @@
     "type": "special_access",
     "feature_name": "Magias da Guilda Rakdos",
     "source_id": "guildmasters-ravnica-2018",
-    "note": "Antecedente de guilda de Ravnica: a magia é adicionada à lista da classe se o personagem tiver Conjuração ou Magia de Pacto; não é automaticamente conhecida ou preparada."
+    "note": "Antecedente de guilda de Ravnica: adiciona esta magia à lista da classe de conjuração do personagem, caso possua Conjuração (por exemplo, Trapaceiro Arcano). Não é automaticamente conhecida ou preparada.",
+    "subclass_id": "arcane-trickster",
+    "minimum_level": 3
   },
   {
     "spell_id": "burning-hands",
@@ -9121,7 +9191,9 @@
     "type": "special_access",
     "feature_name": "Magias da Guilda Rakdos",
     "source_id": "guildmasters-ravnica-2018",
-    "note": "Antecedente de guilda de Ravnica: a magia é adicionada à lista da classe se o personagem tiver Conjuração ou Magia de Pacto; não é automaticamente conhecida ou preparada."
+    "note": "Antecedente de guilda de Ravnica: adiciona esta magia à lista da classe de conjuração do personagem, caso possua Conjuração (por exemplo, Cavaleiro Arcano). Não é automaticamente conhecida ou preparada.",
+    "subclass_id": "eldritch-knight",
+    "minimum_level": 3
   },
   {
     "spell_id": "dissonant-whispers",
@@ -9145,7 +9217,9 @@
     "type": "special_access",
     "feature_name": "Magias da Guilda Rakdos",
     "source_id": "guildmasters-ravnica-2018",
-    "note": "Antecedente de guilda de Ravnica: a magia é adicionada à lista da classe se o personagem tiver Conjuração ou Magia de Pacto; não é automaticamente conhecida ou preparada."
+    "note": "Antecedente de guilda de Ravnica: adiciona esta magia à lista da classe de conjuração do personagem, caso possua Conjuração (por exemplo, Trapaceiro Arcano). Não é automaticamente conhecida ou preparada.",
+    "subclass_id": "arcane-trickster",
+    "minimum_level": 3
   },
   {
     "spell_id": "dissonant-whispers",
@@ -9209,7 +9283,9 @@
     "type": "special_access",
     "feature_name": "Magias da Guilda Rakdos",
     "source_id": "guildmasters-ravnica-2018",
-    "note": "Antecedente de guilda de Ravnica: a magia é adicionada à lista da classe se o personagem tiver Conjuração ou Magia de Pacto; não é automaticamente conhecida ou preparada."
+    "note": "Antecedente de guilda de Ravnica: adiciona esta magia à lista da classe de conjuração do personagem, caso possua Conjuração (por exemplo, Cavaleiro Arcano). Não é automaticamente conhecida ou preparada.",
+    "subclass_id": "eldritch-knight",
+    "minimum_level": 3
   },
   {
     "spell_id": "hellish-rebuke",
@@ -9233,7 +9309,9 @@
     "type": "special_access",
     "feature_name": "Magias da Guilda Rakdos",
     "source_id": "guildmasters-ravnica-2018",
-    "note": "Antecedente de guilda de Ravnica: a magia é adicionada à lista da classe se o personagem tiver Conjuração ou Magia de Pacto; não é automaticamente conhecida ou preparada."
+    "note": "Antecedente de guilda de Ravnica: adiciona esta magia à lista da classe de conjuração do personagem, caso possua Conjuração (por exemplo, Trapaceiro Arcano). Não é automaticamente conhecida ou preparada.",
+    "subclass_id": "arcane-trickster",
+    "minimum_level": 3
   },
   {
     "spell_id": "hellish-rebuke",
@@ -9297,7 +9375,9 @@
     "type": "special_access",
     "feature_name": "Magias da Guilda Selesnya",
     "source_id": "guildmasters-ravnica-2018",
-    "note": "Antecedente de guilda de Ravnica: a magia é adicionada à lista da classe se o personagem tiver Conjuração ou Magia de Pacto; não é automaticamente conhecida ou preparada."
+    "note": "Antecedente de guilda de Ravnica: adiciona esta magia à lista da classe de conjuração do personagem, caso possua Conjuração (por exemplo, Cavaleiro Arcano). Não é automaticamente conhecida ou preparada.",
+    "subclass_id": "eldritch-knight",
+    "minimum_level": 3
   },
   {
     "spell_id": "animal-friendship",
@@ -9321,7 +9401,9 @@
     "type": "special_access",
     "feature_name": "Magias da Guilda Selesnya",
     "source_id": "guildmasters-ravnica-2018",
-    "note": "Antecedente de guilda de Ravnica: a magia é adicionada à lista da classe se o personagem tiver Conjuração ou Magia de Pacto; não é automaticamente conhecida ou preparada."
+    "note": "Antecedente de guilda de Ravnica: adiciona esta magia à lista da classe de conjuração do personagem, caso possua Conjuração (por exemplo, Trapaceiro Arcano). Não é automaticamente conhecida ou preparada.",
+    "subclass_id": "arcane-trickster",
+    "minimum_level": 3
   },
   {
     "spell_id": "animal-friendship",
@@ -9385,7 +9467,9 @@
     "type": "special_access",
     "feature_name": "Magias da Guilda Selesnya",
     "source_id": "guildmasters-ravnica-2018",
-    "note": "Antecedente de guilda de Ravnica: a magia é adicionada à lista da classe se o personagem tiver Conjuração ou Magia de Pacto; não é automaticamente conhecida ou preparada."
+    "note": "Antecedente de guilda de Ravnica: adiciona esta magia à lista da classe de conjuração do personagem, caso possua Conjuração (por exemplo, Cavaleiro Arcano). Não é automaticamente conhecida ou preparada.",
+    "subclass_id": "eldritch-knight",
+    "minimum_level": 3
   },
   {
     "spell_id": "charm-person",
@@ -9409,7 +9493,9 @@
     "type": "special_access",
     "feature_name": "Magias da Guilda Selesnya",
     "source_id": "guildmasters-ravnica-2018",
-    "note": "Antecedente de guilda de Ravnica: a magia é adicionada à lista da classe se o personagem tiver Conjuração ou Magia de Pacto; não é automaticamente conhecida ou preparada."
+    "note": "Antecedente de guilda de Ravnica: adiciona esta magia à lista da classe de conjuração do personagem, caso possua Conjuração (por exemplo, Trapaceiro Arcano). Não é automaticamente conhecida ou preparada.",
+    "subclass_id": "arcane-trickster",
+    "minimum_level": 3
   },
   {
     "spell_id": "charm-person",
@@ -9473,7 +9559,9 @@
     "type": "special_access",
     "feature_name": "Magias da Guilda Simic",
     "source_id": "guildmasters-ravnica-2018",
-    "note": "Antecedente de guilda de Ravnica: a magia é adicionada à lista da classe se o personagem tiver Conjuração ou Magia de Pacto; não é automaticamente conhecida ou preparada."
+    "note": "Antecedente de guilda de Ravnica: adiciona esta magia à lista da classe de conjuração do personagem, caso possua Conjuração (por exemplo, Cavaleiro Arcano). Não é automaticamente conhecida ou preparada.",
+    "subclass_id": "eldritch-knight",
+    "minimum_level": 3
   },
   {
     "spell_id": "detect-poison-and-disease",
@@ -9497,7 +9585,9 @@
     "type": "special_access",
     "feature_name": "Magias da Guilda Simic",
     "source_id": "guildmasters-ravnica-2018",
-    "note": "Antecedente de guilda de Ravnica: a magia é adicionada à lista da classe se o personagem tiver Conjuração ou Magia de Pacto; não é automaticamente conhecida ou preparada."
+    "note": "Antecedente de guilda de Ravnica: adiciona esta magia à lista da classe de conjuração do personagem, caso possua Conjuração (por exemplo, Trapaceiro Arcano). Não é automaticamente conhecida ou preparada.",
+    "subclass_id": "arcane-trickster",
+    "minimum_level": 3
   },
   {
     "spell_id": "detect-poison-and-disease",
@@ -9561,7 +9651,9 @@
     "type": "special_access",
     "feature_name": "Magias da Guilda Simic",
     "source_id": "guildmasters-ravnica-2018",
-    "note": "Antecedente de guilda de Ravnica: a magia é adicionada à lista da classe se o personagem tiver Conjuração ou Magia de Pacto; não é automaticamente conhecida ou preparada."
+    "note": "Antecedente de guilda de Ravnica: adiciona esta magia à lista da classe de conjuração do personagem, caso possua Conjuração (por exemplo, Cavaleiro Arcano). Não é automaticamente conhecida ou preparada.",
+    "subclass_id": "eldritch-knight",
+    "minimum_level": 3
   },
   {
     "spell_id": "expeditious-retreat",
@@ -9585,7 +9677,9 @@
     "type": "special_access",
     "feature_name": "Magias da Guilda Simic",
     "source_id": "guildmasters-ravnica-2018",
-    "note": "Antecedente de guilda de Ravnica: a magia é adicionada à lista da classe se o personagem tiver Conjuração ou Magia de Pacto; não é automaticamente conhecida ou preparada."
+    "note": "Antecedente de guilda de Ravnica: adiciona esta magia à lista da classe de conjuração do personagem, caso possua Conjuração (por exemplo, Trapaceiro Arcano). Não é automaticamente conhecida ou preparada.",
+    "subclass_id": "arcane-trickster",
+    "minimum_level": 3
   },
   {
     "spell_id": "expeditious-retreat",
@@ -9649,7 +9743,9 @@
     "type": "special_access",
     "feature_name": "Magias da Guilda Simic",
     "source_id": "guildmasters-ravnica-2018",
-    "note": "Antecedente de guilda de Ravnica: a magia é adicionada à lista da classe se o personagem tiver Conjuração ou Magia de Pacto; não é automaticamente conhecida ou preparada."
+    "note": "Antecedente de guilda de Ravnica: adiciona esta magia à lista da classe de conjuração do personagem, caso possua Conjuração (por exemplo, Cavaleiro Arcano). Não é automaticamente conhecida ou preparada.",
+    "subclass_id": "eldritch-knight",
+    "minimum_level": 3
   },
   {
     "spell_id": "jump",
@@ -9673,7 +9769,9 @@
     "type": "special_access",
     "feature_name": "Magias da Guilda Simic",
     "source_id": "guildmasters-ravnica-2018",
-    "note": "Antecedente de guilda de Ravnica: a magia é adicionada à lista da classe se o personagem tiver Conjuração ou Magia de Pacto; não é automaticamente conhecida ou preparada."
+    "note": "Antecedente de guilda de Ravnica: adiciona esta magia à lista da classe de conjuração do personagem, caso possua Conjuração (por exemplo, Trapaceiro Arcano). Não é automaticamente conhecida ou preparada.",
+    "subclass_id": "arcane-trickster",
+    "minimum_level": 3
   },
   {
     "spell_id": "jump",
