@@ -1,1 +1,1834 @@
-[]
+[
+  {
+    "id": "arcane-gate",
+    "name": "Portal Arcano",
+    "original_name": "Arcane Gate",
+    "level": 6,
+    "school": "Conjuração",
+    "casting_time": "1 ação",
+    "range": "152,4 m",
+    "components": [
+      "V",
+      "S"
+    ],
+    "material_components": null,
+    "duration": "Concentração, até 10 minutos",
+    "concentration": true,
+    "ritual": false,
+    "summary": "Cria dois portais conectados para transportar criaturas e objetos entre locais distantes.",
+    "description": "Escolha dois pontos no chão que você possa ver: um a até 3 m de você e outro a até 152,4 m. Em cada ponto surge um portal circular de 3 m de diâmetro. Criaturas e objetos que atravessem o lado ativo de um portal saem pelo outro como se fossem adjacentes. Você pode girar os portais como ação bônus para mudar a direção do lado ativo. A magia termina após 10 minutos ou quando você a encerra.",
+    "effect_summary": "",
+    "saving_throw": null,
+    "attack_type": null,
+    "damage": null,
+    "healing": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 214,
+    "tags": [
+      "teleporte",
+      "concentração"
+    ]
+  },
+  {
+    "id": "blade-barrier",
+    "name": "Barreira de Lâminas",
+    "original_name": "Blade Barrier",
+    "level": 6,
+    "school": "Evocação",
+    "casting_time": "1 ação",
+    "range": "27,4 m",
+    "components": [
+      "V",
+      "S"
+    ],
+    "material_components": null,
+    "duration": "Concentração, até 10 minutos",
+    "concentration": true,
+    "ritual": false,
+    "summary": "Ergue uma muralha de lâminas giratórias que fere e dificulta a passagem.",
+    "description": "Crie uma parede vertical de lâminas mágicas de até 30,5 m de comprimento, 6,1 m de altura e 1,5 m de espessura, ou um anel de até 18,3 m de diâmetro com a mesma altura e espessura. A parede concede cobertura de três quartos a quem estiver atrás dela e seu espaço é terreno difícil. Uma criatura que entre nela pela primeira vez no turno ou comece o turno nela faz um teste de Destreza; na falha, sofre 6d10 de dano cortante, ou metade no sucesso.",
+    "effect_summary": "6d10",
+    "saving_throw": "Destreza",
+    "attack_type": null,
+    "damage": {
+      "formula": "6d10",
+      "type": "cortante",
+      "application": "Criaturas que entram na barreira pela primeira vez no turno ou começam o turno nela; metade no sucesso."
+    },
+    "healing": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 218,
+    "tags": [
+      "dano",
+      "concentração"
+    ]
+  },
+  {
+    "id": "bones-of-the-earth",
+    "name": "Ossos da Terra",
+    "original_name": "Bones of the Earth",
+    "level": 6,
+    "school": "Transmutação",
+    "casting_time": "1 ação",
+    "range": "36,6 m",
+    "components": [
+      "V",
+      "S"
+    ],
+    "material_components": null,
+    "duration": "Instantânea",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Faz pilares de pedra irromperem do chão, elevando e aprisionando criaturas.",
+    "description": "Faça surgir até seis pilares de pedra em pontos do chão visíveis a até 36,6 m. Cada pilar tem 1,5 m de diâmetro e até 9,1 m de altura, CA 5 e 30 PV. Você pode criar um pilar sob uma criatura Média ou menor; ela faz um teste de Destreza ou é erguida. Se um pilar for impedido de atingir a altura máxima por um teto ou obstáculo, a criatura sobre ele sofre 6d6 de dano contundente e fica contida entre o pilar e o obstáculo. Um pilar destruído vira entulho e terreno difícil em um raio de 3 m.",
+    "effect_summary": "6d6",
+    "saving_throw": "Destreza",
+    "attack_type": null,
+    "damage": {
+      "formula": "6d6",
+      "type": "contundente",
+      "application": "Se o pilar for impedido de atingir a altura máxima e comprimir a criatura contra um obstáculo."
+    },
+    "healing": null,
+    "conditions": [
+      "restrained"
+    ],
+    "upcast": "Crie dois pilares adicionais por nível do espaço acima do 6º.",
+    "scaling": null,
+    "source_id": "xanathar-2017",
+    "source_ids": [
+      "xanathar-2017"
+    ],
+    "source_page": 150,
+    "tags": [
+      "controle",
+      "dano"
+    ]
+  },
+  {
+    "id": "chain-lightning",
+    "name": "Relâmpago em Cadeia",
+    "original_name": "Chain Lightning",
+    "level": 6,
+    "school": "Evocação",
+    "casting_time": "1 ação",
+    "range": "45,7 m",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "material_components": "um pouco de pelo; um pedaço de âmbar, vidro ou haste de cristal; e três pinos de prata",
+    "duration": "Instantânea",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Dispara um raio que salta do alvo inicial para até três outros alvos.",
+    "description": "Escolha uma criatura ou objeto visível a até 45,7 m. Um raio atinge o alvo e salta para até três outros alvos, cada um a até 9 m do primeiro; cada alvo só pode ser atingido por um raio. Cada alvo faz um teste de Destreza; na falha, sofre 10d8 de dano elétrico, ou metade no sucesso.",
+    "effect_summary": "10d8",
+    "saving_throw": "Destreza",
+    "attack_type": null,
+    "damage": {
+      "formula": "10d8",
+      "type": "elétrico",
+      "application": "Cada alvo atingido; metade no sucesso."
+    },
+    "healing": null,
+    "conditions": [],
+    "upcast": "Um raio adicional salta do alvo inicial para outro alvo por nível do espaço acima do 6º.",
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 221,
+    "tags": [
+      "dano"
+    ]
+  },
+  {
+    "id": "circle-of-death",
+    "name": "Círculo da Morte",
+    "original_name": "Circle of Death",
+    "level": 6,
+    "school": "Necromancia",
+    "casting_time": "1 ação",
+    "range": "45,7 m",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "material_components": "pó de uma pérola negra triturada, no valor de pelo menos 500 PO",
+    "duration": "Instantânea",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Libera uma onda de energia negativa que causa dano necrótico em grande área.",
+    "description": "Uma esfera de energia negativa se espalha a partir de um ponto a até 45,7 m, cobrindo um raio de 18,3 m. Cada criatura na área faz um teste de Constituição; na falha, sofre 8d6 de dano necrótico, ou metade no sucesso. O pó de pérola negra usado como componente vale pelo menos 500 PO.",
+    "effect_summary": "8d6",
+    "saving_throw": "Constituição",
+    "attack_type": null,
+    "damage": {
+      "formula": "8d6",
+      "type": "necrótico",
+      "application": "Criaturas na esfera; metade no sucesso."
+    },
+    "healing": null,
+    "conditions": [],
+    "upcast": "+2d6 de dano necrótico por nível do espaço acima do 6º.",
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 221,
+    "tags": [
+      "dano"
+    ]
+  },
+  {
+    "id": "conjure-fey",
+    "name": "Conjurar Feérico",
+    "original_name": "Conjure Fey",
+    "level": 6,
+    "school": "Conjuração",
+    "casting_time": "1 minuto",
+    "range": "27,4 m",
+    "components": [
+      "V",
+      "S"
+    ],
+    "material_components": null,
+    "duration": "Concentração, até 1 hora",
+    "concentration": true,
+    "ritual": false,
+    "summary": "Invoca uma criatura feérica poderosa, ou um espírito feérico em forma de besta.",
+    "description": "Invoque uma criatura feérica de ND 6 ou menor, ou um espírito feérico que assuma a forma de uma besta de ND 6 ou menor. Ela surge em espaço desocupado que você veja, tem iniciativa própria e é amigável a você e seus companheiros. Obedece a comandos verbais que não contrariem seu alinhamento. Se sua concentração for quebrada, você perde o controle; a criatura se torna hostil e permanece por até uma hora após a invocação.",
+    "effect_summary": "",
+    "saving_throw": null,
+    "attack_type": null,
+    "damage": null,
+    "healing": null,
+    "conditions": [],
+    "upcast": "O ND máximo aumenta em 1 por nível do espaço acima do 6º.",
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 226,
+    "tags": [
+      "invocação",
+      "concentração"
+    ]
+  },
+  {
+    "id": "contingency",
+    "name": "Contingência",
+    "original_name": "Contingency",
+    "level": 6,
+    "school": "Evocação",
+    "casting_time": "10 minuto",
+    "range": "Pessoal",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "material_components": "uma estatueta sua esculpida em marfim e decorada com gemas, no valor de pelo menos 1.500 PO",
+    "duration": "10 dias",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Prepara outra magia para ser ativada automaticamente quando uma condição definida ocorrer.",
+    "description": "Escolha uma magia de até 5º círculo que você possa conjurar, com tempo de conjuração de uma ação e que possa ter você como alvo. Conjure-a ao mesmo tempo que Contingência e gaste os espaços de magia das duas, mas o efeito escolhido fica suspenso. Defina uma circunstância específica; quando ela ocorrer pela primeira vez, a magia preparada é ativada imediatamente e Contingência termina. Só é possível manter uma Contingência por vez, e a estatueta de marfim deve permanecer com você.",
+    "effect_summary": "",
+    "saving_throw": null,
+    "attack_type": null,
+    "damage": null,
+    "healing": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 227,
+    "tags": [
+      "preparação",
+      "utilidade"
+    ]
+  },
+  {
+    "id": "create-homunculus",
+    "name": "Criar Homúnculo",
+    "original_name": "Create Homunculus",
+    "level": 6,
+    "school": "Transmutação",
+    "casting_time": "1 hora",
+    "range": "Toque",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "material_components": "argila, cinzas e raiz de mandrágora (consumidos), além de uma adaga cravejada de joias no valor de pelo menos 1.000 PO",
+    "duration": "Instantânea",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Cria um constructo companheiro a partir de argila, cinzas, raiz de mandrágora e seu sangue.",
+    "description": "Você corta a si mesmo com uma adaga cravejada de joias e sofre 2d4 de dano perfurante que não pode ser reduzido. Seu sangue transforma os outros componentes em um homúnculo, um companheiro fiel que morre se você morrer. Após cada descanso longo, enquanto estiverem no mesmo plano, você pode gastar até metade dos seus Dados de Vida para aumentar os pontos de vida máximos e atuais do homúnculo pelo total rolado, reduzindo em igual quantidade seu próprio máximo de PV (nunca abaixo de 1) até o próximo descanso longo ou a morte dele. Só pode manter um homúnculo.",
+    "effect_summary": "2d4",
+    "saving_throw": null,
+    "attack_type": null,
+    "damage": {
+      "formula": "2d4",
+      "type": "perfurante",
+      "application": "Dano inevitável sofrido pelo conjurador ao cortar a si mesmo durante a conjuração."
+    },
+    "healing": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "xanathar-2017",
+    "source_ids": [
+      "xanathar-2017"
+    ],
+    "source_page": 152,
+    "tags": [
+      "criação",
+      "dano"
+    ]
+  },
+  {
+    "id": "create-undead",
+    "name": "Criar Mortos-Vivos",
+    "original_name": "Create Undead",
+    "level": 6,
+    "school": "Necromancia",
+    "casting_time": "1 minuto",
+    "range": "3,0 m",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "material_components": "um pote de barro com terra de cemitério, um pote de barro com água salobra e uma ônix negra de 150 PO para cada cadáver",
+    "duration": "Instantânea",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Ergue até três cadáveres humanoides como carniçais e permite manter seu controle.",
+    "description": "A magia só pode ser conjurada à noite. Escolha até três cadáveres de humanoides Pequenos ou Médios a até 3 m; cada um se ergue como carniçal sob seu controle por 24 horas. Como ação bônus, comande mentalmente os mortos-vivos a até 36,6 m. Antes do prazo terminar, você pode conjurar novamente para renovar o controle. Espaços superiores permitem criar ou controlar mais carniçais, carniçais superiores, inumanos ou múmias, conforme o nível do espaço.",
+    "effect_summary": "",
+    "saving_throw": null,
+    "attack_type": null,
+    "damage": null,
+    "healing": null,
+    "conditions": [],
+    "upcast": "Com espaço de 7º, até quatro carniçais; com 8º, até cinco carniçais ou dois carniçais superiores/inumanos; com 9º, até seis carniçais, três carniçais superiores/inumanos ou duas múmias.",
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 229,
+    "tags": [
+      "necromancia",
+      "invocação"
+    ]
+  },
+  {
+    "id": "disintegrate",
+    "name": "Desintegrar",
+    "original_name": "Disintegrate",
+    "level": 6,
+    "school": "Transmutação",
+    "casting_time": "1 ação",
+    "range": "18,3 m",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "material_components": "uma pedra-ímã e uma pitada de pó",
+    "duration": "Instantânea",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Dispara um raio verde que pode reduzir criaturas, objetos e barreiras de força a pó.",
+    "description": "Um raio verde atinge uma criatura, objeto ou criação de força mágica visível a até 18,3 m. Uma criatura faz um teste de Destreza; na falha, sofre 10d6 + 40 de dano de força. Se esse dano a reduzir a 0 pontos de vida, ela e tudo que carrega, exceto itens mágicos, são reduzidos a pó; somente Ressurreição Verdadeira ou Desejo podem restaurá-la. Objetos não mágicos Grandes ou menores e criações de força são desintegrados automaticamente.",
+    "effect_summary": "10d6 + 40",
+    "saving_throw": "Destreza",
+    "attack_type": null,
+    "damage": {
+      "formula": "10d6 + 40",
+      "type": "força",
+      "application": "Alvo que falha no teste de Destreza; se o dano o reduzir a 0 PV, é desintegrado."
+    },
+    "healing": null,
+    "conditions": [],
+    "upcast": "+3d6 + 10 de dano de força por nível do espaço acima do 6º.",
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 233,
+    "tags": [
+      "dano"
+    ]
+  },
+  {
+    "id": "drawmijs-instant-summons",
+    "name": "Invocação Instantânea de Drawmij",
+    "original_name": "Drawmij's Instant Summons",
+    "level": 6,
+    "school": "Conjuração",
+    "casting_time": "1 minuto",
+    "range": "Toque",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "material_components": "uma safira no valor de 1.000 PO",
+    "duration": "Permanente, até ser dissipada",
+    "concentration": false,
+    "ritual": true,
+    "summary": "Marca um objeto com uma safira para poder convocá-lo à sua mão de qualquer distância.",
+    "description": "Toque um objeto que pese até 4,5 kg e tenha no máximo 1,8 m em sua maior dimensão. A magia deixa uma marca invisível nele e grava seu nome na safira usada como componente. Depois, você pode usar uma ação para dizer o nome e esmagar a safira: o objeto aparece instantaneamente em sua mão, independentemente da distância ou do plano. Se outra criatura estiver segurando ou carregando o objeto, você descobre quem o possui e aproximadamente onde está, mas não o transporta.",
+    "effect_summary": "",
+    "saving_throw": null,
+    "attack_type": null,
+    "damage": null,
+    "healing": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 235,
+    "tags": [
+      "utilidade",
+      "teleporte",
+      "ritual"
+    ]
+  },
+  {
+    "id": "druid-grove",
+    "name": "Bosque Druídico",
+    "original_name": "Druid Grove",
+    "level": 6,
+    "school": "Abjuração",
+    "casting_time": "10 minuto",
+    "range": "Toque",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "material_components": "visco colhido com uma foice dourada sob a luz da lua cheia (consumido)",
+    "duration": "24 horas",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Consagra uma área natural com névoa, vegetação agarradora, guardiões arbóreos e ventos protetores.",
+    "description": "Proteja uma área externa ou subterrânea em forma de cubo de 9 m a 27,4 m de lado; edifícios e estruturas ficam fora. Você pode designar amigos e uma senha para ignorarem os efeitos. Escolha os efeitos do bosque, como névoa espessa que obscurece e dificulta o movimento, ervas e vinhas que prendem invasores, até quatro árvores animadas como guardiões e ventos que protegem a área. Cada efeito pode ser dissipado separadamente. Se conjurar a magia diariamente na mesma área por um ano, ela dura até ser dissipada.",
+    "effect_summary": "",
+    "saving_throw": null,
+    "attack_type": null,
+    "damage": null,
+    "healing": null,
+    "conditions": [
+      "restrained"
+    ],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "xanathar-2017",
+    "source_ids": [
+      "xanathar-2017"
+    ],
+    "source_page": 154,
+    "tags": [
+      "proteção"
+    ]
+  },
+  {
+    "id": "eyebite",
+    "name": "Olhar Maléfico",
+    "original_name": "Eyebite",
+    "level": 6,
+    "school": "Necromancia",
+    "casting_time": "1 ação",
+    "range": "Pessoal",
+    "components": [
+      "V",
+      "S"
+    ],
+    "material_components": null,
+    "duration": "Concentração, até 1 minuto",
+    "concentration": true,
+    "ritual": false,
+    "summary": "Concede aos seus olhos um poder aterrador capaz de adormecer, apavorar ou debilitar inimigos.",
+    "description": "Durante a magia, escolha uma criatura visível a até 18,3 m; ela faz um teste de Sabedoria. Na falha, escolha um efeito: Sono, que a deixa inconsciente até sofrer dano ou ser acordada; Pânico, que a amedronta e a força a fugir de você pelo caminho seguro mais curto; ou Náusea, que impõe desvantagem em jogadas de ataque e testes de atributo. Como ação em cada turno, você pode escolher outra criatura, mas não pode voltar a mirar alguém que tenha resistido a esta conjuração.",
+    "effect_summary": "",
+    "saving_throw": "Sabedoria",
+    "attack_type": null,
+    "damage": null,
+    "healing": null,
+    "conditions": [
+      "unconscious",
+      "frightened"
+    ],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 238,
+    "tags": [
+      "controle",
+      "concentração"
+    ]
+  },
+  {
+    "id": "find-the-path",
+    "name": "Encontrar o Caminho",
+    "original_name": "Find the Path",
+    "level": 6,
+    "school": "Adivinhação",
+    "casting_time": "1 minuto",
+    "range": "Pessoal",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "material_components": "um conjunto de instrumentos divinatórios, como ossos, varetas de marfim, cartas, dentes ou runas esculpidas, no valor de 100 PO, e um objeto do local que deseja encontrar",
+    "duration": "Concentração, até 1 dia",
+    "concentration": true,
+    "ritual": false,
+    "summary": "Revela a direção e a distância até um local fixo e indica sempre a rota física mais direta.",
+    "description": "Escolha um destino fixo no mesmo plano que você conheça. Durante a magia, sabe a distância e a direção até ele e, sempre que encontrar uma bifurcação, descobre automaticamente qual caminho físico é o mais curto e direto. A magia não encontra destinos em outros planos, locais que se movem ou lugares vagos como o covil de um dragão verde; a rota indicada não é necessariamente segura.",
+    "effect_summary": "",
+    "saving_throw": null,
+    "attack_type": null,
+    "damage": null,
+    "healing": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 240,
+    "tags": [
+      "exploração",
+      "concentração"
+    ]
+  },
+  {
+    "id": "fizbans-platinum-shield",
+    "name": "Escudo de Platina de Fizban",
+    "original_name": "Fizban's Platinum Shield",
+    "level": 6,
+    "school": "Abjuração",
+    "casting_time": "1 ação bônus",
+    "range": "18,3 m",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "material_components": "uma escama de dragão revestida de platina, no valor de pelo menos 500 PO",
+    "duration": "Concentração, até 1 minuto",
+    "concentration": true,
+    "ritual": false,
+    "summary": "Envolve uma criatura em proteção dracônica, resistência elemental e evasão.",
+    "description": "Uma criatura à sua escolha a até 18,3 m é envolvida por luz prateada e recebe meia cobertura, resistência a dano ácido, frio, ígneo, elétrico e venenoso e o benefício de Evasão: em testes de Destreza para reduzir dano à metade, ela não sofre dano no sucesso e sofre apenas metade na falha. Como ação bônus nos turnos seguintes, você pode transferir o campo para outra criatura a até 18,3 m dele.",
+    "effect_summary": "",
+    "saving_throw": null,
+    "attack_type": null,
+    "damage": null,
+    "healing": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "fizban-2021",
+    "source_ids": [
+      "fizban-2021"
+    ],
+    "source_page": 20,
+    "tags": [
+      "proteção",
+      "concentração"
+    ]
+  },
+  {
+    "id": "flesh-to-stone",
+    "name": "Carne em Pedra",
+    "original_name": "Flesh to Stone",
+    "level": 6,
+    "school": "Transmutação",
+    "casting_time": "1 ação",
+    "range": "18,3 m",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "material_components": "uma pitada de cal, água e terra",
+    "duration": "Concentração, até 1 minuto",
+    "concentration": true,
+    "ritual": false,
+    "summary": "Endurece o corpo de uma criatura até transformá-la em pedra.",
+    "description": "Uma criatura de carne que você veja a até 18,3 m faz um teste de Constituição. Na falha, fica contida enquanto seu corpo endurece. Ao final de cada turno, repete o teste: três sucessos encerram a magia; três falhas a deixam petrificada. Se você mantiver a concentração por toda a duração possível, a petrificação permanece até ser removida.",
+    "effect_summary": "",
+    "saving_throw": "Constituição",
+    "attack_type": null,
+    "damage": null,
+    "healing": null,
+    "conditions": [
+      "restrained",
+      "petrified"
+    ],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 243,
+    "tags": [
+      "controle",
+      "concentração"
+    ]
+  },
+  {
+    "id": "forbiddance",
+    "name": "Proibição",
+    "original_name": "Forbiddance",
+    "level": 6,
+    "school": "Abjuração",
+    "casting_time": "10 minuto",
+    "range": "Toque",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "material_components": "água benta, incenso raro e rubi em pó no valor de pelo menos 1.000 PO; os componentes são consumidos se a magia se tornar permanente após 30 conjurações diárias",
+    "duration": "1 dia",
+    "concentration": false,
+    "ritual": true,
+    "summary": "Vigia uma grande área contra teletransporte, portais e viagens planares, ferindo intrusos escolhidos.",
+    "description": "Proteja até 3.716 m² de piso, até 9,1 m de altura, por 24 horas. Criaturas não podem entrar por teletransporte, portais ou viagens planares. Escolha um ou mais tipos entre celestiais, elementais, feéricos, corruptores e mortos-vivos; quando um deles entra na área pela primeira vez no turno ou começa o turno nela, sofre 5d10 de dano radiante ou necrótico, à sua escolha. Você pode definir uma senha de proteção. Se conjurar a magia diariamente por 30 dias no mesmo local, ela se torna permanente e os componentes são consumidos.",
+    "effect_summary": "5d10",
+    "saving_throw": null,
+    "attack_type": null,
+    "damage": {
+      "formula": "5d10",
+      "type": "radiante ou necrótico",
+      "application": "Criaturas dos tipos escolhidos que entram na área pela primeira vez no turno ou começam o turno nela; senha evita o dano."
+    },
+    "healing": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 243,
+    "tags": [
+      "proteção",
+      "ritual",
+      "dano"
+    ]
+  },
+  {
+    "id": "globe-of-invulnerability",
+    "name": "Globo de Invulnerabilidade",
+    "original_name": "Globe of Invulnerability",
+    "level": 6,
+    "school": "Abjuração",
+    "casting_time": "1 ação",
+    "range": "Pessoal (raio de 3,0 m)",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "material_components": "uma conta de vidro ou cristal que se quebra quando a magia termina (consumida)",
+    "duration": "Concentração, até 1 minuto",
+    "concentration": true,
+    "ritual": false,
+    "summary": "Cria uma barreira imóvel que impede magias de 5º círculo ou inferiores de afetarem o interior.",
+    "description": "Uma barreira cintilante e imóvel surge em um raio de 3 m ao seu redor. Magias de 5º círculo ou inferiores conjuradas de fora não afetam criaturas ou objetos dentro dela, mesmo que tenham o interior como alvo; o interior também é excluído das áreas dessas magias. Magias conjuradas de dentro podem atravessar a barreira normalmente.",
+    "effect_summary": "",
+    "saving_throw": null,
+    "attack_type": null,
+    "damage": null,
+    "healing": null,
+    "conditions": [],
+    "upcast": "Cada nível do espaço acima do 6º aumenta em um círculo o nível máximo das magias bloqueadas.",
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 245,
+    "tags": [
+      "proteção",
+      "concentração"
+    ]
+  },
+  {
+    "id": "gravity-fissure",
+    "name": "Fenda Gravitacional",
+    "original_name": "Gravity Fissure",
+    "level": 6,
+    "school": "Evocação",
+    "casting_time": "1 ação",
+    "range": "Pessoal (linha de 30,5 m)",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "material_components": "um punhado de limalha de ferro",
+    "duration": "Instantânea",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Abre uma fissura de energia gravitacional que fere e puxa criaturas para uma linha.",
+    "description": "Uma fenda de gravidade se estende de você em uma linha de 30,5 m de comprimento e 1,5 m de largura. Cada criatura na linha faz um teste de Constituição; na falha, sofre 8d8 de dano de força, ou metade no sucesso. Criaturas a até 3 m da linha, mas fora dela, também fazem o teste: na falha sofrem 8d8 de dano e são puxadas para dentro da linha.",
+    "effect_summary": "8d8",
+    "saving_throw": "Constituição",
+    "attack_type": null,
+    "damage": {
+      "formula": "8d8",
+      "type": "força",
+      "application": "Criaturas na linha sofrem metade no sucesso; criaturas próximas só sofrem dano e são puxadas se falharem no teste de Constituição."
+    },
+    "healing": null,
+    "conditions": [],
+    "upcast": "+1d8 de dano por nível do espaço acima do 6º.",
+    "scaling": null,
+    "source_id": "wildemount-2020",
+    "source_ids": [
+      "wildemount-2020"
+    ],
+    "source_page": 187,
+    "tags": [
+      "dano"
+    ]
+  },
+  {
+    "id": "guards-and-wards",
+    "name": "Guardas e Proteções",
+    "original_name": "Guards and Wards",
+    "level": 6,
+    "school": "Abjuração",
+    "casting_time": "10 minuto",
+    "range": "Toque",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "material_components": "incenso aceso, uma pequena quantidade de enxofre e óleo, um cordão com nós, um pouco de sangue de um umber hulk e uma pequena haste de prata no valor de pelo menos 10 PO",
+    "duration": "24 horas",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Encanta uma fortaleza ou edifício para confundir invasores e proteger seus corredores, portas e escadas.",
+    "description": "Proteja até 232 m² de piso, com altura máxima de 6,1 m, durante 24 horas. Você pode designar criaturas imunes aos efeitos e uma senha. A proteção pode encher corredores com névoa espessa, confundir direções em bifurcações, ocultar portas, cobrir escadarias com teias e incluir até um efeito mágico adicional em uma área do complexo. Cada efeito pode ser dissipado separadamente. Conjurar a magia exige que você percorra as áreas contínuas protegidas.",
+    "effect_summary": "",
+    "saving_throw": null,
+    "attack_type": null,
+    "damage": null,
+    "healing": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 248,
+    "tags": [
+      "proteção",
+      "ritual"
+    ]
+  },
+  {
+    "id": "harm",
+    "name": "Malogro",
+    "original_name": "Harm",
+    "level": 6,
+    "school": "Necromancia",
+    "casting_time": "1 ação",
+    "range": "18,3 m",
+    "components": [
+      "V",
+      "S"
+    ],
+    "material_components": null,
+    "duration": "Instantânea",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Drena a vitalidade de uma criatura, causando dano necrótico e reduzindo seu máximo de pontos de vida.",
+    "description": "Uma criatura que você veja a até 18,3 m faz um teste de Constituição. Na falha, sofre 14d6 de dano necrótico; no sucesso, sofre metade. A magia não pode reduzir os pontos de vida do alvo abaixo de 1. O máximo de pontos de vida do alvo também é reduzido pelo dano sofrido até terminar um descanso longo. Mortos-vivos e constructos não são afetados.",
+    "effect_summary": "14d6",
+    "saving_throw": "Constituição",
+    "attack_type": null,
+    "damage": {
+      "formula": "14d6",
+      "type": "necrótico",
+      "application": "Uma criatura; metade no sucesso. Não pode reduzir o alvo abaixo de 1 PV; também reduz o máximo de PV pelo dano sofrido."
+    },
+    "healing": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 249,
+    "tags": [
+      "dano"
+    ]
+  },
+  {
+    "id": "heal",
+    "name": "Cura",
+    "original_name": "Heal",
+    "level": 6,
+    "school": "Evocação",
+    "casting_time": "1 ação",
+    "range": "18,3 m",
+    "components": [
+      "V",
+      "S"
+    ],
+    "material_components": null,
+    "duration": "Instantânea",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Restaura 70 pontos de vida e remove cegueira, surdez e doenças de uma criatura.",
+    "description": "Uma criatura visível a até 18,3 m recupera 70 pontos de vida. A magia também encerra cegueira, surdez e todas as doenças que afetem o alvo. Não afeta mortos-vivos nem constructos.",
+    "effect_summary": "70 pontos de vida; também encerra cegueira, surdez e doenças.",
+    "saving_throw": null,
+    "attack_type": null,
+    "damage": null,
+    "healing": "70 pontos de vida; também encerra cegueira, surdez e doenças.",
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 250,
+    "tags": [
+      "cura"
+    ]
+  },
+  {
+    "id": "heroes-feast",
+    "name": "Banquete dos Heróis",
+    "original_name": "Heroes' Feast",
+    "level": 6,
+    "school": "Conjuração",
+    "casting_time": "10 minuto",
+    "range": "9,1 m",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "material_components": "uma tigela cravejada de gemas no valor de pelo menos 1.000 PO (consumida)",
+    "duration": "Instantânea",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Cria um grande banquete que concede proteção contra veneno e medo e fortalece os participantes.",
+    "description": "Um banquete magnífico para até doze criaturas leva uma hora para ser consumido. Ao final, cada participante é curado de doenças e venenos, torna-se imune a veneno e à condição amedrontado, tem vantagem em testes de resistência de Sabedoria e aumenta o máximo de pontos de vida em 2d10, recuperando a mesma quantidade. Os benefícios duram 24 horas; a tigela com gemas de 1.000 PO é consumida.",
+    "effect_summary": "Cada participante ganha 2d10 PV máximos e recupera a mesma quantidade.",
+    "saving_throw": null,
+    "attack_type": null,
+    "damage": null,
+    "healing": "Cada participante ganha 2d10 PV máximos e recupera a mesma quantidade.",
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 250,
+    "tags": [
+      "cura",
+      "proteção"
+    ]
+  },
+  {
+    "id": "investiture-of-flame",
+    "name": "Investidura das Chamas",
+    "original_name": "Investiture of Flame",
+    "level": 6,
+    "school": "Transmutação",
+    "casting_time": "1 ação",
+    "range": "Pessoal",
+    "components": [
+      "V",
+      "S"
+    ],
+    "material_components": null,
+    "duration": "Concentração, até 10 minutos",
+    "concentration": true,
+    "ritual": false,
+    "summary": "Envolve seu corpo em fogo, concedendo imunidade ao fogo e permitindo projetar uma linha flamejante.",
+    "description": "Chamas envolvem seu corpo e iluminam a área. Você fica imune a dano ígneo e resistente a dano de frio. Criaturas que se aproximem a até 1,5 m pela primeira vez no turno ou terminem o turno ali sofrem 1d10 de dano ígneo. Como ação, você pode lançar uma linha de fogo de 4,6 m por 1,5 m; criaturas nela fazem um teste de Destreza, sofrendo 4d8 de dano ígneo na falha ou metade no sucesso.",
+    "effect_summary": "1d10 próximo; 4d8 na linha",
+    "saving_throw": "Destreza",
+    "attack_type": null,
+    "damage": {
+      "formula": "1d10 próximo; 4d8 na linha",
+      "type": "ígneo",
+      "application": "1d10 para criaturas que se aproximam a até 1,5 m pela primeira vez no turno ou terminam o turno ali; linha causa 4d8, metade no sucesso."
+    },
+    "healing": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "xanathar-2017",
+    "source_ids": [
+      "xanathar-2017"
+    ],
+    "source_page": 159,
+    "tags": [
+      "dano",
+      "concentração"
+    ]
+  },
+  {
+    "id": "investiture-of-ice",
+    "name": "Investidura do Gelo",
+    "original_name": "Investiture of Ice",
+    "level": 6,
+    "school": "Transmutação",
+    "casting_time": "1 ação",
+    "range": "Pessoal",
+    "components": [
+      "V",
+      "S"
+    ],
+    "material_components": null,
+    "duration": "Concentração, até 10 minutos",
+    "concentration": true,
+    "ritual": false,
+    "summary": "Reveste seu corpo de gelo, concedendo imunidade ao frio e um sopro congelante.",
+    "description": "Você fica imune a dano de frio e resistente a dano ígneo. Move-se pelo terreno difícil criado por gelo ou neve sem custo adicional. O solo a até 3 m de você torna-se terreno difícil para outras criaturas. Como ação, cria um cone de vento congelante de 4,6 m; criaturas nele fazem um teste de Constituição, sofrendo 4d6 de dano de frio na falha ou metade no sucesso. Quem falha também tem o deslocamento reduzido à metade até o início do seu próximo turno.",
+    "effect_summary": "4d6",
+    "saving_throw": "Constituição",
+    "attack_type": null,
+    "damage": {
+      "formula": "4d6",
+      "type": "frio",
+      "application": "Criaturas no cone; metade no sucesso. Quem falha também tem deslocamento reduzido pela metade."
+    },
+    "healing": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "xanathar-2017",
+    "source_ids": [
+      "xanathar-2017"
+    ],
+    "source_page": 159,
+    "tags": [
+      "dano",
+      "concentração"
+    ]
+  },
+  {
+    "id": "investiture-of-stone",
+    "name": "Investidura da Pedra",
+    "original_name": "Investiture of Stone",
+    "level": 6,
+    "school": "Transmutação",
+    "casting_time": "1 ação",
+    "range": "Pessoal",
+    "components": [
+      "V",
+      "S"
+    ],
+    "material_components": null,
+    "duration": "Concentração, até 10 minutos",
+    "concentration": true,
+    "ritual": false,
+    "summary": "Endurece seu corpo, resiste a ataques físicos e permite atravessar terra e rocha.",
+    "description": "Você recebe resistência a dano contundente, perfurante e cortante de ataques não mágicos. Como ação, provoca um pequeno terremoto em um raio de 4,6 m; outras criaturas no solo fazem um teste de Destreza ou ficam caídas. Você atravessa terreno difícil de terra ou pedra sem custo adicional e pode mover-se por terra ou pedra sólida como se fosse ar. Não pode terminar o movimento dentro da matéria; se o fizer, é expulso para o espaço desocupado mais próximo, a magia termina e você fica atordoado até o fim do próximo turno.",
+    "effect_summary": "",
+    "saving_throw": "Destreza",
+    "attack_type": null,
+    "damage": null,
+    "healing": null,
+    "conditions": [
+      "caido",
+      "stunned"
+    ],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "xanathar-2017",
+    "source_ids": [
+      "xanathar-2017"
+    ],
+    "source_page": 159,
+    "tags": [
+      "proteção",
+      "concentração"
+    ]
+  },
+  {
+    "id": "investiture-of-wind",
+    "name": "Investidura do Vento",
+    "original_name": "Investiture of Wind",
+    "level": 6,
+    "school": "Transmutação",
+    "casting_time": "1 ação",
+    "range": "Pessoal",
+    "components": [
+      "V",
+      "S"
+    ],
+    "material_components": null,
+    "duration": "Concentração, até 10 minutos",
+    "concentration": true,
+    "ritual": false,
+    "summary": "Envolve seu corpo em ventos, concede voo e permite lançar rajadas que empurram criaturas.",
+    "description": "Ataques com armas à distância contra você têm desvantagem e você recebe deslocamento de voo de 18,3 m. Se ainda estiver voando quando a magia terminar, cai, a menos que consiga evitar a queda. Como ação, cria um cubo de vento turbulento de 4,6 m centrado em um ponto visível a até 18,3 m. Criaturas na área fazem um teste de Constituição; na falha, sofrem 2d10 de dano contundente e, se forem Grandes ou menores, são empurradas até 3 m para longe do centro; no sucesso, sofrem metade do dano.",
+    "effect_summary": "2d10",
+    "saving_throw": "Constituição",
+    "attack_type": null,
+    "damage": {
+      "formula": "2d10",
+      "type": "contundente",
+      "application": "Criaturas no cubo de vento; metade no sucesso. Criaturas Grandes ou menores que falham também são empurradas."
+    },
+    "healing": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "xanathar-2017",
+    "source_ids": [
+      "xanathar-2017"
+    ],
+    "source_page": 160,
+    "tags": [
+      "dano",
+      "concentração"
+    ]
+  },
+  {
+    "id": "magic-jar",
+    "name": "Pote Mágico",
+    "original_name": "Magic Jar",
+    "level": 6,
+    "school": "Necromancia",
+    "casting_time": "1 minuto",
+    "range": "Pessoal",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "material_components": "uma gema, cristal, relicário ou outro recipiente ornamental no valor de pelo menos 500 PO",
+    "duration": "Permanente, até ser dissipada",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Permite transferir sua alma para um recipiente e tentar possuir o corpo de um humanoide.",
+    "description": "Seu corpo entra em estado catatônico enquanto sua alma habita o recipiente preparado. De lá, você pode projetá-la até 30 m e tentar possuir um humanoide visível nessa distância; o alvo faz um teste de Carisma. Na falha, você controla o corpo e a alma original fica presa no recipiente; na resistência, o alvo repele a tentativa por 24 horas. Você mantém alinhamento e atributos mentais, mas usa as estatísticas físicas do hospedeiro. O recipiente deve permanecer protegido: se for destruído enquanto sua alma estiver fora do corpo original, as consequências podem ser fatais.",
+    "effect_summary": "",
+    "saving_throw": "Carisma",
+    "attack_type": null,
+    "damage": null,
+    "healing": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 257,
+    "tags": [
+      "necromancia",
+      "posse"
+    ]
+  },
+  {
+    "id": "mass-suggestion",
+    "name": "Sugestão em Massa",
+    "original_name": "Mass Suggestion",
+    "level": 6,
+    "school": "Encantamento",
+    "casting_time": "1 ação",
+    "range": "18,3 m",
+    "components": [
+      "V",
+      "M"
+    ],
+    "material_components": "uma língua de serpente e um pouco de favo de mel ou uma gota de óleo doce",
+    "duration": "24 horas",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Implanta uma ordem razoável na mente de até doze criaturas que possam ouvir e compreender você.",
+    "description": "Escolha até doze criaturas visíveis a até 18,3 m que possam ouvir e compreender você. Cada alvo faz um teste de Sabedoria; na falha, segue uma atividade descrita em uma ou duas frases, desde que pareça razoável e não seja claramente autodestrutiva. A ordem pode durar até 24 horas ou terminar quando a tarefa for concluída. Se você ou seus aliados ferirem um alvo, o efeito acaba para ele.",
+    "effect_summary": "",
+    "saving_throw": "Sabedoria",
+    "attack_type": null,
+    "damage": null,
+    "healing": null,
+    "conditions": [],
+    "upcast": "Com espaço de 7º ou 8º círculo, a duração passa a 10 dias; com espaço de 9º, 30 dias.",
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 258,
+    "tags": [
+      "controle"
+    ]
+  },
+  {
+    "id": "mental-prison",
+    "name": "Prisão Mental",
+    "original_name": "Mental Prison",
+    "level": 6,
+    "school": "Ilusão",
+    "casting_time": "1 ação",
+    "range": "18,3 m",
+    "components": [
+      "S"
+    ],
+    "material_components": null,
+    "duration": "Concentração, até 1 minuto",
+    "concentration": true,
+    "ritual": false,
+    "summary": "Prende uma criatura em uma cela ilusória que só ela percebe e causa dano psíquico.",
+    "description": "Uma criatura visível a até 18,3 m faz um teste de Inteligência; criaturas imunes a enfeitiçamento são bem-sucedidas automaticamente. Mesmo no sucesso, sofre 5d10 de dano psíquico e a magia termina. Na falha, sofre 5d10 e fica contida em uma cela ilusória, sem ver nem ouvir o que existe fora dela. Se for removida da ilusão, tentar atacar através dela ou estender qualquer parte do corpo para fora, sofre 10d10 de dano psíquico adicional e a magia termina.",
+    "effect_summary": "5d10 inicial; 10d10 adicional ao romper a ilusão",
+    "saving_throw": "Inteligência",
+    "attack_type": null,
+    "damage": {
+      "formula": "5d10 inicial; 10d10 adicional ao romper a ilusão",
+      "type": "psíquico",
+      "application": "Dano inicial em qualquer resultado do teste; dano adicional se o alvo tentar sair ou atravessar a cela ilusória."
+    },
+    "healing": null,
+    "conditions": [
+      "restrained"
+    ],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "xanathar-2017",
+    "source_ids": [
+      "xanathar-2017"
+    ],
+    "source_page": 161,
+    "tags": [
+      "dano",
+      "concentração"
+    ]
+  },
+  {
+    "id": "move-earth",
+    "name": "Mover a Terra",
+    "original_name": "Move Earth",
+    "level": 6,
+    "school": "Transmutação",
+    "casting_time": "1 ação",
+    "range": "36,6 m",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "material_components": "uma lâmina de ferro e uma pequena bolsa contendo uma mistura de solos: argila, terra franca e areia",
+    "duration": "Concentração, até 2 horas",
+    "concentration": true,
+    "ritual": false,
+    "summary": "Remodela terra, areia e argila em uma área, criando elevações, valas, paredes e pilares.",
+    "description": "Escolha uma área de terreno de até 12,2 m de lado a até 36,6 m. Durante a concentração, você pode elevar ou rebaixar o terreno, abrir ou preencher valas, erguer ou achatar paredes e formar pilares, alterando no máximo metade da maior dimensão da área. Cada alteração leva 10 minutos; ao final de cada período, você pode escolher uma nova área. A magia não manipula pedra natural nem estruturas de pedra e normalmente não prende ou fere criaturas, pois o terreno se move lentamente.",
+    "effect_summary": "",
+    "saving_throw": null,
+    "attack_type": null,
+    "damage": null,
+    "healing": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 263,
+    "tags": [
+      "terreno",
+      "concentração"
+    ]
+  },
+  {
+    "id": "otilukes-freezing-sphere",
+    "name": "Esfera Congelante de Otiluke",
+    "original_name": "Otiluke's Freezing Sphere",
+    "level": 6,
+    "school": "Evocação",
+    "casting_time": "1 ação",
+    "range": "91,4 m",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "material_components": "uma pequena esfera de cristal",
+    "duration": "Instantânea",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Dispara uma esfera congelante que explode em uma grande área ou pode ser guardada e arremessada depois.",
+    "description": "Uma esfera de frio explode em um raio de 18,3 m em um ponto a até 91,4 m. Criaturas na área fazem um teste de Constituição; na falha, sofrem 10d6 de dano de frio, ou metade no sucesso. Se atingir água ou outro líquido principalmente aquoso, congela uma área de 9,1 m quadrados a 15 cm de profundidade; criaturas nadando na superfície ficam presas e podem tentar escapar com um teste de Força. Você pode guardar a pequena esfera na mão e lançá-la até 12,2 m ou com uma funda; ela explode ao impacto ou após um minuto.",
+    "effect_summary": "10d6",
+    "saving_throw": "Constituição",
+    "attack_type": null,
+    "damage": {
+      "formula": "10d6",
+      "type": "frio",
+      "application": "Criaturas na esfera; metade no sucesso."
+    },
+    "healing": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 263,
+    "tags": [
+      "dano"
+    ]
+  },
+  {
+    "id": "ottos-irresistible-dance",
+    "name": "Dança Irresistível de Otto",
+    "original_name": "Otto's Irresistible Dance",
+    "level": 6,
+    "school": "Encantamento",
+    "casting_time": "1 ação",
+    "range": "9,1 m",
+    "components": [
+      "V"
+    ],
+    "material_components": null,
+    "duration": "Concentração, até 1 minuto",
+    "concentration": true,
+    "ritual": false,
+    "summary": "Faz uma criatura dançar sem controle, abrindo brechas para os ataques dos aliados.",
+    "description": "Uma criatura visível a até 9,1 m começa a dançar de forma descontrolada. Enquanto dança, deve gastar todo o deslocamento sem sair do espaço, tem desvantagem em ataques e testes de resistência de Destreza, e ataques contra ela têm vantagem. Como ação, a criatura pode fazer um teste de Sabedoria para encerrar o efeito.",
+    "effect_summary": "",
+    "saving_throw": "Sabedoria",
+    "attack_type": null,
+    "damage": null,
+    "healing": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 264,
+    "tags": [
+      "controle",
+      "concentração"
+    ]
+  },
+  {
+    "id": "planar-ally",
+    "name": "Aliado Planar",
+    "original_name": "Planar Ally",
+    "level": 6,
+    "school": "Conjuração",
+    "casting_time": "10 minuto",
+    "range": "18,3 m",
+    "components": [
+      "V",
+      "S"
+    ],
+    "material_components": null,
+    "duration": "Instantânea",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Pede ajuda a uma entidade extraplanar, que envia um servo com quem será preciso negociar.",
+    "description": "Peça auxílio a uma entidade extraplanar poderosa que você conheça. Ela envia um celestial, elemental ou corruptor leal a ela para um espaço desocupado a até 18,3 m. A criatura não é obrigada magicamente a servir: você deve negociar o serviço e o pagamento, que podem envolver ouro, itens, sacrifícios ou uma missão. O Mestre decide a criatura enviada e as exigências dela.",
+    "effect_summary": "",
+    "saving_throw": null,
+    "attack_type": null,
+    "damage": null,
+    "healing": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 265,
+    "tags": [
+      "invocação",
+      "negociação"
+    ]
+  },
+  {
+    "id": "primordial-ward",
+    "name": "Proteção Primordial",
+    "original_name": "Primordial Ward",
+    "level": 6,
+    "school": "Abjuração",
+    "casting_time": "1 ação",
+    "range": "Pessoal",
+    "components": [
+      "V",
+      "S"
+    ],
+    "material_components": null,
+    "duration": "Concentração, até 1 minuto",
+    "concentration": true,
+    "ritual": false,
+    "summary": "Concede resistência aos cinco principais tipos de energia e permite tornar-se imune a um deles por um instante.",
+    "description": "Você recebe resistência a dano ácido, frio, ígneo, elétrico e trovejante. Quando sofrer dano de um desses tipos, pode usar sua reação para tornar-se imune a esse tipo, inclusive contra o dano que desencadeou a reação. Ao fazer isso, perde todas as resistências concedidas e a magia termina no fim do seu próximo turno.",
+    "effect_summary": "",
+    "saving_throw": null,
+    "attack_type": null,
+    "damage": null,
+    "healing": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "xanathar-2017",
+    "source_ids": [
+      "xanathar-2017"
+    ],
+    "source_page": 163,
+    "tags": [
+      "proteção",
+      "concentração"
+    ]
+  },
+  {
+    "id": "programmed-illusion",
+    "name": "Ilusão Programada",
+    "original_name": "Programmed Illusion",
+    "level": 6,
+    "school": "Ilusão",
+    "casting_time": "1 ação",
+    "range": "36,6 m",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "material_components": "um pouco de lã e pó de jade no valor de pelo menos 25 PO",
+    "duration": "Permanente, até ser dissipada",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Cria uma ilusão que permanece oculta até uma condição visual ou auditiva ativá-la.",
+    "description": "Crie uma ilusão de objeto, criatura ou fenômeno visível em um cubo de até 9,1 m. Ela permanece imperceptível até que uma condição visual ou auditiva definida por você ocorra a até 9,1 m da área. Ao ser ativada, executa uma apresentação de até cinco minutos e depois desaparece, ficando inativa por dez minutos antes de poder ser acionada novamente. A ilusão permanece até ser dissipada; interação física revela sua natureza ilusória.",
+    "effect_summary": "",
+    "saving_throw": null,
+    "attack_type": null,
+    "damage": null,
+    "healing": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 269,
+    "tags": [
+      "ilusão"
+    ]
+  },
+  {
+    "id": "scatter",
+    "name": "Dispersar",
+    "original_name": "Scatter",
+    "level": 6,
+    "school": "Conjuração",
+    "casting_time": "1 ação",
+    "range": "9,1 m",
+    "components": [
+      "V"
+    ],
+    "material_components": null,
+    "duration": "Instantânea",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Teletransporta até cinco criaturas para espaços diferentes que você possa ver.",
+    "description": "Escolha até cinco criaturas visíveis a até 9,1 m. Cada criatura involuntária faz um teste de Sabedoria; na falha, você a teletransporta para um espaço desocupado que possa ver a até 36,6 m, no chão ou em um piso. Criaturas voluntárias podem ser transportadas sem teste.",
+    "effect_summary": "",
+    "saving_throw": "Sabedoria",
+    "attack_type": null,
+    "damage": null,
+    "healing": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "xanathar-2017",
+    "source_ids": [
+      "xanathar-2017"
+    ],
+    "source_page": 164,
+    "tags": [
+      "teleporte"
+    ]
+  },
+  {
+    "id": "soul-cage",
+    "name": "Gaiola da Alma",
+    "original_name": "Soul Cage",
+    "level": 6,
+    "school": "Necromancia",
+    "casting_time": "1 reação, quando um humanoide visível a até 18,3 m morrer",
+    "range": "18,3 m",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "material_components": "uma pequena gaiola de prata no valor de 100 PO",
+    "duration": "8 horas",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Aprisiona a alma de um humanoide recém-morto e permite explorar suas memórias e energia vital.",
+    "description": "Quando um humanoide visível a até 18,3 m morre, use sua reação para aprisionar sua alma na pequena gaiola de prata. A alma permanece por até oito horas e pode ser explorada até seis vezes: drenar sua energia como ação bônus para recuperar 2d8 PV; fazer uma pergunta e receber resposta telepática verdadeira; obter vantagem no próximo ataque, teste ou resistência; ou criar um sensor nos locais que a criatura viu em vida. Enquanto a alma estiver presa, o humanoide não pode ser revivido.",
+    "effect_summary": "2d8 pontos de vida ao usar a opção Roubar Vida; pode ser usada uma vez por exploração da alma.",
+    "saving_throw": null,
+    "attack_type": null,
+    "damage": null,
+    "healing": "2d8 pontos de vida ao usar a opção Roubar Vida; pode ser usada uma vez por exploração da alma.",
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "xanathar-2017",
+    "source_ids": [
+      "xanathar-2017"
+    ],
+    "source_page": 165,
+    "tags": [
+      "necromancia",
+      "utilidade",
+      "cura"
+    ]
+  },
+  {
+    "id": "summon-fiend",
+    "name": "Invocar Corruptor",
+    "original_name": "Summon Fiend",
+    "level": 6,
+    "school": "Conjuração",
+    "casting_time": "1 ação",
+    "range": "27,4 m",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "material_components": "sangue de humanoide dentro de um frasco de rubi no valor de pelo menos 600 PO",
+    "duration": "Concentração, até 1 hora",
+    "concentration": true,
+    "ritual": false,
+    "summary": "Convoca um espírito corruptor que assume a forma de demônio, diabo ou yugoloth.",
+    "description": "Um espírito corruptor surge em espaço desocupado que você veja a até 27,4 m. Escolha demônio, diabo ou yugoloth; a escolha define características do bloco de estatísticas. Ele é aliado, age logo após seu turno e obedece a comandos verbais; sem ordens, usa Esquivar e evita perigos. Desaparece ao chegar a 0 pontos de vida ou quando a magia termina.",
+    "effect_summary": "",
+    "saving_throw": null,
+    "attack_type": null,
+    "damage": null,
+    "healing": null,
+    "conditions": [],
+    "upcast": "A partir do 7º círculo, use o nível do espaço no bloco de estatísticas do corruptor.",
+    "scaling": null,
+    "source_id": "tasha-2020",
+    "source_ids": [
+      "tasha-2020"
+    ],
+    "source_page": 112,
+    "tags": [
+      "invocação",
+      "concentração"
+    ]
+  },
+  {
+    "id": "sunbeam",
+    "name": "Raio Solar",
+    "original_name": "Sunbeam",
+    "level": 6,
+    "school": "Evocação",
+    "casting_time": "1 ação",
+    "range": "Pessoal (linha de 18,3 m)",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "material_components": "uma lupa",
+    "duration": "Concentração, até 1 minuto",
+    "concentration": true,
+    "ritual": false,
+    "summary": "Emite um feixe de luz solar que fere e cega criaturas em linha reta.",
+    "description": "Um feixe de luz solar percorre uma linha de 18,3 m de comprimento e 1,5 m de largura. Cada criatura na linha faz um teste de Constituição; na falha, sofre 6d8 de dano radiante e fica cega até seu próximo turno; no sucesso, sofre metade e não fica cega. Mortos-vivos e limos fazem o teste com desvantagem. Em cada turno, você pode usar sua ação para criar uma nova linha de luz.",
+    "effect_summary": "6d8",
+    "saving_throw": "Constituição",
+    "attack_type": null,
+    "damage": {
+      "formula": "6d8",
+      "type": "radiante",
+      "application": "Criaturas na linha; metade no sucesso. Mortos-vivos e limos têm desvantagem no teste."
+    },
+    "healing": null,
+    "conditions": [
+      "blinded"
+    ],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 279,
+    "tags": [
+      "dano",
+      "concentração"
+    ]
+  },
+  {
+    "id": "tashas-otherworldly-guise",
+    "name": "Disfarce Sobrenatural de Tasha",
+    "original_name": "Tasha's Otherworldly Guise",
+    "level": 6,
+    "school": "Transmutação",
+    "casting_time": "1 ação bônus",
+    "range": "Pessoal",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "material_components": "um objeto gravado com um símbolo dos Planos Exteriores, no valor de pelo menos 500 PO",
+    "duration": "Concentração, até 1 minuto",
+    "concentration": true,
+    "ritual": false,
+    "summary": "Assume uma forma dos Planos Inferiores ou Superiores, recebendo imunidades, voo e poder marcial.",
+    "description": "Escolha os Planos Inferiores ou Superiores. Se escolher os Inferiores, você fica imune a dano ígneo e venenoso e à condição envenenado; se escolher os Superiores, fica imune a dano radiante e necrótico e à condição enfeitiçado. Em ambos os casos, ganha voo de 12,2 m, bônus +2 na CA, ataques com armas mágicas e pode usar seu atributo de conjuração em ataques e dano com armas. Pode atacar duas vezes com a ação Atacar, salvo se já tiver um recurso que conceda ataques extras.",
+    "effect_summary": "",
+    "saving_throw": null,
+    "attack_type": null,
+    "damage": null,
+    "healing": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "tasha-2020",
+    "source_ids": [
+      "tasha-2020"
+    ],
+    "source_page": 116,
+    "tags": [
+      "transformação",
+      "concentração"
+    ]
+  },
+  {
+    "id": "tensers-transformation",
+    "name": "Transformação de Tenser",
+    "original_name": "Tenser's Transformation",
+    "level": 6,
+    "school": "Transmutação",
+    "casting_time": "1 ação",
+    "range": "Pessoal",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "material_components": "alguns pelos de um touro",
+    "duration": "Concentração, até 10 minutos",
+    "concentration": true,
+    "ritual": false,
+    "summary": "Concede vigor e treinamento marcial extremo, mas impede conjurações e pode causar exaustão.",
+    "description": "Você recebe 50 pontos de vida temporários, vantagem em ataques com armas simples e marciais, proficiência com todas as armaduras, escudos e armas, e proficiência em testes de resistência de Força e Constituição. Seus ataques com arma causam 2d12 de dano de força adicional e você pode atacar duas vezes com a ação Atacar, salvo se já possuir Ataque Extra. Enquanto a magia durar, não pode conjurar magias. Ao terminar, faça um teste de Constituição CD 15 ou ganhe um nível de exaustão.",
+    "effect_summary": "2d12 adicional por ataque com arma",
+    "saving_throw": "Constituição",
+    "attack_type": null,
+    "damage": {
+      "formula": "2d12 adicional por ataque com arma",
+      "type": "força",
+      "application": "Cada ataque com arma que acertar durante a transformação."
+    },
+    "healing": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "xanathar-2017",
+    "source_ids": [
+      "xanathar-2017"
+    ],
+    "source_page": 168,
+    "tags": [
+      "dano",
+      "concentração"
+    ]
+  },
+  {
+    "id": "transport-via-plants",
+    "name": "Transporte pelas Plantas",
+    "original_name": "Transport via Plants",
+    "level": 6,
+    "school": "Conjuração",
+    "casting_time": "1 ação",
+    "range": "3,0 m",
+    "components": [
+      "V",
+      "S"
+    ],
+    "material_components": null,
+    "duration": "1 rodada",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Cria uma passagem instantânea entre duas plantas grandes conhecidas no mesmo plano.",
+    "description": "Escolha uma planta inanimada Grande ou maior a até 3 m e outra planta da mesma categoria em qualquer distância no mesmo plano, que você já tenha visto ou tocado. Durante uma rodada, qualquer criatura pode entrar na planta de origem e sair pela planta de destino gastando 1,5 m de deslocamento.",
+    "effect_summary": "",
+    "saving_throw": null,
+    "attack_type": null,
+    "damage": null,
+    "healing": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 283,
+    "tags": [
+      "teleporte"
+    ]
+  },
+  {
+    "id": "true-seeing",
+    "name": "Visão da Verdade",
+    "original_name": "True Seeing",
+    "level": 6,
+    "school": "Adivinhação",
+    "casting_time": "1 ação",
+    "range": "Toque",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "material_components": "uma pomada para os olhos que custa 25 PO, feita de pó de cogumelo, açafrão e gordura (consumida)",
+    "duration": "1 hora",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Concede visão verdadeira, revelando ilusões, portas secretas mágicas e o Plano Etéreo.",
+    "description": "Uma criatura voluntária tocada recebe visão verdadeira a até 36,6 m. Ela percebe as coisas como realmente são, enxerga portas secretas ocultas por magia e consegue ver o Plano Etéreo durante uma hora. A pomada de 25 PO aplicada aos olhos é consumida.",
+    "effect_summary": "",
+    "saving_throw": null,
+    "attack_type": null,
+    "damage": null,
+    "healing": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 284,
+    "tags": [
+      "percepção"
+    ]
+  },
+  {
+    "id": "wall-of-ice",
+    "name": "Muralha de Gelo",
+    "original_name": "Wall of Ice",
+    "level": 6,
+    "school": "Evocação",
+    "casting_time": "1 ação",
+    "range": "36,6 m",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "material_components": "um pequeno pedaço de quartzo",
+    "duration": "Concentração, até 10 minutos",
+    "concentration": true,
+    "ritual": false,
+    "summary": "Ergue uma barreira de gelo que causa dano ao surgir e deixa uma cortina de ar congelante quando destruída.",
+    "description": "Crie uma parede de gelo de até dez painéis contíguos de 3 m por 3 m e 30 cm de espessura, ou uma cúpula/ esfera de até 3 m de raio. Se surgir atravessando o espaço de uma criatura, ela é empurrada para um lado e faz um teste de Destreza; na falha, sofre 10d6 de dano de frio, ou metade no sucesso. A parede tem CA 12, 30 PV por seção de 3 m e vulnerabilidade a fogo. Quando uma seção é destruída, deixa uma cortina de ar congelante; a primeira vez que uma criatura atravessa essa cortina no turno, faz um teste de Constituição ou sofre 5d6 de dano de frio, metade no sucesso.",
+    "effect_summary": "10d6 inicial; 5d6 ao atravessar o ar congelante",
+    "saving_throw": "Destreza e Constituição",
+    "attack_type": null,
+    "damage": {
+      "formula": "10d6 inicial; 5d6 ao atravessar o ar congelante",
+      "type": "frio",
+      "application": "Teste de Destreza quando a parede surge sobre uma criatura; teste de Constituição ao atravessar a cortina após destruir uma seção."
+    },
+    "healing": null,
+    "conditions": [],
+    "upcast": "+2d6 de dano inicial e +1d6 na cortina de ar por nível do espaço acima do 6º.",
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 285,
+    "tags": [
+      "dano",
+      "concentração"
+    ]
+  },
+  {
+    "id": "wall-of-thorns",
+    "name": "Muralha de Espinhos",
+    "original_name": "Wall of Thorns",
+    "level": 6,
+    "school": "Conjuração",
+    "casting_time": "1 ação",
+    "range": "36,6 m",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "material_components": "um punhado de espinhos",
+    "duration": "Concentração, até 10 minutos",
+    "concentration": true,
+    "ritual": false,
+    "summary": "Cria uma barreira de arbustos densos e espinhos que fere quem a atravessa.",
+    "description": "Crie uma parede de até 18,3 m de comprimento, 3 m de altura e 1,5 m de espessura, ou um anel de 6,1 m de diâmetro com até 6,1 m de altura e 1,5 m de espessura. Ela bloqueia a linha de visão. Criaturas na área quando surge fazem um teste de Destreza; na falha, sofrem 7d8 de dano perfurante, ou metade no sucesso. Atravessar exige 4 m de deslocamento para cada 1 m percorrido; ao entrar pela primeira vez no turno ou terminar o turno nela, a criatura faz outro teste de Destreza ou sofre 7d8 de dano cortante, metade no sucesso.",
+    "effect_summary": "7d8 perfurante e 7d8 cortante",
+    "saving_throw": "Destreza",
+    "attack_type": null,
+    "damage": {
+      "formula": "7d8 perfurante e 7d8 cortante",
+      "type": "perfurante e cortante",
+      "application": "Dano perfurante na criação e cortante ao entrar pela primeira vez no turno ou terminar o turno na parede; metade nos testes bem-sucedidos."
+    },
+    "healing": null,
+    "conditions": [],
+    "upcast": "+1d8 de cada tipo de dano por nível do espaço acima do 6º.",
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 287,
+    "tags": [
+      "dano",
+      "concentração"
+    ]
+  },
+  {
+    "id": "wind-walk",
+    "name": "Caminhar com o Vento",
+    "original_name": "Wind Walk",
+    "level": 6,
+    "school": "Transmutação",
+    "casting_time": "1 minuto",
+    "range": "9,1 m",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "material_components": "fogo e água benta",
+    "duration": "8 horas",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Transforma você e até dez aliados em nuvens velozes, permitindo voar grandes distâncias.",
+    "description": "Você e até dez criaturas voluntárias visíveis a até 9,1 m assumem forma gasosa de nuvem por oito horas. Cada criatura tem deslocamento de voo de 91,4 m e resistência a dano de ataques com armas não mágicas. Nessa forma só pode Correr ou retornar à forma normal. Transformar-se em cada direção leva um minuto; durante a volta à forma normal, a criatura fica incapacitada e não pode se mover. Se a magia terminar enquanto alguém ainda voa como nuvem, ela desce lentamente; se não conseguir pousar a tempo, cai.",
+    "effect_summary": "",
+    "saving_throw": null,
+    "attack_type": null,
+    "damage": null,
+    "healing": null,
+    "conditions": [
+      "incapacitated"
+    ],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 288,
+    "tags": [
+      "movimento"
+    ]
+  },
+  {
+    "id": "word-of-recall",
+    "name": "Palavra de Retorno",
+    "original_name": "Word of Recall",
+    "level": 6,
+    "school": "Conjuração",
+    "casting_time": "1 ação",
+    "range": "1,5 m",
+    "components": [
+      "V"
+    ],
+    "material_components": null,
+    "duration": "Instantânea",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Teletransporta você e até cinco aliados voluntários para um santuário previamente designado.",
+    "description": "Você e até cinco criaturas voluntárias a até 1,5 m são teletransportados instantaneamente para um santuário que você designou ao conjurar esta magia em um local dedicado ou fortemente ligado à sua divindade. Todos aparecem no espaço desocupado mais próximo do ponto designado. Sem santuário previamente preparado, a magia não produz efeito.",
+    "effect_summary": "",
+    "saving_throw": null,
+    "attack_type": null,
+    "damage": null,
+    "healing": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 289,
+    "tags": [
+      "teleporte"
+    ]
+  }
+]
