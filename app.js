@@ -125,7 +125,6 @@
     return rows.some(function (row) {
       if (classId && row.class_id !== classId) return false;
       if (row.subclass_id) return Boolean(subclassId && row.subclass_id === subclassId);
-      if (row.type === "special_access") return Boolean(subclassId);
       return true;
     });
   }
@@ -154,7 +153,6 @@
     const visible = rows.filter(function (row) {
       if (classId && row.class_id !== classId) return false;
       if (row.subclass_id) return Boolean(subclassId && row.subclass_id === subclassId);
-      if (row.type === "special_access") return Boolean(subclassId);
       return true;
     });
     const labels = [];
@@ -318,6 +316,7 @@
     html += '<section class="detail-section"><h2>Classes e formas de acesso</h2>' + renderAccessDetail(spell) + "</section>";
     html += section("Tipo de ataque", spell.attack_type);
     html += section("Dano", damageDescription(spell.damage));
+    html += section("Cura", spell.healing);
     html += section("Teste de resistência", spell.saving_throw);
     html += section("Progressão por nível do personagem", spell.scaling);
     const spellSourceIds = Array.isArray(spell.source_ids) ? spell.source_ids : [spell.source_id];
