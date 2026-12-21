@@ -48,5 +48,20 @@
     "id": "paralyzed",
     "name": "Paralisado",
     "summary": "A criatura fica incapacitada, não pode se mover nem falar, falha em testes de resistência de Força e Destreza; ataques contra ela têm vantagem e ataques corpo a corpo que acertem a até 1,5 m são críticos."
+  },
+  {
+    "id": "petrified",
+    "name": "Petrificado",
+    "summary": "A criatura, junto com objetos não mágicos que carrega, é transformada em substância sólida inanimada (geralmente pedra). Seu peso aumenta dez vezes, ela fica incapacitada, não pode se mover nem falar e não percebe o ambiente. Ataques contra ela têm vantagem; falha automaticamente em testes de resistência de Força e Destreza; tem resistência a todos os danos e imunidade a veneno e doenças."
+  },
+  {
+    "id": "stunned",
+    "name": "Atordoado",
+    "summary": "A criatura fica incapacitada, não pode se mover e só consegue falar hesitantemente. Falha automaticamente em testes de resistência de Força e Destreza; ataques contra ela têm vantagem."
+  },
+  {
+    "id": "exhaustion",
+    "name": "Exaustão",
+    "summary": "Condição com seis níveis cumulativos: nível 1, desvantagem em testes de atributo; nível 2, deslocamento reduzido à metade; nível 3, desvantagem em jogadas de ataque e testes de resistência; nível 4, máximo de PV reduzido à metade; nível 5, deslocamento 0; nível 6, morte. Um descanso longo reduz um nível, salvo regra específica."
   }
 ]
