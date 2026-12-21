@@ -219,6 +219,11 @@
     return '<section class="detail-section"><h2>' + escapeHtml(title) + '</h2><p>' + escapeHtml(content) + '</p></section>';
   }
 
+  function sectionMarkup(title, markup) {
+    if (!markup) return "";
+    return '<section class="detail-section"><h2>' + escapeHtml(title) + '</h2>' + markup + '</section>';
+  }
+
   function renderAccessDetail(spell) {
     const rows = spellAccess(spell.id);
     if (!rows.length) return '<p>A disponibilidade por classe ainda será cadastrada.</p>';
@@ -286,7 +291,7 @@
     html += section("Descrição e funcionamento", spell.description);
     html += section("Efeitos e limitações", spell.effect_summary);
     html += section("Teste de resistência", spell.saving_throw);
-    html += section("Condições aplicadas", renderConditions(spell));
+    html += sectionMarkup("Condições aplicadas", renderConditions(spell));
     html += section("Progressão em círculos superiores", spell.upcast);
     html += '<section class="detail-section"><h2>Classes e formas de acesso</h2>' + renderAccessDetail(spell) + "</section>";
     html += '<section class="detail-section"><h2>Fonte</h2><p>' +
