@@ -1,1 +1,2892 @@
-[]
+[
+  {
+    "id": "alarm",
+    "name": "Alarme",
+    "original_name": "Alarm",
+    "level": 1,
+    "school": "Abjuração",
+    "casting_time": "1 minuto",
+    "range": "9 m",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "material_components": "um pequeno sino e um pedaço de fio fino de prata",
+    "duration": "8 horas",
+    "concentration": false,
+    "ritual": true,
+    "summary": "Detecta a passagem de criaturas por uma área protegida.",
+    "description": "Proteja uma porta, janela ou área pequena. A magia dispara um alerta quando uma criatura Pequena ou maior toca ou entra na área. Você pode designar criaturas que não ativam o alarme. O aviso pode ser mental, se estiver a até 1,5 km, ou um som de sino audível a até 18 m.",
+    "effect_summary": "Pode ser conjurada como ritual; o alerta mental só funciona no mesmo plano.",
+    "saving_throw": null,
+    "attack_type": null,
+    "damage": null,
+    "healing": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 211,
+    "tags": []
+  },
+  {
+    "id": "animal-friendship",
+    "name": "Amizade Animal",
+    "original_name": "Animal Friendship",
+    "level": 1,
+    "school": "Encantamento",
+    "casting_time": "1 ação",
+    "range": "9 m",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "material_components": "um pouco de comida",
+    "duration": "24 horas",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Tenta encantar uma besta para que ela não veja você como ameaça.",
+    "description": "Uma besta que você veja faz um teste de Sabedoria. Se falhar, fica enfeitiçada por você por 24 horas ou até você ou seus aliados a ferirem. A magia não controla a criatura nem obriga obediência.",
+    "effect_summary": "O alvo precisa ter Inteligência 3 ou menos. Um espaço superior afeta uma besta adicional por nível acima do 1º.",
+    "saving_throw": "Sabedoria",
+    "attack_type": null,
+    "damage": null,
+    "healing": null,
+    "conditions": [
+      "charmed"
+    ],
+    "upcast": "Uma besta adicional por nível acima do 1º.",
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 212,
+    "tags": [
+      "condição"
+    ]
+  },
+  {
+    "id": "armor-of-agathys",
+    "name": "Armadura de Agathys",
+    "original_name": "Armor of Agathys",
+    "level": 1,
+    "school": "Abjuração",
+    "casting_time": "1 ação",
+    "range": "Pessoal",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "material_components": "um copo de água",
+    "duration": "1 hora",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Concede vigor temporário e pune com frio criaturas que acertem você corpo a corpo.",
+    "description": "Você recebe 5 pontos de vida temporários. Enquanto ainda tiver pelo menos um deles, uma criatura que acerte você com um ataque corpo a corpo sofre 5 de dano gélido.",
+    "effect_summary": "Um espaço superior aumenta os pontos temporários e o dano em 5 por nível acima do 1º.",
+    "saving_throw": null,
+    "attack_type": null,
+    "damage": {
+      "formula": "5",
+      "type": "gélido",
+      "application": "Retaliação quando uma criatura acerta você corpo a corpo, enquanto restarem PV temporários."
+    },
+    "healing": null,
+    "conditions": [],
+    "upcast": "PV temporários e dano de retaliação aumentam em 5 por nível acima do 1º.",
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 215,
+    "tags": [
+      "dano"
+    ]
+  },
+  {
+    "id": "arms-of-hadar",
+    "name": "Braços de Hadar",
+    "original_name": "Arms of Hadar",
+    "level": 1,
+    "school": "Conjuração",
+    "casting_time": "1 ação",
+    "range": "Pessoal (raio de 3 m)",
+    "components": [
+      "V",
+      "S"
+    ],
+    "material_components": null,
+    "duration": "Instantânea",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Tentáculos sombrios explodem ao seu redor, ferindo e bloqueando reações.",
+    "description": "Criaturas à sua escolha em um raio de 3 m fazem um teste de Força. Quem falhar sofre 2d6 de dano necrótico e não pode realizar reações até o início do próximo turno; quem passar sofre metade do dano.",
+    "effect_summary": "O dano aumenta em 1d6 por nível do espaço acima do 1º.",
+    "saving_throw": "Força",
+    "attack_type": null,
+    "damage": {
+      "formula": "2d6",
+      "type": "necrótico",
+      "application": "Cada criatura escolhida que falhar no teste de Força."
+    },
+    "healing": null,
+    "conditions": [],
+    "upcast": "Dano +1d6 por nível acima do 1º.",
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 215,
+    "tags": [
+      "dano"
+    ]
+  },
+  {
+    "id": "bane",
+    "name": "Perdição",
+    "original_name": "Bane",
+    "level": 1,
+    "school": "Encantamento",
+    "casting_time": "1 ação",
+    "range": "9 m",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "material_components": "uma gota de sangue",
+    "duration": "1 minuto (concentração)",
+    "concentration": true,
+    "ritual": false,
+    "summary": "Enfraquece ataques e testes de resistência de várias criaturas.",
+    "description": "Até três criaturas que você veja fazem testes de Carisma. Quem falhar subtrai 1d4 de suas jogadas de ataque e testes de resistência enquanto a magia durar. O alvo pode repetir o teste no fim de cada turno.",
+    "effect_summary": "Concentração. Espaços superiores permitem afetar uma criatura adicional por nível acima do 1º.",
+    "saving_throw": "Carisma",
+    "attack_type": null,
+    "damage": null,
+    "healing": null,
+    "conditions": [],
+    "upcast": "Uma criatura adicional por nível acima do 1º.",
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 216,
+    "tags": [
+      "concentração"
+    ]
+  },
+  {
+    "id": "bless",
+    "name": "Bênção",
+    "original_name": "Bless",
+    "level": 1,
+    "school": "Encantamento",
+    "casting_time": "1 ação",
+    "range": "9 m",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "material_components": "uma aspersão de água benta",
+    "duration": "1 minuto (concentração)",
+    "concentration": true,
+    "ritual": false,
+    "summary": "Fortalece aliados com um bônus para ataques e testes de resistência.",
+    "description": "Até três criaturas no alcance podem rolar 1d4 e somar o resultado a cada jogada de ataque ou teste de resistência enquanto a magia durar.",
+    "effect_summary": "Concentração. Um espaço superior permite afetar uma criatura adicional por nível acima do 1º.",
+    "saving_throw": null,
+    "attack_type": null,
+    "damage": null,
+    "healing": null,
+    "conditions": [],
+    "upcast": "Uma criatura adicional por nível acima do 1º.",
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 219,
+    "tags": [
+      "concentração"
+    ]
+  },
+  {
+    "id": "burning-hands",
+    "name": "Mãos Flamejantes",
+    "original_name": "Burning Hands",
+    "level": 1,
+    "school": "Evocação",
+    "casting_time": "1 ação",
+    "range": "Pessoal (cone de 4,5 m)",
+    "components": [
+      "V",
+      "S"
+    ],
+    "material_components": null,
+    "duration": "Instantânea",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Projeta uma labareda em cone que incendeia criaturas e objetos inflamáveis.",
+    "description": "Criaturas em um cone de 4,5 m fazem um teste de Destreza. Quem falhar sofre 3d6 de dano ígneo; quem passar sofre metade. Objetos inflamáveis desprotegidos podem pegar fogo.",
+    "effect_summary": "O dano aumenta em 1d6 por nível do espaço acima do 1º.",
+    "saving_throw": "Destreza",
+    "attack_type": null,
+    "damage": {
+      "formula": "3d6",
+      "type": "ígneo",
+      "application": "Criaturas na área; metade em sucesso no teste de Destreza."
+    },
+    "healing": null,
+    "conditions": [],
+    "upcast": "Dano +1d6 por nível acima do 1º.",
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 220,
+    "tags": [
+      "dano"
+    ]
+  },
+  {
+    "id": "charm-person",
+    "name": "Enfeitiçar Pessoa",
+    "original_name": "Charm Person",
+    "level": 1,
+    "school": "Encantamento",
+    "casting_time": "1 ação",
+    "range": "9 m",
+    "components": [
+      "V",
+      "S"
+    ],
+    "material_components": null,
+    "duration": "1 hora",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Faz um humanoide considerar você alguém amigável.",
+    "description": "Um humanoide que você veja faz um teste de Sabedoria. Se falhar, fica enfeitiçado por você até a magia terminar ou até você ou seus aliados o ferirem. Quando o efeito acaba, o alvo percebe que foi influenciado.",
+    "effect_summary": "O alvo tem vantagem no teste se estiver em combate com você. Um espaço superior permite afetar um humanoide adicional por nível acima do 1º.",
+    "saving_throw": "Sabedoria",
+    "attack_type": null,
+    "damage": null,
+    "healing": null,
+    "conditions": [
+      "charmed"
+    ],
+    "upcast": "Um humanoide adicional por nível acima do 1º.",
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 221,
+    "tags": [
+      "condição"
+    ]
+  },
+  {
+    "id": "chromatic-orb",
+    "name": "Orbe Cromática",
+    "original_name": "Chromatic Orb",
+    "level": 1,
+    "school": "Evocação",
+    "casting_time": "1 ação",
+    "range": "27 m",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "material_components": "um diamante de valor mínimo de 50 PO",
+    "duration": "Instantânea",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Dispara uma esfera de energia cujo elemento é escolhido na conjuração.",
+    "description": "Faça um ataque mágico à distância. Em um acerto, o alvo sofre 3d8 de dano de um tipo escolhido: ácido, frio, fogo, elétrico, venenoso ou trovejante.",
+    "effect_summary": "Exige diamante de pelo menos 50 PO. O dano aumenta em 1d8 por nível do espaço acima do 1º.",
+    "saving_throw": null,
+    "attack_type": "Ataque mágico à distância",
+    "damage": {
+      "formula": "3d8",
+      "type": "elemental escolhido",
+      "application": "Ataque mágico à distância; tipo escolhido entre ácido, frio, fogo, elétrico, venenoso ou trovejante."
+    },
+    "healing": null,
+    "conditions": [],
+    "upcast": "Dano +1d8 por nível acima do 1º.",
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 221,
+    "tags": [
+      "dano"
+    ]
+  },
+  {
+    "id": "color-spray",
+    "name": "Leque Cromático",
+    "original_name": "Color Spray",
+    "level": 1,
+    "school": "Ilusão",
+    "casting_time": "1 ação",
+    "range": "Pessoal (cone de 4,5 m)",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "material_components": "uma pitada de pó ou areia colorida de vermelho, amarelo e azul",
+    "duration": "1 rodada",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Uma explosão de cores pode cegar temporariamente criaturas próximas.",
+    "description": "Role 6d10 para determinar quantos pontos de vida de criaturas a magia pode afetar, começando pelas criaturas com menos PV em um cone de 4,5 m. Criaturas afetadas ficam cegas até o fim do próximo turno do conjurador. Mortos-vivos e criaturas imunes a cegueira não são afetados.",
+    "effect_summary": "Um espaço superior acrescenta 2d10 à rolagem de pontos de vida afetados.",
+    "saving_throw": null,
+    "attack_type": null,
+    "damage": null,
+    "healing": null,
+    "conditions": [
+      "blinded"
+    ],
+    "upcast": "Adicione 2d10 à rolagem de PV afetados por nível acima do 1º.",
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 222,
+    "tags": [
+      "condição"
+    ]
+  },
+  {
+    "id": "command",
+    "name": "Comando",
+    "original_name": "Command",
+    "level": 1,
+    "school": "Encantamento",
+    "casting_time": "1 ação",
+    "range": "18 m",
+    "components": [
+      "V"
+    ],
+    "material_components": null,
+    "duration": "1 rodada",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Uma ordem curta obriga uma criatura a obedecer por um instante.",
+    "description": "Uma criatura que possa ouvir e compreender você faz um teste de Sabedoria. Se falhar, executa no próximo turno uma ordem de uma palavra, desde que ela não seja diretamente prejudicial. Aproximar, Largar, Fugir, Deitar e Parar têm efeitos próprios.",
+    "effect_summary": "Mortos-vivos, criaturas que não compreendem seu idioma e alvos imunes a enfeitiçamento não são afetados. Um espaço superior permite afetar uma criatura adicional por nível acima do 1º.",
+    "saving_throw": "Sabedoria",
+    "attack_type": null,
+    "damage": null,
+    "healing": null,
+    "conditions": [
+      "caido"
+    ],
+    "upcast": "Uma criatura adicional por nível acima do 1º.",
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 223,
+    "tags": [
+      "condição"
+    ]
+  },
+  {
+    "id": "compelled-duel",
+    "name": "Duelo Compelido",
+    "original_name": "Compelled Duel",
+    "level": 1,
+    "school": "Encantamento",
+    "casting_time": "1 ação bônus",
+    "range": "9 m",
+    "components": [
+      "V"
+    ],
+    "material_components": null,
+    "duration": "1 minuto (concentração)",
+    "concentration": true,
+    "ritual": false,
+    "summary": "Desafia uma criatura e dificulta que ela ataque outros alvos ou se afaste.",
+    "description": "Uma criatura que você veja faz um teste de Sabedoria. Se falhar, tem desvantagem em ataques contra outras criaturas e precisa superar um teste de Sabedoria para se afastar voluntariamente mais de 9 m de você. O efeito termina se você atacar outra criatura, conjurar magia prejudicial contra outro alvo ou um aliado ferir o alvo.",
+    "effect_summary": "Concentração. Não força a criatura a atacar você; apenas limita a escolha de outros alvos.",
+    "saving_throw": "Sabedoria",
+    "attack_type": null,
+    "damage": null,
+    "healing": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 224,
+    "tags": [
+      "concentração"
+    ]
+  },
+  {
+    "id": "comprehend-languages",
+    "name": "Compreender Idiomas",
+    "original_name": "Comprehend Languages",
+    "level": 1,
+    "school": "Adivinhação",
+    "casting_time": "1 ação",
+    "range": "Pessoal",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "material_components": "uma pitada de fuligem e sal",
+    "duration": "1 hora",
+    "concentration": false,
+    "ritual": true,
+    "summary": "Permite entender idiomas falados e escritos.",
+    "description": "Você entende o significado literal dos idiomas que ouvir. Ao tocar uma superfície escrita, também pode ler o texto; uma página leva aproximadamente um minuto. A magia não decifra códigos ou mensagens secretas.",
+    "effect_summary": "Pode ser conjurada como ritual. Não permite falar ou escrever idiomas que você não conhece.",
+    "saving_throw": null,
+    "attack_type": null,
+    "damage": null,
+    "healing": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 224,
+    "tags": []
+  },
+  {
+    "id": "create-or-destroy-water",
+    "name": "Criar ou Destruir Água",
+    "original_name": "Create or Destroy Water",
+    "level": 1,
+    "school": "Transmutação",
+    "casting_time": "1 ação",
+    "range": "9 m",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "material_components": "uma gota de água para criar ou alguns grãos de areia para destruir água",
+    "duration": "Instantânea",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Cria água limpa ou remove água de uma área delimitada.",
+    "description": "Você cria até 38 litros de água em um recipiente aberto ou em um cubo de 1,5 m, ou destrói essa mesma quantidade de água. A água criada cai como chuva dentro da área escolhida.",
+    "effect_summary": "Um espaço superior permite criar ou destruir mais 38 litros por nível acima do 1º, ou aumentar o lado do cubo em 1,5 m por nível.",
+    "saving_throw": null,
+    "attack_type": null,
+    "damage": null,
+    "healing": null,
+    "conditions": [],
+    "upcast": "Mais 38 litros por nível acima do 1º ou cubo 1,5 m maior por nível.",
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 229,
+    "tags": []
+  },
+  {
+    "id": "cure-wounds",
+    "name": "Curar Ferimentos",
+    "original_name": "Cure Wounds",
+    "level": 1,
+    "school": "Evocação",
+    "casting_time": "1 ação",
+    "range": "Toque",
+    "components": [
+      "V",
+      "S"
+    ],
+    "material_components": null,
+    "duration": "Instantânea",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Restaura vitalidade ao tocar uma criatura ferida.",
+    "description": "Uma criatura tocada recupera 1d8 pontos de vida + seu modificador do atributo de conjuração. Não afeta mortos-vivos ou construtos.",
+    "effect_summary": "A cura aumenta em 1d8 por nível do espaço acima do 1º.",
+    "saving_throw": null,
+    "attack_type": null,
+    "damage": null,
+    "healing": "1d8 + modificador do atributo de conjuração.",
+    "conditions": [],
+    "upcast": "Cura +1d8 por nível acima do 1º.",
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 230,
+    "tags": [
+      "cura"
+    ]
+  },
+  {
+    "id": "detect-evil-and-good",
+    "name": "Detectar Bem e Mal",
+    "original_name": "Detect Evil and Good",
+    "level": 1,
+    "school": "Adivinhação",
+    "casting_time": "1 ação",
+    "range": "Pessoal",
+    "components": [
+      "V",
+      "S"
+    ],
+    "material_components": null,
+    "duration": "10 minutos (concentração)",
+    "concentration": true,
+    "ritual": false,
+    "summary": "Percebe certos tipos de criatura sobrenatural e lugares consagrados ou profanados.",
+    "description": "Você percebe se há aberrações, celestiais, elementais, fadas, corruptores ou mortos-vivos a até 9 m e identifica sua localização. Também detecta se um local ou objeto próximo foi magicamente consagrado ou profanado.",
+    "effect_summary": "Concentração. Não revela a identidade exata da criatura.",
+    "saving_throw": null,
+    "attack_type": null,
+    "damage": null,
+    "healing": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 231,
+    "tags": [
+      "concentração"
+    ]
+  },
+  {
+    "id": "detect-magic",
+    "name": "Detectar Magia",
+    "original_name": "Detect Magic",
+    "level": 1,
+    "school": "Adivinhação",
+    "casting_time": "1 ação",
+    "range": "Pessoal",
+    "components": [
+      "V",
+      "S"
+    ],
+    "material_components": null,
+    "duration": "10 minutos (concentração)",
+    "concentration": true,
+    "ritual": true,
+    "summary": "Revela a presença de magia e a escola de uma aura próxima.",
+    "description": "Enquanto durar, você percebe a presença de magia a até 9 m. Como ação, pode enxergar uma aura ao redor de uma criatura ou objeto visível que contenha magia e identificar sua escola, se houver.",
+    "effect_summary": "Concentração. Pode ser conjurada como ritual. Barreiras espessas podem bloquear a percepção.",
+    "saving_throw": null,
+    "attack_type": null,
+    "damage": null,
+    "healing": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 231,
+    "tags": [
+      "concentração"
+    ]
+  },
+  {
+    "id": "detect-poison-and-disease",
+    "name": "Detectar Veneno e Doença",
+    "original_name": "Detect Poison and Disease",
+    "level": 1,
+    "school": "Adivinhação",
+    "casting_time": "1 ação",
+    "range": "Pessoal",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "material_components": "uma folha de teixo",
+    "duration": "10 minutos (concentração)",
+    "concentration": true,
+    "ritual": true,
+    "summary": "Localiza venenos, criaturas venenosas e doenças nas proximidades.",
+    "description": "Você percebe a presença e a localização de venenos, criaturas venenosas e doenças a até 9 m. Também identifica o tipo de veneno, criatura ou doença detectada.",
+    "effect_summary": "Concentração. Pode ser conjurada como ritual.",
+    "saving_throw": null,
+    "attack_type": null,
+    "damage": null,
+    "healing": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 231,
+    "tags": [
+      "concentração"
+    ]
+  },
+  {
+    "id": "disguise-self",
+    "name": "Disfarçar-se",
+    "original_name": "Disguise Self",
+    "level": 1,
+    "school": "Ilusão",
+    "casting_time": "1 ação",
+    "range": "Pessoal",
+    "components": [
+      "V",
+      "S"
+    ],
+    "material_components": null,
+    "duration": "1 hora",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Altera sua aparência visual, incluindo roupas e equipamentos.",
+    "description": "Você muda a aparência de corpo, vestimentas, armadura, armas e equipamentos carregados. Pode parecer até 30 cm mais alto ou mais baixo; o formato geral do corpo permanece dentro de limites razoáveis. Uma criatura pode examinar o disfarce com Investigação contra sua CD de magia.",
+    "effect_summary": "Não altera voz, cheiro, textura ou contato físico; a ilusão é revelada por toque.",
+    "saving_throw": null,
+    "attack_type": null,
+    "damage": null,
+    "healing": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 233,
+    "tags": []
+  },
+  {
+    "id": "dissonant-whispers",
+    "name": "Sussurros Dissonantes",
+    "original_name": "Dissonant Whispers",
+    "level": 1,
+    "school": "Encantamento",
+    "casting_time": "1 ação",
+    "range": "18 m",
+    "components": [
+      "V"
+    ],
+    "material_components": null,
+    "duration": "Instantânea",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Uma mensagem perturbadora fere a mente e força o alvo a se afastar.",
+    "description": "Uma criatura que possa ouvir você faz um teste de Sabedoria. Se falhar, sofre 3d6 de dano psíquico e deve usar sua reação para se afastar o máximo possível. O movimento não a leva a terreno obviamente perigoso.",
+    "effect_summary": "Em sucesso, sofre metade do dano e não se move. O dano aumenta em 1d6 por nível do espaço acima do 1º.",
+    "saving_throw": "Sabedoria",
+    "attack_type": "Teste de resistência de Sabedoria",
+    "damage": {
+      "formula": "3d6",
+      "type": "psíquico",
+      "application": "Metade em sucesso no teste de Sabedoria."
+    },
+    "healing": null,
+    "conditions": [],
+    "upcast": "Dano +1d6 por nível acima do 1º.",
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 234,
+    "tags": [
+      "dano"
+    ]
+  },
+  {
+    "id": "divine-favor",
+    "name": "Favor Divino",
+    "original_name": "Divine Favor",
+    "level": 1,
+    "school": "Evocação",
+    "casting_time": "1 ação bônus",
+    "range": "Pessoal",
+    "components": [
+      "V",
+      "S"
+    ],
+    "material_components": null,
+    "duration": "1 minuto (concentração)",
+    "concentration": true,
+    "ritual": false,
+    "summary": "Reveste suas armas de energia radiante.",
+    "description": "Até a magia terminar, seus ataques com arma causam 1d4 de dano radiante adicional quando acertam.",
+    "effect_summary": "Ação bônus e concentração; o dano adicional acompanha ataques com arma.",
+    "saving_throw": null,
+    "attack_type": null,
+    "damage": {
+      "formula": "1d4 adicional",
+      "type": "radiante",
+      "application": "Ataques com arma que acertarem enquanto a magia durar."
+    },
+    "healing": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 234,
+    "tags": [
+      "dano",
+      "concentração"
+    ]
+  },
+  {
+    "id": "ensnaring-strike",
+    "name": "Golpe Enredador",
+    "original_name": "Ensnaring Strike",
+    "level": 1,
+    "school": "Conjuração",
+    "casting_time": "1 ação bônus",
+    "range": "Pessoal",
+    "components": [
+      "V"
+    ],
+    "material_components": null,
+    "duration": "1 minuto (concentração)",
+    "concentration": true,
+    "ritual": false,
+    "summary": "Faz vinhas prenderem o próximo alvo atingido por seu ataque com arma.",
+    "description": "Na próxima vez que você acertar uma criatura com um ataque com arma, vinhas espinhosas prendem o alvo. Ele faz um teste de Força; se falhar, fica contido e sofre 1d6 de dano perfurante no início de cada turno. O alvo pode usar uma ação para tentar escapar com Força contra sua CD de magia.",
+    "effect_summary": "Concentração. Criaturas Grandes ou maiores têm vantagem no teste inicial. O dano inicial aumenta em 1d6 por nível do espaço acima do 1º.",
+    "saving_throw": "Força",
+    "attack_type": null,
+    "damage": {
+      "formula": "1d6 inicial e 1d6 por turno",
+      "type": "perfurante",
+      "application": "Ataque com arma que acertar; dano recorrente no início dos turnos do alvo contido."
+    },
+    "healing": null,
+    "conditions": [
+      "restrained"
+    ],
+    "upcast": "Dano inicial +1d6 por nível acima do 1º.",
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 237,
+    "tags": [
+      "dano",
+      "condição",
+      "concentração"
+    ]
+  },
+  {
+    "id": "entangle",
+    "name": "Enredar",
+    "original_name": "Entangle",
+    "level": 1,
+    "school": "Conjuração",
+    "casting_time": "1 ação",
+    "range": "27 m",
+    "components": [
+      "V",
+      "S"
+    ],
+    "material_components": null,
+    "duration": "1 minuto (concentração)",
+    "concentration": true,
+    "ritual": false,
+    "summary": "Plantas e raízes brotam de uma área, prendendo criaturas.",
+    "description": "Vegetação ocupa um quadrado de 6 m de lado. O terreno fica difícil. Criaturas na área quando a magia surge fazem um teste de Força; quem falhar fica contido. Uma criatura contida pode usar sua ação para tentar se libertar com Força contra sua CD de magia.",
+    "effect_summary": "Concentração. As plantas não causam dano por si mesmas.",
+    "saving_throw": "Força",
+    "attack_type": null,
+    "damage": null,
+    "healing": null,
+    "conditions": [
+      "restrained"
+    ],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 238,
+    "tags": [
+      "condição",
+      "concentração"
+    ]
+  },
+  {
+    "id": "expeditious-retreat",
+    "name": "Retirada Expeditiva",
+    "original_name": "Expeditious Retreat",
+    "level": 1,
+    "school": "Transmutação",
+    "casting_time": "1 ação bônus",
+    "range": "Pessoal",
+    "components": [
+      "V",
+      "S"
+    ],
+    "material_components": null,
+    "duration": "10 minutos (concentração)",
+    "concentration": true,
+    "ritual": false,
+    "summary": "Permite correr com mais facilidade e rapidez.",
+    "description": "Até a magia terminar, você pode usar uma ação bônus em cada um dos seus turnos para realizar a ação Disparada.",
+    "effect_summary": "Concentração. Não aumenta diretamente o deslocamento; facilita usar a ação bônus para correr.",
+    "saving_throw": null,
+    "attack_type": null,
+    "damage": null,
+    "healing": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 238,
+    "tags": [
+      "concentração"
+    ]
+  },
+  {
+    "id": "faerie-fire",
+    "name": "Fogo das Fadas",
+    "original_name": "Faerie Fire",
+    "level": 1,
+    "school": "Evocação",
+    "casting_time": "1 ação",
+    "range": "18 m",
+    "components": [
+      "V"
+    ],
+    "material_components": null,
+    "duration": "1 minuto (concentração)",
+    "concentration": true,
+    "ritual": false,
+    "summary": "Contorna criaturas e objetos com luz, facilitando atingi-los.",
+    "description": "Escolha um cubo de 6 m de lado. Objetos e criaturas na área que falharem em um teste de Destreza ficam contornados por luz. Ataques contra alvos iluminados têm vantagem; eles não se beneficiam de invisibilidade enquanto o brilho durar.",
+    "effect_summary": "Concentração. Não causa dano nem remove outras defesas.",
+    "saving_throw": "Destreza",
+    "attack_type": null,
+    "damage": null,
+    "healing": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 239,
+    "tags": [
+      "concentração"
+    ]
+  },
+  {
+    "id": "false-life",
+    "name": "Vida Falsa",
+    "original_name": "False Life",
+    "level": 1,
+    "school": "Necromancia",
+    "casting_time": "1 ação",
+    "range": "Pessoal",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "material_components": "uma pequena quantidade de álcool ou bebida destilada",
+    "duration": "1 hora",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Concede vigor temporário por meio de uma proteção necrótica.",
+    "description": "Você recebe 1d4 + 4 pontos de vida temporários. Eles não se acumulam com outros pontos temporários; mantenha o valor mais alto disponível.",
+    "effect_summary": "Um espaço superior concede 5 pontos temporários adicionais por nível acima do 1º.",
+    "saving_throw": null,
+    "attack_type": null,
+    "damage": null,
+    "healing": null,
+    "conditions": [],
+    "upcast": "5 PV temporários adicionais por nível acima do 1º.",
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 239,
+    "tags": []
+  },
+  {
+    "id": "feather-fall",
+    "name": "Queda Suave",
+    "original_name": "Feather Fall",
+    "level": 1,
+    "school": "Transmutação",
+    "casting_time": "1 reação — quando você ou uma criatura a até 18 m começa a cair",
+    "range": "18 m",
+    "components": [
+      "V",
+      "M"
+    ],
+    "material_components": "uma pequena pena ou penugem",
+    "duration": "1 minuto",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Reduz a velocidade de queda de até cinco criaturas.",
+    "description": "Escolha até cinco criaturas que estejam caindo. A velocidade de queda delas passa a 18 m por rodada e elas não sofrem dano ao aterrissar enquanto a magia durar. A magia termina para uma criatura quando ela pousa.",
+    "effect_summary": "Reação quando você ou uma criatura no alcance começa a cair.",
+    "saving_throw": null,
+    "attack_type": null,
+    "damage": null,
+    "healing": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 239,
+    "tags": []
+  },
+  {
+    "id": "find-familiar",
+    "name": "Encontrar Familiar",
+    "original_name": "Find Familiar",
+    "level": 1,
+    "school": "Conjuração",
+    "casting_time": "1 hora",
+    "range": "3 m",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "material_components": "carvão, incenso e ervas no valor de 10 PO, queimados em braseiro de latão (consumidos)",
+    "duration": "Instantânea",
+    "concentration": false,
+    "ritual": true,
+    "summary": "Invoca um espírito que assume a forma de um pequeno animal e serve como companheiro.",
+    "description": "Você convoca um espírito em forma de animal escolhido entre as formas permitidas. O familiar obedece a comandos, age no próprio turno e não pode atacar. Você pode comunicar-se telepaticamente com ele a até 30 m e, como ação, perceber pelos sentidos dele até o início do seu próximo turno.",
+    "effect_summary": "Conjuração de 1 hora, ritual. O familiar pode entregar magias de toque. Os materiais de 10 PO são consumidos.",
+    "saving_throw": null,
+    "attack_type": null,
+    "damage": null,
+    "healing": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 240,
+    "tags": []
+  },
+  {
+    "id": "fog-cloud",
+    "name": "Nuvem de Névoa",
+    "original_name": "Fog Cloud",
+    "level": 1,
+    "school": "Conjuração",
+    "casting_time": "1 ação",
+    "range": "36 m",
+    "components": [
+      "V",
+      "S"
+    ],
+    "material_components": null,
+    "duration": "1 hora (concentração)",
+    "concentration": true,
+    "ritual": false,
+    "summary": "Cria uma massa de névoa que obscurece a visão.",
+    "description": "Uma esfera de névoa de 6 m de raio surge em um ponto no alcance. A área fica fortemente obscurecida. Vento moderado ou mais forte dispersa a névoa conforme a regra da magia.",
+    "effect_summary": "Concentração. Um espaço superior aumenta o raio em 6 m por nível acima do 1º.",
+    "saving_throw": null,
+    "attack_type": null,
+    "damage": null,
+    "healing": null,
+    "conditions": [],
+    "upcast": "Raio aumenta em 6 m por nível acima do 1º.",
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 243,
+    "tags": [
+      "concentração"
+    ]
+  },
+  {
+    "id": "goodberry",
+    "name": "Bom Fruto",
+    "original_name": "Goodberry",
+    "level": 1,
+    "school": "Transmutação",
+    "casting_time": "1 ação",
+    "range": "Toque",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "material_components": "um ramo de visco",
+    "duration": "Instantânea",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Produz pequenas frutas mágicas que alimentam e curam.",
+    "description": "Você cria até dez frutos. Cada fruto alimenta uma criatura por um dia e restaura 1 ponto de vida quando ingerido. O fruto perde a potência após 24 horas.",
+    "effect_summary": "Não remove doenças ou condições.",
+    "saving_throw": null,
+    "attack_type": null,
+    "damage": null,
+    "healing": "1 PV por fruto; até 10 frutos.",
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 246,
+    "tags": [
+      "cura"
+    ]
+  },
+  {
+    "id": "grease",
+    "name": "Graxa",
+    "original_name": "Grease",
+    "level": 1,
+    "school": "Conjuração",
+    "casting_time": "1 ação",
+    "range": "18 m",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "material_components": "um pedaço de pele de porco ou manteiga",
+    "duration": "1 minuto",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Espalha uma camada escorregadia no chão.",
+    "description": "Uma área de 3 m de lado fica coberta por graxa. Criaturas na área quando a magia surge, ou que entram nela pela primeira vez em um turno, fazem um teste de Destreza ou caem. A área é terreno difícil.",
+    "effect_summary": "Não exige concentração.",
+    "saving_throw": "Destreza",
+    "attack_type": null,
+    "damage": null,
+    "healing": null,
+    "conditions": [
+      "caido"
+    ],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 246,
+    "tags": [
+      "condição"
+    ]
+  },
+  {
+    "id": "guiding-bolt",
+    "name": "Raio Guiador",
+    "original_name": "Guiding Bolt",
+    "level": 1,
+    "school": "Evocação",
+    "casting_time": "1 ação",
+    "range": "36 m",
+    "components": [
+      "V",
+      "S"
+    ],
+    "material_components": null,
+    "duration": "1 rodada",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Dispara energia radiante e facilita o próximo ataque contra o alvo.",
+    "description": "Faça um ataque mágico à distância. Em um acerto, o alvo sofre 4d6 de dano radiante e o próximo ataque contra ele, feito antes do fim do seu próximo turno, tem vantagem.",
+    "effect_summary": "O dano aumenta em 1d6 por nível do espaço acima do 1º.",
+    "saving_throw": null,
+    "attack_type": "Ataque mágico à distância",
+    "damage": {
+      "formula": "4d6",
+      "type": "radiante",
+      "application": "Ataque mágico à distância."
+    },
+    "healing": null,
+    "conditions": [],
+    "upcast": "Dano +1d6 por nível acima do 1º.",
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 248,
+    "tags": [
+      "dano"
+    ]
+  },
+  {
+    "id": "hail-of-thorns",
+    "name": "Saraivada de Espinhos",
+    "original_name": "Hail of Thorns",
+    "level": 1,
+    "school": "Conjuração",
+    "casting_time": "1 ação bônus",
+    "range": "Pessoal",
+    "components": [
+      "V"
+    ],
+    "material_components": null,
+    "duration": "1 minuto (concentração)",
+    "concentration": true,
+    "ritual": false,
+    "summary": "Carrega um projétil com espinhos que explodem ao atingir o alvo.",
+    "description": "Na próxima vez que você acertar uma criatura com um ataque à distância com arma, o ataque causa 1d10 de dano perfurante adicional. O alvo e criaturas a até 1,5 m fazem um teste de Destreza; quem falhar sofre 1d10 de dano perfurante.",
+    "effect_summary": "Concentração. O dano da explosão aumenta em 1d10 por nível do espaço acima do 1º, até 6d10.",
+    "saving_throw": "Destreza",
+    "attack_type": null,
+    "damage": {
+      "formula": "1d10 adicional e 1d10 em área",
+      "type": "perfurante",
+      "application": "Ataque à distância com arma que acertar; teste de Destreza evita o dano da explosão."
+    },
+    "healing": null,
+    "conditions": [],
+    "upcast": "Explosão +1d10 por nível acima do 1º, até 6d10.",
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 249,
+    "tags": [
+      "dano",
+      "concentração"
+    ]
+  },
+  {
+    "id": "healing-word",
+    "name": "Palavra Curativa",
+    "original_name": "Healing Word",
+    "level": 1,
+    "school": "Evocação",
+    "casting_time": "1 ação bônus",
+    "range": "18 m",
+    "components": [
+      "V"
+    ],
+    "material_components": null,
+    "duration": "Instantânea",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Uma palavra breve restaura pontos de vida de uma criatura à distância.",
+    "description": "Escolha uma criatura visível no alcance. Ela recupera 1d4 pontos de vida + seu modificador do atributo de conjuração. Não afeta mortos-vivos ou construtos.",
+    "effect_summary": "Ação bônus. A cura aumenta em 1d4 por nível do espaço acima do 1º.",
+    "saving_throw": null,
+    "attack_type": null,
+    "damage": null,
+    "healing": "1d4 + modificador do atributo de conjuração.",
+    "conditions": [],
+    "upcast": "Cura +1d4 por nível acima do 1º.",
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 250,
+    "tags": [
+      "cura"
+    ]
+  },
+  {
+    "id": "hellish-rebuke",
+    "name": "Repreensão Infernal",
+    "original_name": "Hellish Rebuke",
+    "level": 1,
+    "school": "Evocação",
+    "casting_time": "1 reação — quando você sofre dano de uma criatura visível a até 18 m",
+    "range": "18 m",
+    "components": [
+      "V",
+      "S"
+    ],
+    "material_components": null,
+    "duration": "Instantânea",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Retribui um ferimento com chamas contra quem atacou você.",
+    "description": "Como reação ao sofrer dano de uma criatura que você veja no alcance, faça o agressor realizar um teste de Destreza. Se falhar, sofre 2d10 de dano ígneo; se passar, sofre metade.",
+    "effect_summary": "O dano aumenta em 1d10 por nível do espaço acima do 1º.",
+    "saving_throw": "Destreza",
+    "attack_type": null,
+    "damage": {
+      "formula": "2d10",
+      "type": "ígneo",
+      "application": "Reação ao sofrer dano; metade em sucesso no teste de Destreza."
+    },
+    "healing": null,
+    "conditions": [],
+    "upcast": "Dano +1d10 por nível acima do 1º.",
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 250,
+    "tags": [
+      "dano"
+    ]
+  },
+  {
+    "id": "heroism",
+    "name": "Heroísmo",
+    "original_name": "Heroism",
+    "level": 1,
+    "school": "Encantamento",
+    "casting_time": "1 ação",
+    "range": "Toque",
+    "components": [
+      "V",
+      "S"
+    ],
+    "material_components": null,
+    "duration": "1 minuto (concentração)",
+    "concentration": true,
+    "ritual": false,
+    "summary": "Inspira coragem e concede vigor temporário a uma criatura.",
+    "description": "Uma criatura voluntária tocada fica imune à condição amedrontado e recebe pontos de vida temporários iguais ao seu modificador de conjuração no início de cada turno dela.",
+    "effect_summary": "Concentração. Um espaço superior permite afetar uma criatura adicional por nível acima do 1º.",
+    "saving_throw": null,
+    "attack_type": null,
+    "damage": null,
+    "healing": null,
+    "conditions": [],
+    "upcast": "Uma criatura adicional por nível acima do 1º.",
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 250,
+    "tags": [
+      "concentração"
+    ]
+  },
+  {
+    "id": "hex",
+    "name": "Hex",
+    "original_name": "Hex",
+    "level": 1,
+    "school": "Encantamento",
+    "casting_time": "1 ação bônus",
+    "range": "27 m",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "material_components": "o olho petrificado de uma salamandra",
+    "duration": "1 hora (concentração)",
+    "concentration": true,
+    "ritual": false,
+    "summary": "Marca uma presa para que seus ataques causem dano necrótico adicional.",
+    "description": "Escolha uma criatura no alcance. Seus ataques contra ela causam 1d6 de dano necrótico adicional quando acertam, e ela tem desvantagem em testes de habilidade de um atributo escolhido. Se o alvo cair a 0 PV, você pode transferir a marca com uma ação bônus em turno posterior.",
+    "effect_summary": "Concentração. Espaços de 3º ou 4º círculo permitem manter até 8 horas; espaços de 5º ou superior, até 24 horas.",
+    "saving_throw": null,
+    "attack_type": null,
+    "damage": {
+      "formula": "1d6 adicional",
+      "type": "necrótico",
+      "application": "Cada vez que você acerta o alvo com um ataque."
+    },
+    "healing": null,
+    "conditions": [],
+    "upcast": "Espaços de 3º/4º círculo: até 8 horas; 5º ou superior: até 24 horas.",
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 251,
+    "tags": [
+      "dano",
+      "concentração"
+    ]
+  },
+  {
+    "id": "hunter-s-mark",
+    "name": "Marca do Caçador",
+    "original_name": "Hunter's Mark",
+    "level": 1,
+    "school": "Adivinhação",
+    "casting_time": "1 ação bônus",
+    "range": "27 m",
+    "components": [
+      "V"
+    ],
+    "material_components": null,
+    "duration": "1 hora (concentração)",
+    "concentration": true,
+    "ritual": false,
+    "summary": "Marca uma presa para rastreá-la e causar dano adicional.",
+    "description": "Escolha uma criatura que você veja. Você tem vantagem em testes de Percepção e Sobrevivência para encontrá-la, e seus ataques contra ela causam 1d6 de dano adicional quando acertam. Se cair a 0 PV, você pode marcar outra criatura com uma ação bônus.",
+    "effect_summary": "Concentração. Espaços de 3º ou 4º círculo permitem manter até 8 horas; espaços de 5º ou superior, até 24 horas.",
+    "saving_throw": null,
+    "attack_type": null,
+    "damage": null,
+    "healing": null,
+    "conditions": [],
+    "upcast": "Espaços de 3º/4º círculo: até 8 horas; 5º ou superior: até 24 horas.",
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 251,
+    "tags": [
+      "concentração"
+    ]
+  },
+  {
+    "id": "identify",
+    "name": "Identificar",
+    "original_name": "Identify",
+    "level": 1,
+    "school": "Adivinhação",
+    "casting_time": "1 minuto",
+    "range": "Toque",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "material_components": "uma pérola de pelo menos 100 PO e uma pena de coruja",
+    "duration": "Instantânea",
+    "concentration": false,
+    "ritual": true,
+    "summary": "Revela propriedades mágicas de um objeto ou efeitos que afetam uma criatura.",
+    "description": "Ao tocar um objeto durante a conjuração, você descobre suas propriedades mágicas, como usá-lo, se exige sintonização e quantas cargas possui. Ao tocar uma criatura, descobre quais magias a afetam no momento.",
+    "effect_summary": "Ritual de 1 minuto. Pérola de pelo menos 100 PO e pena de coruja; os materiais não são consumidos.",
+    "saving_throw": null,
+    "attack_type": null,
+    "damage": null,
+    "healing": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 252,
+    "tags": []
+  },
+  {
+    "id": "illusory-script",
+    "name": "Escrita Ilusória",
+    "original_name": "Illusory Script",
+    "level": 1,
+    "school": "Ilusão",
+    "casting_time": "1 minuto",
+    "range": "Toque",
+    "components": [
+      "S",
+      "M"
+    ],
+    "material_components": "tinta à base de chumbo de pelo menos 10 PO (consumida)",
+    "duration": "10 dias",
+    "concentration": false,
+    "ritual": true,
+    "summary": "Escreve uma mensagem que parece diferente para leitores não autorizados.",
+    "description": "Para você e criaturas designadas, o texto aparece normal. Para os demais, parece uma escrita mágica incompreensível ou uma mensagem diferente escolhida por você. A escrita pode ser identificada ou dissipada conforme as regras normais.",
+    "effect_summary": "Ritual. Tinta especial de chumbo de pelo menos 10 PO é consumida; duração de 10 dias.",
+    "saving_throw": null,
+    "attack_type": null,
+    "damage": null,
+    "healing": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 252,
+    "tags": []
+  },
+  {
+    "id": "inflict-wounds",
+    "name": "Infligir Ferimentos",
+    "original_name": "Inflict Wounds",
+    "level": 1,
+    "school": "Necromancia",
+    "casting_time": "1 ação",
+    "range": "Toque",
+    "components": [
+      "V",
+      "S"
+    ],
+    "material_components": null,
+    "duration": "Instantânea",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Um toque canaliza energia necrótica para ferir uma criatura.",
+    "description": "Faça um ataque mágico corpo a corpo contra uma criatura ao seu alcance. Em um acerto, ela sofre 3d10 de dano necrótico.",
+    "effect_summary": "O dano aumenta em 1d10 por nível do espaço acima do 1º.",
+    "saving_throw": null,
+    "attack_type": "Ataque mágico corpo a corpo",
+    "damage": {
+      "formula": "3d10",
+      "type": "necrótico",
+      "application": "Ataque mágico corpo a corpo."
+    },
+    "healing": null,
+    "conditions": [],
+    "upcast": "Dano +1d10 por nível acima do 1º.",
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 253,
+    "tags": [
+      "dano"
+    ]
+  },
+  {
+    "id": "jump",
+    "name": "Salto",
+    "original_name": "Jump",
+    "level": 1,
+    "school": "Transmutação",
+    "casting_time": "1 ação",
+    "range": "Toque",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "material_components": "uma perna traseira de gafanhoto",
+    "duration": "1 minuto",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Triplica a distância de salto de uma criatura.",
+    "description": "Toque uma criatura. Durante a duração, a distância que ela pode saltar é triplicada, respeitando o deslocamento disponível e as regras de salto.",
+    "effect_summary": "Não aumenta o deslocamento de caminhada.",
+    "saving_throw": null,
+    "attack_type": null,
+    "damage": null,
+    "healing": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 254,
+    "tags": []
+  },
+  {
+    "id": "longstrider",
+    "name": "Passos Longos",
+    "original_name": "Longstrider",
+    "level": 1,
+    "school": "Transmutação",
+    "casting_time": "1 ação",
+    "range": "Toque",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "material_components": "uma pitada de terra",
+    "duration": "1 hora",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Aumenta a velocidade de caminhada de uma criatura.",
+    "description": "Toque uma criatura. O deslocamento dela aumenta em 3 m durante a duração.",
+    "effect_summary": "Um espaço superior permite afetar uma criatura adicional por nível acima do 1º.",
+    "saving_throw": null,
+    "attack_type": null,
+    "damage": null,
+    "healing": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 256,
+    "tags": []
+  },
+  {
+    "id": "mage-armor",
+    "name": "Armadura Arcana",
+    "original_name": "Mage Armor",
+    "level": 1,
+    "school": "Abjuração",
+    "casting_time": "1 ação",
+    "range": "Toque",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "material_components": null,
+    "duration": "8 horas",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Cria uma proteção mágica para uma criatura que não esteja usando armadura.",
+    "description": "Toque uma criatura voluntária sem armadura. A CA base dela passa a ser 13 + modificador de Destreza enquanto a magia durar. O efeito termina se ela vestir armadura ou se você encerrar a magia com uma ação.",
+    "effect_summary": "Não se acumula com outros métodos que definam uma CA base.",
+    "saving_throw": null,
+    "attack_type": null,
+    "damage": null,
+    "healing": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 256,
+    "tags": []
+  },
+  {
+    "id": "magic-missile",
+    "name": "Mísseis Mágicos",
+    "original_name": "Magic Missile",
+    "level": 1,
+    "school": "Evocação",
+    "casting_time": "1 ação",
+    "range": "36 m",
+    "components": [
+      "V",
+      "S"
+    ],
+    "material_components": null,
+    "duration": "Instantânea",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Dispara três dardos de energia que atingem automaticamente seus alvos.",
+    "description": "Crie três dardos. Cada um atinge uma criatura à sua escolha que você possa ver no alcance e causa 1d4 + 1 de dano energético. Os dardos podem atingir o mesmo alvo ou alvos diferentes.",
+    "effect_summary": "Não exige jogada de ataque. Um espaço superior cria um dardo adicional por nível acima do 1º.",
+    "saving_throw": null,
+    "attack_type": "Acerto automático, sem jogada de ataque",
+    "damage": {
+      "formula": "3 dardos de 1d4 + 1 cada",
+      "type": "energético",
+      "application": "Cada dardo atinge automaticamente o alvo escolhido."
+    },
+    "healing": null,
+    "conditions": [],
+    "upcast": "Um dardo adicional por nível acima do 1º.",
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 257,
+    "tags": [
+      "dano"
+    ]
+  },
+  {
+    "id": "protection-from-evil-and-good",
+    "name": "Proteção contra o Bem e o Mal",
+    "original_name": "Protection from Evil and Good",
+    "level": 1,
+    "school": "Abjuração",
+    "casting_time": "1 ação",
+    "range": "Toque",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "material_components": "água benta ou prata e ferro em pó (consumidos)",
+    "duration": "10 minutos (concentração)",
+    "concentration": true,
+    "ritual": false,
+    "summary": "Protege uma criatura contra influência e ataques de certos seres sobrenaturais.",
+    "description": "Uma criatura voluntária tocada recebe proteção contra aberrações, celestiais, elementais, fadas, corruptores e mortos-vivos. Esses seres têm desvantagem em ataques contra o alvo, que também não pode ser enfeitiçado, amedrontado ou possuído por eles. Se já estiver sob um desses efeitos, recebe vantagem em novos testes contra ele.",
+    "effect_summary": "Concentração. Água benta ou prata e ferro em pó são consumidos.",
+    "saving_throw": null,
+    "attack_type": null,
+    "damage": null,
+    "healing": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 270,
+    "tags": [
+      "concentração"
+    ]
+  },
+  {
+    "id": "purify-food-and-drink",
+    "name": "Purificar Comida e Bebida",
+    "original_name": "Purify Food and Drink",
+    "level": 1,
+    "school": "Transmutação",
+    "casting_time": "1 ação",
+    "range": "3 m",
+    "components": [
+      "V",
+      "S"
+    ],
+    "material_components": null,
+    "duration": "Instantânea",
+    "concentration": false,
+    "ritual": true,
+    "summary": "Remove venenos e contaminações de alimentos e água.",
+    "description": "Toda comida e bebida não mágica em uma esfera de 1,5 m de raio fica livre de venenos e doenças não mágicos.",
+    "effect_summary": "Pode ser conjurada como ritual; não purifica criaturas nem remove efeitos já sofridos.",
+    "saving_throw": null,
+    "attack_type": null,
+    "damage": null,
+    "healing": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 270,
+    "tags": []
+  },
+  {
+    "id": "ray-of-sickness",
+    "name": "Raio da Doença",
+    "original_name": "Ray of Sickness",
+    "level": 1,
+    "school": "Necromancia",
+    "casting_time": "1 ação",
+    "range": "18 m",
+    "components": [
+      "V",
+      "S"
+    ],
+    "material_components": null,
+    "duration": "Instantânea",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Dispara energia tóxica que causa dano e pode envenenar o alvo.",
+    "description": "Faça um ataque mágico à distância. Em um acerto, o alvo sofre 2d8 de dano venenoso e faz um teste de Constituição; se falhar, fica envenenado até o fim do seu próximo turno.",
+    "effect_summary": "O dano aumenta em 1d8 por nível do espaço acima do 1º.",
+    "saving_throw": "Constituição",
+    "attack_type": "Ataque mágico à distância",
+    "damage": {
+      "formula": "2d8",
+      "type": "venenoso",
+      "application": "Ataque mágico à distância; teste de Constituição adicional para evitar Envenenado."
+    },
+    "healing": null,
+    "conditions": [
+      "poisoned"
+    ],
+    "upcast": "Dano +1d8 por nível acima do 1º.",
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 271,
+    "tags": [
+      "dano",
+      "condição"
+    ]
+  },
+  {
+    "id": "sanctuary",
+    "name": "Santuário",
+    "original_name": "Sanctuary",
+    "level": 1,
+    "school": "Abjuração",
+    "casting_time": "1 ação bônus",
+    "range": "9 m",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "material_components": "um pequeno espelho de prata",
+    "duration": "1 minuto",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Protege uma criatura contra ataques diretos, desviando a intenção agressiva.",
+    "description": "Escolha uma criatura no alcance. Um inimigo que tente atacá-la ou afetá-la com magia prejudicial deve antes fazer um teste de Sabedoria. Se falhar, precisa escolher outro alvo ou perder o ataque ou magia. O efeito termina se a criatura protegida fizer um ataque, conjurar magia que afete inimigo ou causar dano.",
+    "effect_summary": "Ação bônus; não exige concentração. Efeitos de área que não escolham diretamente a criatura ainda podem afetá-la.",
+    "saving_throw": "Sabedoria",
+    "attack_type": null,
+    "damage": null,
+    "healing": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 272,
+    "tags": []
+  },
+  {
+    "id": "searing-smite",
+    "name": "Golpe Cauterizante",
+    "original_name": "Searing Smite",
+    "level": 1,
+    "school": "Evocação",
+    "casting_time": "1 ação bônus",
+    "range": "Pessoal",
+    "components": [
+      "V"
+    ],
+    "material_components": null,
+    "duration": "1 minuto (concentração)",
+    "concentration": true,
+    "ritual": false,
+    "summary": "Reveste seu próximo golpe com fogo e pode incendiar o alvo.",
+    "description": "Na próxima vez que você acertar uma criatura com ataque corpo a corpo com arma, o ataque causa 1d6 de dano ígneo adicional. Se o alvo falhar em teste de Constituição, começa a queimar e sofre 1d6 de dano ígneo no início de cada turno até apagar as chamas usando uma ação ou a magia terminar.",
+    "effect_summary": "Concentração. O dano inicial adicional aumenta em 1d6 por nível do espaço acima do 1º.",
+    "saving_throw": "Constituição",
+    "attack_type": null,
+    "damage": {
+      "formula": "1d6 inicial e 1d6 por turno",
+      "type": "ígneo",
+      "application": "Ataque corpo a corpo com arma que acertar; o dano recorrente depende do teste de Constituição."
+    },
+    "healing": null,
+    "conditions": [],
+    "upcast": "Dano inicial adicional +1d6 por nível acima do 1º.",
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 274,
+    "tags": [
+      "dano",
+      "concentração"
+    ]
+  },
+  {
+    "id": "shield",
+    "name": "Escudo",
+    "original_name": "Shield",
+    "level": 1,
+    "school": "Abjuração",
+    "casting_time": "1 reação — quando você é atingido por um ataque ou se torna alvo de Mísseis Mágicos",
+    "range": "Pessoal",
+    "components": [
+      "V",
+      "S"
+    ],
+    "material_components": null,
+    "duration": "1 rodada",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Uma barreira instantânea aumenta sua defesa e bloqueia Mísseis Mágicos.",
+    "description": "Como reação ao ser atingido por um ataque ou ser alvo de Mísseis Mágicos, você recebe +5 de CA, inclusive contra o ataque que desencadeou a reação, até o início do próximo turno. Nesse período, não sofre dano de Mísseis Mágicos.",
+    "effect_summary": "Reação; não exige concentração.",
+    "saving_throw": null,
+    "attack_type": null,
+    "damage": null,
+    "healing": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 275,
+    "tags": []
+  },
+  {
+    "id": "shield-of-faith",
+    "name": "Escudo da Fé",
+    "original_name": "Shield of Faith",
+    "level": 1,
+    "school": "Abjuração",
+    "casting_time": "1 ação bônus",
+    "range": "18 m",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "material_components": "um pequeno pergaminho com texto sagrado",
+    "duration": "10 minutos (concentração)",
+    "concentration": true,
+    "ritual": false,
+    "summary": "Envolve uma criatura em proteção que melhora sua defesa.",
+    "description": "Uma criatura à sua escolha no alcance recebe +2 de CA durante a duração.",
+    "effect_summary": "Ação bônus e concentração.",
+    "saving_throw": null,
+    "attack_type": null,
+    "damage": null,
+    "healing": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 275,
+    "tags": [
+      "concentração"
+    ]
+  },
+  {
+    "id": "silent-image",
+    "name": "Imagem Silenciosa",
+    "original_name": "Silent Image",
+    "level": 1,
+    "school": "Ilusão",
+    "casting_time": "1 ação",
+    "range": "18 m",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "material_components": "um pouco de lã",
+    "duration": "10 minutos (concentração)",
+    "concentration": true,
+    "ritual": false,
+    "summary": "Cria imagem visual ilusória que pode mudar de forma e posição.",
+    "description": "Você cria a imagem de um objeto, criatura ou fenômeno em um cubo de 4,5 m. Como ação, pode movê-la e alterar sua aparência. Não produz som, cheiro, temperatura ou outros sentidos; contato físico revela sua natureza ilusória.",
+    "effect_summary": "Concentração. Uma criatura pode examiná-la com Investigação contra sua CD de magia.",
+    "saving_throw": null,
+    "attack_type": null,
+    "damage": null,
+    "healing": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 276,
+    "tags": [
+      "concentração"
+    ]
+  },
+  {
+    "id": "sleep",
+    "name": "Sono",
+    "original_name": "Sleep",
+    "level": 1,
+    "school": "Encantamento",
+    "casting_time": "1 ação",
+    "range": "27 m",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "material_components": "uma pitada de areia fina, pétalas de rosa ou um grilo",
+    "duration": "1 minuto",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Derruba criaturas em sono mágico, começando pelas mais vulneráveis.",
+    "description": "Role 5d8 para determinar quantos pontos de vida de criaturas a magia pode afetar. Comece pela criatura com menos PV em uma esfera de 6 m de raio; cada criatura afetada fica inconsciente até sofrer dano, a magia terminar ou alguém usar uma ação para despertá-la. Mortos-vivos e criaturas imunes a enfeitiçamento não são afetados.",
+    "effect_summary": "Um espaço superior acrescenta 2d8 à rolagem de pontos de vida afetados por nível acima do 1º. Não permite teste de resistência.",
+    "saving_throw": null,
+    "attack_type": null,
+    "damage": null,
+    "healing": null,
+    "conditions": [
+      "unconscious"
+    ],
+    "upcast": "Adicione 2d8 à rolagem de PV afetados por nível acima do 1º.",
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 276,
+    "tags": [
+      "condição"
+    ]
+  },
+  {
+    "id": "speak-with-animals",
+    "name": "Falar com Animais",
+    "original_name": "Speak with Animals",
+    "level": 1,
+    "school": "Adivinhação",
+    "casting_time": "1 ação",
+    "range": "Pessoal",
+    "components": [
+      "V",
+      "S"
+    ],
+    "material_components": null,
+    "duration": "10 minutos",
+    "concentration": false,
+    "ritual": true,
+    "summary": "Permite compreender e conversar com bestas.",
+    "description": "Você compreende e se comunica verbalmente com bestas. Elas podem compartilhar informações sobre locais, criaturas próximas e acontecimentos recentes. A magia não aumenta a inteligência dos animais nem os obriga a cooperar.",
+    "effect_summary": "Pode ser conjurada como ritual; as respostas dependem da experiência e inteligência da besta.",
+    "saving_throw": null,
+    "attack_type": null,
+    "damage": null,
+    "healing": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 277,
+    "tags": []
+  },
+  {
+    "id": "tasha-s-hideous-laughter",
+    "name": "Risada Horrível de Tasha",
+    "original_name": "Tasha's Hideous Laughter",
+    "level": 1,
+    "school": "Encantamento",
+    "casting_time": "1 ação",
+    "range": "9 m",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "material_components": "pequenas tortas e uma pena",
+    "duration": "1 minuto (concentração)",
+    "concentration": true,
+    "ritual": false,
+    "summary": "Faz uma criatura cair em gargalhadas incontroláveis, incapacitando-a.",
+    "description": "Uma criatura que você veja faz um teste de Sabedoria. Se falhar, fica caída e incapacitada, rindo sem controle. No fim de cada turno e sempre que sofrer dano, pode repetir o teste para encerrar o efeito. Criaturas com Inteligência 4 ou menos não são afetadas.",
+    "effect_summary": "Concentração. O alvo pode repetir o teste com vantagem se o dano vier de uma fonte hostil.",
+    "saving_throw": "Sabedoria",
+    "attack_type": null,
+    "damage": null,
+    "healing": null,
+    "conditions": [
+      "incapacitated",
+      "caido"
+    ],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 280,
+    "tags": [
+      "condição",
+      "concentração"
+    ]
+  },
+  {
+    "id": "tenser-s-floating-disk",
+    "name": "Disco Flutuante de Tenser",
+    "original_name": "Tenser's Floating Disk",
+    "level": 1,
+    "school": "Conjuração",
+    "casting_time": "1 ação",
+    "range": "9 m",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "material_components": "uma gota de mercúrio",
+    "duration": "1 hora",
+    "concentration": false,
+    "ritual": true,
+    "summary": "Cria uma plataforma circular que transporta carga atrás de você.",
+    "description": "Um disco de força com 90 cm de diâmetro surge em um espaço desocupado próximo. Ele suporta até 250 kg, permanece a até 6 m de você e acompanha seus deslocamentos. Quando você se afasta demais ou a magia termina, o disco desaparece e a carga cai.",
+    "effect_summary": "Pode ser conjurada como ritual; não atravessa mudanças bruscas de altura.",
+    "saving_throw": null,
+    "attack_type": null,
+    "damage": null,
+    "healing": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 282,
+    "tags": []
+  },
+  {
+    "id": "thunderous-smite",
+    "name": "Golpe Trovejante",
+    "original_name": "Thunderous Smite",
+    "level": 1,
+    "school": "Evocação",
+    "casting_time": "1 ação bônus",
+    "range": "Pessoal",
+    "components": [
+      "V"
+    ],
+    "material_components": null,
+    "duration": "1 minuto (concentração)",
+    "concentration": true,
+    "ritual": false,
+    "summary": "Carrega seu próximo ataque corpo a corpo com uma explosão de trovão.",
+    "description": "Na próxima vez que acertar uma criatura com ataque corpo a corpo com arma, o ataque causa 2d6 de dano trovejante adicional. Se o alvo for Grande ou menor, faz teste de Força; em falha, é empurrado 3 m e cai no chão.",
+    "effect_summary": "Concentração; o estrondo pode ser ouvido a até 90 m.",
+    "saving_throw": "Força",
+    "attack_type": null,
+    "damage": {
+      "formula": "2d6 adicional",
+      "type": "trovejante",
+      "application": "Ataque corpo a corpo com arma que acertar."
+    },
+    "healing": null,
+    "conditions": [
+      "caido"
+    ],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 282,
+    "tags": [
+      "dano",
+      "condição",
+      "concentração"
+    ]
+  },
+  {
+    "id": "thunderwave",
+    "name": "Onda Trovejante",
+    "original_name": "Thunderwave",
+    "level": 1,
+    "school": "Evocação",
+    "casting_time": "1 ação",
+    "range": "Pessoal (cubo de 4,5 m)",
+    "components": [
+      "V",
+      "S"
+    ],
+    "material_components": null,
+    "duration": "Instantânea",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Libera uma onda de choque em cubo, ferindo e empurrando criaturas.",
+    "description": "Criaturas em um cubo de 4,5 m originado de você fazem um teste de Constituição. Quem falhar sofre 2d8 de dano trovejante e é empurrado 3 m; quem passar sofre metade e não é empurrado. O estrondo pode ser ouvido a até 90 m.",
+    "effect_summary": "O dano aumenta em 1d8 por nível do espaço acima do 1º.",
+    "saving_throw": "Constituição",
+    "attack_type": null,
+    "damage": {
+      "formula": "2d8",
+      "type": "trovejante",
+      "application": "Criaturas na área; metade em sucesso no teste de Constituição."
+    },
+    "healing": null,
+    "conditions": [],
+    "upcast": "Dano +1d8 por nível acima do 1º.",
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 282,
+    "tags": [
+      "dano"
+    ]
+  },
+  {
+    "id": "unseen-servant",
+    "name": "Servo Invisível",
+    "original_name": "Unseen Servant",
+    "level": 1,
+    "school": "Conjuração",
+    "casting_time": "1 ação",
+    "range": "18 m",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "material_components": "um pedaço de barbante e um pouco de madeira",
+    "duration": "1 hora",
+    "concentration": false,
+    "ritual": true,
+    "summary": "Invoca uma força invisível que executa tarefas simples.",
+    "description": "Um servo sem mente realiza tarefas como buscar objetos, limpar, dobrar roupas, servir comida ou abrir portas destrancadas. Não ataca, não ativa itens mágicos e não carrega mais de 4,5 kg.",
+    "effect_summary": "Pode ser conjurada como ritual. O servo permanece a até 18 m de você.",
+    "saving_throw": null,
+    "attack_type": null,
+    "damage": null,
+    "healing": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 284,
+    "tags": []
+  },
+  {
+    "id": "witch-bolt",
+    "name": "Raio da Bruxa",
+    "original_name": "Witch Bolt",
+    "level": 1,
+    "school": "Evocação",
+    "casting_time": "1 ação",
+    "range": "9 m",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "material_components": "um galho de árvore atingida por raio",
+    "duration": "1 minuto (concentração)",
+    "concentration": true,
+    "ritual": false,
+    "summary": "Conecta você a uma criatura por um arco elétrico que pode ser mantido.",
+    "description": "Faça um ataque mágico à distância. Em um acerto, o alvo sofre 1d12 de dano elétrico e um arco permanece ligado a você. Em turnos posteriores, você pode usar sua ação para causar 1d12 automaticamente, desde que o alvo permaneça no alcance e você mantenha concentração.",
+    "effect_summary": "O dano inicial aumenta em 1d12 por nível do espaço acima do 1º; o dano repetido continua em 1d12.",
+    "saving_throw": null,
+    "attack_type": "Ataque mágico à distância",
+    "damage": {
+      "formula": "1d12 inicial e 1d12 por ação posterior",
+      "type": "elétrico",
+      "application": "Ataque mágico à distância; dano repetido enquanto o vínculo for mantido."
+    },
+    "healing": null,
+    "conditions": [],
+    "upcast": "Dano inicial +1d12 por nível acima do 1º; dano repetido segue em 1d12.",
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 289,
+    "tags": [
+      "dano",
+      "concentração"
+    ]
+  },
+  {
+    "id": "wrathful-smite",
+    "name": "Golpe Colérico",
+    "original_name": "Wrathful Smite",
+    "level": 1,
+    "school": "Evocação",
+    "casting_time": "1 ação bônus",
+    "range": "Pessoal",
+    "components": [
+      "V"
+    ],
+    "material_components": null,
+    "duration": "1 minuto (concentração)",
+    "concentration": true,
+    "ritual": false,
+    "summary": "Seu próximo golpe corpo a corpo causa dano psíquico e pode amedrontar o alvo.",
+    "description": "Na próxima vez que acertar uma criatura com ataque corpo a corpo com arma, o ataque causa 1d6 de dano psíquico adicional. O alvo faz um teste de Sabedoria; se falhar, fica amedrontado de você até a magia terminar. Para encerrar o medo, usa sua ação para fazer um teste de Sabedoria contra sua CD.",
+    "effect_summary": "Concentração. O alvo amedrontado tem desvantagem em testes de habilidade e ataques enquanto puder ver você.",
+    "saving_throw": "Sabedoria",
+    "attack_type": null,
+    "damage": {
+      "formula": "1d6 adicional",
+      "type": "psíquico",
+      "application": "Ataque corpo a corpo com arma que acertar."
+    },
+    "healing": null,
+    "conditions": [
+      "frightened"
+    ],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_ids": [
+      "phb-2014"
+    ],
+    "source_page": 289,
+    "tags": [
+      "dano",
+      "condição",
+      "concentração"
+    ]
+  },
+  {
+    "id": "absorb-elements",
+    "name": "Absorver Elementos",
+    "original_name": "Absorb Elements",
+    "level": 1,
+    "school": "Abjuração",
+    "casting_time": "1 reação — quando você sofre dano ácido, gélido, ígneo, elétrico ou trovejante",
+    "range": "Pessoal",
+    "components": [
+      "S"
+    ],
+    "material_components": null,
+    "duration": "1 rodada",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Captura parte da energia elemental recebida e a converte em proteção e força para o próximo golpe.",
+    "description": "Como reação ao sofrer dano ácido, gélido, ígneo, elétrico ou trovejante, você recebe resistência ao tipo de dano desencadeador até o início do próximo turno. Na primeira vez que acertar um ataque corpo a corpo no turno seguinte, causa 1d6 de dano adicional do mesmo tipo.",
+    "effect_summary": "O dano adicional aumenta em 1d6 por nível do espaço acima do 1º.",
+    "saving_throw": null,
+    "attack_type": null,
+    "damage": null,
+    "healing": null,
+    "conditions": [],
+    "upcast": "Dano adicional do próximo ataque corpo a corpo +1d6 por nível acima do 1º.",
+    "scaling": null,
+    "source_id": "xanathar-2017",
+    "source_ids": [
+      "xanathar-2017",
+      "elemental-evil-2015"
+    ],
+    "source_page": 150,
+    "tags": []
+  },
+  {
+    "id": "beast-bond",
+    "name": "Vínculo com a Besta",
+    "original_name": "Beast Bond",
+    "level": 1,
+    "school": "Adivinhação",
+    "casting_time": "1 ação",
+    "range": "Toque",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "material_components": "um pouco de pelo enrolado em pano",
+    "duration": "10 minutos (concentração)",
+    "concentration": true,
+    "ritual": false,
+    "summary": "Cria uma ligação telepática e tática entre você e uma besta voluntária.",
+    "description": "Toque uma besta voluntária. Enquanto estiverem a até 9 m, vocês se comunicam telepaticamente. A besta tem vantagem em ataques contra uma criatura que você possa ver e esteja a até 1,5 m de você, desde que ela também veja o alvo.",
+    "effect_summary": "Concentração; não controla a besta nem exige que ela coopere.",
+    "saving_throw": null,
+    "attack_type": null,
+    "damage": null,
+    "healing": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "xanathar-2017",
+    "source_ids": [
+      "xanathar-2017",
+      "elemental-evil-2015"
+    ],
+    "source_page": 150,
+    "tags": [
+      "concentração"
+    ]
+  },
+  {
+    "id": "catapult",
+    "name": "Catapulta",
+    "original_name": "Catapult",
+    "level": 1,
+    "school": "Transmutação",
+    "casting_time": "1 ação",
+    "range": "18 m",
+    "components": [
+      "S"
+    ],
+    "material_components": null,
+    "duration": "Instantânea",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Arremessa um objeto solto em linha reta, podendo atingir criaturas no trajeto.",
+    "description": "Escolha um objeto solto de aproximadamente 0,5 a 2,5 kg, que não esteja sendo usado ou carregado. Ele voa em linha reta até 27 m. Criaturas no caminho fazem teste de Destreza; em falha, são atingidas e sofrem 3d8 de dano de concussão. O objeto para ao atingir criatura ou superfície sólida.",
+    "effect_summary": "O peso máximo do objeto aumenta em cerca de 2,3 kg e o dano em 1d8 por nível acima do 1º.",
+    "saving_throw": "Destreza",
+    "attack_type": "Teste de resistência de Destreza",
+    "damage": {
+      "formula": "3d8",
+      "type": "concussão",
+      "application": "Criatura atingida pelo objeto; teste de Destreza evita o dano."
+    },
+    "healing": null,
+    "conditions": [],
+    "upcast": "Peso máximo e dano aumentam por nível acima do 1º.",
+    "scaling": null,
+    "source_id": "xanathar-2017",
+    "source_ids": [
+      "xanathar-2017",
+      "elemental-evil-2015"
+    ],
+    "source_page": 150,
+    "tags": [
+      "dano"
+    ]
+  },
+  {
+    "id": "cause-fear",
+    "name": "Causar Medo",
+    "original_name": "Cause Fear",
+    "level": 1,
+    "school": "Necromancia",
+    "casting_time": "1 ação",
+    "range": "18 m",
+    "components": [
+      "V"
+    ],
+    "material_components": null,
+    "duration": "1 minuto (concentração)",
+    "concentration": true,
+    "ritual": false,
+    "summary": "Atinge a mente de uma criatura com terror sobrenatural.",
+    "description": "Uma criatura que você veja faz um teste de Sabedoria. Se falhar, fica amedrontada de você enquanto a magia durar. No fim de cada turno, pode repetir o teste para encerrar o efeito.",
+    "effect_summary": "Concentração. Espaços superiores permitem afetar uma criatura adicional por nível acima do 1º; os alvos devem estar próximos.",
+    "saving_throw": "Sabedoria",
+    "attack_type": null,
+    "damage": null,
+    "healing": null,
+    "conditions": [
+      "frightened"
+    ],
+    "upcast": "Uma criatura adicional por nível acima do 1º.",
+    "scaling": null,
+    "source_id": "xanathar-2017",
+    "source_ids": [
+      "xanathar-2017"
+    ],
+    "source_page": 151,
+    "tags": [
+      "condição",
+      "concentração"
+    ]
+  },
+  {
+    "id": "ceremony",
+    "name": "Cerimônia",
+    "original_name": "Ceremony",
+    "level": 1,
+    "school": "Abjuração",
+    "casting_time": "1 hora",
+    "range": "Toque",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "material_components": "prata em pó no valor de 25 PO (consumida)",
+    "duration": "Instantânea",
+    "concentration": false,
+    "ritual": true,
+    "summary": "Realiza um rito sagrado com efeitos definidos pela cerimônia escolhida.",
+    "description": "Você executa um rito religioso, como consagrar alguém que atingiu a idade adulta, dedicar um morto à paz, celebrar um casamento, realizar um funeral ou purificar água. Cada modalidade produz seu próprio efeito específico.",
+    "effect_summary": "Ritual de 1 hora. Exige 25 PO em prata em pó, consumida. Alguns efeitos só podem beneficiar uma criatura uma vez.",
+    "saving_throw": null,
+    "attack_type": null,
+    "damage": null,
+    "healing": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "xanathar-2017",
+    "source_ids": [
+      "xanathar-2017"
+    ],
+    "source_page": 151,
+    "tags": []
+  },
+  {
+    "id": "chaos-bolt",
+    "name": "Raio do Caos",
+    "original_name": "Chaos Bolt",
+    "level": 1,
+    "school": "Evocação",
+    "casting_time": "1 ação",
+    "range": "36 m",
+    "components": [
+      "V",
+      "S"
+    ],
+    "material_components": null,
+    "duration": "Instantânea",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Lança energia instável cujo tipo de dano muda aleatoriamente.",
+    "description": "Faça um ataque mágico à distância. Em um acerto, o alvo sofre 2d8 + 1d6 de dano; os dois d8 determinam o tipo de energia. Se os d8 mostrarem o mesmo número, a magia pode saltar para outra criatura próxima, exigindo novo ataque.",
+    "effect_summary": "Um espaço superior acrescenta 1d6 ao dano por nível acima do 1º; o tipo é rolado novamente no salto.",
+    "saving_throw": null,
+    "attack_type": "Ataque mágico à distância",
+    "damage": {
+      "formula": "2d8 + 1d6",
+      "type": "tipo elemental aleatório",
+      "application": "Ataque mágico à distância; dois d8 determinam o tipo de dano."
+    },
+    "healing": null,
+    "conditions": [],
+    "upcast": "Dano +1d6 por nível acima do 1º.",
+    "scaling": null,
+    "source_id": "xanathar-2017",
+    "source_ids": [
+      "xanathar-2017",
+      "guildmasters-ravnica-2018"
+    ],
+    "source_page": 151,
+    "tags": [
+      "dano"
+    ]
+  },
+  {
+    "id": "earth-tremor",
+    "name": "Tremor de Terra",
+    "original_name": "Earth Tremor",
+    "level": 1,
+    "school": "Evocação",
+    "casting_time": "1 ação",
+    "range": "3 m",
+    "components": [
+      "V",
+      "S"
+    ],
+    "material_components": null,
+    "duration": "Instantânea",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Provoca um terremoto próximo que fere criaturas e pode derrubá-las.",
+    "description": "Criaturas no chão a até 3 m de você fazem teste de Destreza. Quem falhar sofre 1d6 de dano de concussão e cai no chão. O terreno na área torna-se difícil até ser limpo.",
+    "effect_summary": "O dano aumenta em 1d6 por nível acima do 1º.",
+    "saving_throw": "Destreza",
+    "attack_type": null,
+    "damage": {
+      "formula": "1d6",
+      "type": "concussão",
+      "application": "Criaturas no chão na área; teste de Destreza reduz à metade."
+    },
+    "healing": null,
+    "conditions": [
+      "caido"
+    ],
+    "upcast": "Dano +1d6 por nível acima do 1º.",
+    "scaling": null,
+    "source_id": "xanathar-2017",
+    "source_ids": [
+      "xanathar-2017",
+      "elemental-evil-2015"
+    ],
+    "source_page": 155,
+    "tags": [
+      "dano",
+      "condição"
+    ]
+  },
+  {
+    "id": "ice-knife",
+    "name": "Faca de Gelo",
+    "original_name": "Ice Knife",
+    "level": 1,
+    "school": "Conjuração",
+    "casting_time": "1 ação",
+    "range": "18 m",
+    "components": [
+      "S",
+      "M"
+    ],
+    "material_components": "uma gota de água ou um pedaço de gelo",
+    "duration": "Instantânea",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Cria um projétil de gelo que explode em estilhaços.",
+    "description": "Faça um ataque mágico à distância. Em um acerto, o alvo sofre 1d10 de dano perfurante. Acerte ou erre, o projétil explode; o alvo e criaturas a até 1,5 m fazem teste de Destreza, sofrendo 2d6 de dano gélido em falha ou metade em sucesso.",
+    "effect_summary": "O dano gélido da explosão aumenta em 1d6 por nível acima do 1º.",
+    "saving_throw": "Destreza",
+    "attack_type": "Ataque mágico à distância e teste de resistência de Destreza na explosão",
+    "damage": {
+      "formula": "1d10 perfurante e 2d6 gélido",
+      "type": "perfurante e gélido",
+      "application": "Ataque no alvo inicial e explosão com teste de Destreza em criaturas próximas."
+    },
+    "healing": null,
+    "conditions": [],
+    "upcast": "Dano gélido da explosão +1d6 por nível acima do 1º.",
+    "scaling": null,
+    "source_id": "xanathar-2017",
+    "source_ids": [
+      "xanathar-2017",
+      "elemental-evil-2015"
+    ],
+    "source_page": 157,
+    "tags": [
+      "dano"
+    ]
+  },
+  {
+    "id": "snare",
+    "name": "Laço",
+    "original_name": "Snare",
+    "level": 1,
+    "school": "Abjuração",
+    "casting_time": "1 minuto",
+    "range": "Toque",
+    "components": [
+      "S",
+      "M"
+    ],
+    "material_components": "7,5 m de corda (consumida)",
+    "duration": "8 horas",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Prepara uma armadilha mágica que suspende e prende uma criatura.",
+    "description": "Você prepara uma corda de 7,5 m em uma área de 1,5 m de lado. Quando uma criatura Pequena, Média ou Grande entra na área, faz teste de Destreza; em falha, fica suspensa de cabeça para baixo e contida. Pode usar sua ação para tentar escapar com Força ou Destreza contra sua CD.",
+    "effect_summary": "Leva 1 minuto para preparar, consome a corda e permanece ativa por até 8 horas.",
+    "saving_throw": "Destreza",
+    "attack_type": null,
+    "damage": null,
+    "healing": null,
+    "conditions": [
+      "restrained"
+    ],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "xanathar-2017",
+    "source_ids": [
+      "xanathar-2017"
+    ],
+    "source_page": 165,
+    "tags": [
+      "condição"
+    ]
+  },
+  {
+    "id": "zephyr-strike",
+    "name": "Golpe do Zéfiro",
+    "original_name": "Zephyr Strike",
+    "level": 1,
+    "school": "Transmutação",
+    "casting_time": "1 ação bônus",
+    "range": "Pessoal",
+    "components": [
+      "V"
+    ],
+    "material_components": null,
+    "duration": "1 minuto (concentração)",
+    "concentration": true,
+    "ritual": false,
+    "summary": "Envolve você em velocidade e vento e potencializa um ataque.",
+    "description": "Até a magia terminar, seu deslocamento aumenta em 9 m e seu movimento não provoca ataques de oportunidade. Uma vez antes do fim da magia, você pode obter vantagem em um ataque com arma; se acertar, causa 1d8 de dano de força adicional e recebe mais 9 m de deslocamento até o fim do turno.",
+    "effect_summary": "Concentração; o dano adicional só pode ser aplicado uma vez.",
+    "saving_throw": null,
+    "attack_type": null,
+    "damage": null,
+    "healing": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "xanathar-2017",
+    "source_ids": [
+      "xanathar-2017"
+    ],
+    "source_page": 171,
+    "tags": [
+      "concentração"
+    ]
+  },
+  {
+    "id": "tasha-s-caustic-brew",
+    "name": "Infusão Cáustica de Tasha",
+    "original_name": "Tasha's Caustic Brew",
+    "level": 1,
+    "school": "Evocação",
+    "casting_time": "1 ação",
+    "range": "Pessoal (linha de 9 m)",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "material_components": "um pouco de comida estragada",
+    "duration": "1 minuto (concentração)",
+    "concentration": true,
+    "ritual": false,
+    "summary": "Projeta ácido em linha que continua queimando até ser removido.",
+    "description": "Uma linha de ácido de 9 m parte de você. Criaturas na área fazem teste de Destreza; quem falhar fica coberto de ácido e sofre 2d4 de dano ácido no início de cada turno até usar uma ação para remover o líquido ou a magia terminar. Objetos desprotegidos também podem ser afetados.",
+    "effect_summary": "Concentração. O dano por turno aumenta em 2d4 por nível do espaço acima do 1º.",
+    "saving_throw": "Destreza",
+    "attack_type": null,
+    "damage": null,
+    "healing": null,
+    "conditions": [],
+    "upcast": "Dano por turno +2d4 por nível acima do 1º.",
+    "scaling": null,
+    "source_id": "tasha-2020",
+    "source_ids": [
+      "tasha-2020"
+    ],
+    "source_page": 115,
+    "tags": [
+      "concentração"
+    ]
+  },
+  {
+    "id": "gift-of-alacrity",
+    "name": "Dádiva da Vivacidade",
+    "original_name": "Gift of Alacrity",
+    "level": 1,
+    "school": "Adivinhação",
+    "casting_time": "1 minuto",
+    "range": "Toque",
+    "components": [
+      "V",
+      "S"
+    ],
+    "material_components": null,
+    "duration": "8 horas",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Acelera os reflexos de uma criatura, melhorando sua iniciativa.",
+    "description": "Toque uma criatura voluntária. Durante 8 horas, ela pode adicionar 1d8 às jogadas de iniciativa.",
+    "effect_summary": "Não exige concentração. Magia de Dunamancia associada às tradições de Cronurgia e Graviturquia; acesso de outras classes depende do Mestre.",
+    "saving_throw": null,
+    "attack_type": null,
+    "damage": null,
+    "healing": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "wildemount-2020",
+    "source_ids": [
+      "wildemount-2020"
+    ],
+    "source_page": 186,
+    "tags": []
+  },
+  {
+    "id": "magnify-gravity",
+    "name": "Ampliar Gravidade",
+    "original_name": "Magnify Gravity",
+    "level": 1,
+    "school": "Transmutação",
+    "casting_time": "1 ação",
+    "range": "18 m",
+    "components": [
+      "V",
+      "S"
+    ],
+    "material_components": null,
+    "duration": "1 rodada",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Intensifica a gravidade em uma área, ferindo criaturas e dificultando o movimento.",
+    "description": "Escolha um ponto no alcance. Criaturas em uma esfera de 3 m de raio fazem teste de Constituição. Quem falhar sofre 2d8 de dano de força e tem o deslocamento reduzido pela metade até o fim do próximo turno; quem passar sofre metade e mantém o deslocamento.",
+    "effect_summary": "O dano aumenta em 1d8 por nível do espaço acima do 1º. Magia de Dunamancia associada às tradições de Cronurgia e Graviturquia; outros acessos dependem do Mestre.",
+    "saving_throw": "Constituição",
+    "attack_type": "Teste de resistência de Constituição",
+    "damage": {
+      "formula": "2d8",
+      "type": "força",
+      "application": "Criaturas na área; metade em sucesso no teste de Constituição."
+    },
+    "healing": null,
+    "conditions": [],
+    "upcast": "Dano +1d8 por nível acima do 1º.",
+    "scaling": null,
+    "source_id": "wildemount-2020",
+    "source_ids": [
+      "wildemount-2020"
+    ],
+    "source_page": 188,
+    "tags": [
+      "dano"
+    ]
+  },
+  {
+    "id": "frost-fingers",
+    "name": "Dedos Gélidos",
+    "original_name": "Frost Fingers",
+    "level": 1,
+    "school": "Evocação",
+    "casting_time": "1 ação",
+    "range": "Pessoal (cone de 4,5 m)",
+    "components": [
+      "V",
+      "S"
+    ],
+    "material_components": null,
+    "duration": "Instantânea",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Projeta uma rajada congelante em cone.",
+    "description": "Criaturas em um cone de 4,5 m fazem teste de Constituição. Quem falhar sofre 2d8 de dano gélido; quem passar sofre metade. A magia também congela líquidos não mágicos expostos na área.",
+    "effect_summary": "O dano aumenta em 1d8 por nível acima do 1º.",
+    "saving_throw": "Constituição",
+    "attack_type": "Teste de resistência de Constituição",
+    "damage": {
+      "formula": "2d8",
+      "type": "gélido",
+      "application": "Criaturas no cone; metade em sucesso no teste de Constituição."
+    },
+    "healing": null,
+    "conditions": [],
+    "upcast": "Dano +1d8 por nível acima do 1º.",
+    "scaling": null,
+    "source_id": "icewind-dale-2020",
+    "source_ids": [
+      "icewind-dale-2020"
+    ],
+    "source_page": 318,
+    "tags": [
+      "dano"
+    ]
+  },
+  {
+    "id": "distort-value",
+    "name": "Distorcer Valor",
+    "original_name": "Distort Value",
+    "level": 1,
+    "school": "Ilusão",
+    "casting_time": "1 minuto",
+    "range": "Toque",
+    "components": [
+      "V"
+    ],
+    "material_components": null,
+    "duration": "8 horas",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Altera a aparência de um objeto para fazê-lo parecer mais ou menos valioso.",
+    "description": "Toque um objeto e altere sua aparência para sugerir um valor até duas vezes maior ou menor que o real. A magia não muda peso, propriedades físicas, composição ou valor verdadeiro; uma inspeção cuidadosa pode revelar a ilusão.",
+    "effect_summary": "Um espaço superior permite afetar objeto de tamanho maior.",
+    "saving_throw": null,
+    "attack_type": null,
+    "damage": null,
+    "healing": null,
+    "conditions": [],
+    "upcast": "Tamanho máximo do objeto aumenta em 30 cm por nível acima do 1º.",
+    "scaling": null,
+    "source_id": "acquisitions-incorporated-2019",
+    "source_ids": [
+      "acquisitions-incorporated-2019"
+    ],
+    "source_page": 75,
+    "tags": []
+  },
+  {
+    "id": "jim-s-magic-missile",
+    "name": "Mísseis Mágicos de Jim",
+    "original_name": "Jim's Magic Missile",
+    "level": 1,
+    "school": "Evocação",
+    "casting_time": "1 ação",
+    "range": "36 m",
+    "components": [
+      "V",
+      "S"
+    ],
+    "material_components": null,
+    "duration": "Instantânea",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Dispara dardos de força com resultado imprevisível.",
+    "description": "Você cria três dardos e distribui os alvos. Para cada dardo, role 1d4: em 1, ele falha e desaparece; nos outros resultados, atinge o alvo e causa 2d4 + 1 de dano de força. Se todos falharem, ocorre um efeito de retorno cômico contra o conjurador.",
+    "effect_summary": "Um espaço superior cria um dardo adicional por nível acima do 1º; esta versão exige componente especial de royalties.",
+    "saving_throw": null,
+    "attack_type": null,
+    "damage": {
+      "formula": "2d4 + 1 por dardo bem-sucedido",
+      "type": "força",
+      "application": "Cada dardo tem resultado aleatório; 1 no d4 significa falha."
+    },
+    "healing": null,
+    "conditions": [],
+    "upcast": "Um dardo adicional por nível acima do 1º.",
+    "scaling": null,
+    "source_id": "acquisitions-incorporated-2019",
+    "source_ids": [
+      "acquisitions-incorporated-2019"
+    ],
+    "source_page": 76,
+    "tags": [
+      "dano"
+    ]
+  },
+  {
+    "id": "silvery-barbs",
+    "name": "Farpa Prateada",
+    "original_name": "Silvery Barbs",
+    "level": 1,
+    "school": "Encantamento",
+    "casting_time": "1 reação — quando uma criatura visível a até 18 m obtém sucesso em uma jogada de ataque, teste de habilidade ou teste de resistência",
+    "range": "18 m",
+    "components": [
+      "V"
+    ],
+    "material_components": null,
+    "duration": "Instantânea",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Interrompe um sucesso recém-obtido e concede uma abertura a outro aliado.",
+    "description": "Como reação quando uma criatura visível no alcance obtém sucesso em uma jogada de ataque, teste de habilidade ou teste de resistência, ela deve rolar novamente o d20 e usar o menor resultado. Depois, escolha outra criatura visível; ela recebe vantagem na próxima jogada de ataque, teste de habilidade ou teste de resistência antes do fim do seu próximo turno.",
+    "effect_summary": "Não causa dano e não exige concentração. A criatura beneficiada deve ser diferente daquela cujo sucesso foi contestado.",
+    "saving_throw": null,
+    "attack_type": "Reação quando uma criatura obtém sucesso em ataque, teste de habilidade ou resistência.",
+    "damage": null,
+    "healing": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "strixhaven-2021",
+    "source_ids": [
+      "strixhaven-2021"
+    ],
+    "source_page": 38,
+    "tags": []
+  }
+]
