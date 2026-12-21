@@ -112,5 +112,29 @@
     "name": "The Book of Many Things (2023)",
     "original_title": "The Book of Many Things",
     "year": 2023
+  },
+  {
+    "id": "aitfr-avt-2021",
+    "name": "Adventures in the Forgotten Realms: A Verdant Tomb (2021)",
+    "original_title": "Adventures in the Forgotten Realms: A Verdant Tomb",
+    "year": 2021
+  },
+  {
+    "id": "aitfr-fcd-2021",
+    "name": "Adventures in the Forgotten Realms: From Cyan Depths (2021)",
+    "original_title": "Adventures in the Forgotten Realms: From Cyan Depths",
+    "year": 2021
+  },
+  {
+    "id": "volo-2016",
+    "name": "Volo's Guide to Monsters (2016)",
+    "original_title": "Volo's Guide to Monsters",
+    "year": 2016
+  },
+  {
+    "id": "monsters-multiverse-2022",
+    "name": "Mordenkainen Presents: Monsters of the Multiverse (2022)",
+    "original_title": "Mordenkainen Presents: Monsters of the Multiverse",
+    "year": 2022
   }
 ]
