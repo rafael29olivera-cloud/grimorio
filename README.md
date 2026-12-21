@@ -4,7 +4,7 @@ Biblioteca independente de magias para D&D 5ª edição — regras de referênci
 
 ## Estado do projeto
 
-O catálogo contém 46 truques (0º círculo), 79 magias de 1º círculo e 88 magias de 2º círculo. Os círculos de 3º a 9º serão preenchidos em etapas, com conferência das listas de classe, subclasses, efeitos e fontes.
+O catálogo contém 46 truques (0º círculo), 79 magias de 1º círculo, 88 magias de 2º círculo e 75 magias de 3º círculo. Os círculos de 4º a 9º serão preenchidos em etapas, com conferência das listas de classe, subclasses, efeitos e fontes.
 
 ## Estrutura
 
@@ -37,6 +37,10 @@ Foram cadastradas 79 magias únicas, com descrições originais em português, d
 Foram cadastradas 88 magias únicas, cobrindo o Livro do Jogador, Xanathar, Tasha, Wildemount, Strixhaven, Fizban, Acquisitions Incorporated e suplementos/aventuras oficiais como Lost Laboratory of Kwalish, Spelljammer, Planescape e The Book of Many Things. As descrições são resumos originais em português. O arquivo registra tempo de conjuração, alcance, componentes, duração, concentração, ritual, efeitos, dano/cura, testes, condições e progressão quando aplicável. Reimpressões não são duplicadas.
 
 A disponibilidade por classe e subclasse fica separada em `data/access.json`, com listas normais, listas expandidas, magias sempre preparadas, magias adicionais conhecidas e acessos especiais. Conteúdo de playtest/Unearthed Arcana não é tratado como regra oficial.
+
+## Catálogo de 3º círculo
+
+Foram cadastradas 75 magias únicas de 3º círculo, reunindo Livro do Jogador, Guia de Xanathar para Tudo, Caldeirão de Tudo de Tasha, Explorer's Guide to Wildemount, Acquisitions Incorporated, Adventures in the Forgotten Realms: A Verdant Tomb, The Book of Many Things, Fizban's Treasury of Dragons e Lost Laboratory of Kwalish. Reimpressões oficiais de Elemental Evil, Volo's Guide to Monsters e Mordenkainen Presents: Monsters of the Multiverse aparecem como fontes adicionais, sem duplicar registros. As descrições foram redigidas em português e os acessos por classe/subclasse distinguem magias de lista, sempre preparadas, expandidas e opções especiais.
 
 ## Modelo de dados
 
