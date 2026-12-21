@@ -2648,7 +2648,7 @@
     "spell_id": "encode-thoughts",
     "class_id": "fighter",
     "type": "special_access",
-    "subclass_id": null,
+    "subclass_id": "eldritch-knight",
     "note": "Antecedente Dimir: a tabela de magias da guilda acrescenta esta magia à lista da classe se o personagem possuir Conjuração ou Magia de Pacto.",
     "minimum_level": 1,
     "feature_name": "Magias da Guilda Dimir",
@@ -2658,7 +2658,7 @@
     "spell_id": "encode-thoughts",
     "class_id": "rogue",
     "type": "special_access",
-    "subclass_id": null,
+    "subclass_id": "arcane-trickster",
     "note": "Antecedente Dimir: a tabela de magias da guilda acrescenta esta magia à lista da classe se o personagem possuir Conjuração ou Magia de Pacto.",
     "minimum_level": 1,
     "feature_name": "Magias da Guilda Dimir",
@@ -3040,7 +3040,8 @@
     "type": "special_access",
     "feature_name": "Magias da Guilda Dimir",
     "source_id": "guildmasters-ravnica-2018",
-    "note": "O antecedente da Guilda Dimir adiciona Mãos Mágicas e Codificar Pensamentos à lista da classe de conjuração do personagem, caso ele possua a característica Conjuração ou Magia de Pacto."
+    "note": "O antecedente da Guilda Dimir adiciona Mãos Mágicas e Codificar Pensamentos à lista da classe de conjuração do personagem, caso ele possua a característica Conjuração ou Magia de Pacto.",
+    "subclass_id": "eldritch-knight"
   },
   {
     "spell_id": "mage-hand",
@@ -3048,7 +3049,8 @@
     "type": "special_access",
     "feature_name": "Magias da Guilda Dimir",
     "source_id": "guildmasters-ravnica-2018",
-    "note": "O antecedente da Guilda Dimir adiciona Mãos Mágicas e Codificar Pensamentos à lista da classe de conjuração do personagem, caso ele possua a característica Conjuração ou Magia de Pacto."
+    "note": "O antecedente da Guilda Dimir adiciona Mãos Mágicas e Codificar Pensamentos à lista da classe de conjuração do personagem, caso ele possua a característica Conjuração ou Magia de Pacto.",
+    "subclass_id": "arcane-trickster"
   },
   {
     "spell_id": "mage-hand",
