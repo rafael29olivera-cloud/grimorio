@@ -24380,5 +24380,1331 @@
     "minimum_level": 11,
     "source_id": "phb-2014",
     "note": "Disciplina do Caminho dos Quatro Elementos; custa 5 pontos de ki para conjurar Muralha de Fogo."
+  },
+  {
+    "spell_id": "arcane-gate",
+    "class_id": "sorcerer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "arcane-gate",
+    "class_id": "warlock",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "arcane-gate",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "arcane-gate",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 14,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher esta magia de outra lista ao receber Segredos Mágicos no 14º nível, quando já pode conjurar magias de 6º círculo."
+  },
+  {
+    "spell_id": "arcane-gate",
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "arcana-domain",
+    "feature_name": "Maestria Arcana",
+    "minimum_level": 17,
+    "source_id": "scag-2015",
+    "note": "O Domínio da Arcana pode escolher uma magia de Mago de 6º círculo para ficar sempre preparada; esta magia é uma opção, não é concedida automaticamente."
+  },
+  {
+    "spell_id": "blade-barrier",
+    "class_id": "cleric",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "blade-barrier",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 14,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher esta magia de outra lista ao receber Segredos Mágicos no 14º nível, quando já pode conjurar magias de 6º círculo."
+  },
+  {
+    "spell_id": "blade-barrier",
+    "class_id": "sorcerer",
+    "type": "subclass_option",
+    "subclass_id": "divine-soul",
+    "feature_name": "Magia Divina",
+    "minimum_level": 11,
+    "source_id": "xanathar-2017",
+    "note": "A Alma Divina pode escolher esta magia da lista de Clérigo ao aprender ou substituir uma magia de Feiticeiro; ela passa a contar como magia de Feiticeiro."
+  },
+  {
+    "spell_id": "bones-of-the-earth",
+    "class_id": "druid",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "bones-of-the-earth",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 14,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher esta magia de outra lista ao receber Segredos Mágicos no 14º nível, quando já pode conjurar magias de 6º círculo."
+  },
+  {
+    "spell_id": "chain-lightning",
+    "class_id": "sorcerer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "chain-lightning",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "chain-lightning",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 14,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher esta magia de outra lista ao receber Segredos Mágicos no 14º nível, quando já pode conjurar magias de 6º círculo."
+  },
+  {
+    "spell_id": "chain-lightning",
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "arcana-domain",
+    "feature_name": "Maestria Arcana",
+    "minimum_level": 17,
+    "source_id": "scag-2015",
+    "note": "O Domínio da Arcana pode escolher uma magia de Mago de 6º círculo para ficar sempre preparada; esta magia é uma opção, não é concedida automaticamente."
+  },
+  {
+    "spell_id": "circle-of-death",
+    "class_id": "sorcerer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "circle-of-death",
+    "class_id": "warlock",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "circle-of-death",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "circle-of-death",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 14,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher esta magia de outra lista ao receber Segredos Mágicos no 14º nível, quando já pode conjurar magias de 6º círculo."
+  },
+  {
+    "spell_id": "circle-of-death",
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "arcana-domain",
+    "feature_name": "Maestria Arcana",
+    "minimum_level": 17,
+    "source_id": "scag-2015",
+    "note": "O Domínio da Arcana pode escolher uma magia de Mago de 6º círculo para ficar sempre preparada; esta magia é uma opção, não é concedida automaticamente."
+  },
+  {
+    "spell_id": "conjure-fey",
+    "class_id": "druid",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "conjure-fey",
+    "class_id": "warlock",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "conjure-fey",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 14,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher esta magia de outra lista ao receber Segredos Mágicos no 14º nível, quando já pode conjurar magias de 6º círculo."
+  },
+  {
+    "spell_id": "contingency",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "contingency",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 14,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher esta magia de outra lista ao receber Segredos Mágicos no 14º nível, quando já pode conjurar magias de 6º círculo."
+  },
+  {
+    "spell_id": "contingency",
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "arcana-domain",
+    "feature_name": "Maestria Arcana",
+    "minimum_level": 17,
+    "source_id": "scag-2015",
+    "note": "O Domínio da Arcana pode escolher uma magia de Mago de 6º círculo para ficar sempre preparada; esta magia é uma opção, não é concedida automaticamente."
+  },
+  {
+    "spell_id": "create-homunculus",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "create-homunculus",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 14,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher esta magia de outra lista ao receber Segredos Mágicos no 14º nível, quando já pode conjurar magias de 6º círculo."
+  },
+  {
+    "spell_id": "create-homunculus",
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "arcana-domain",
+    "feature_name": "Maestria Arcana",
+    "minimum_level": 17,
+    "source_id": "scag-2015",
+    "note": "O Domínio da Arcana pode escolher uma magia de Mago de 6º círculo para ficar sempre preparada; esta magia é uma opção, não é concedida automaticamente."
+  },
+  {
+    "spell_id": "create-undead",
+    "class_id": "cleric",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "create-undead",
+    "class_id": "warlock",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "create-undead",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "create-undead",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 14,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher esta magia de outra lista ao receber Segredos Mágicos no 14º nível, quando já pode conjurar magias de 6º círculo."
+  },
+  {
+    "spell_id": "create-undead",
+    "class_id": "sorcerer",
+    "type": "subclass_option",
+    "subclass_id": "divine-soul",
+    "feature_name": "Magia Divina",
+    "minimum_level": 11,
+    "source_id": "xanathar-2017",
+    "note": "A Alma Divina pode escolher esta magia da lista de Clérigo ao aprender ou substituir uma magia de Feiticeiro; ela passa a contar como magia de Feiticeiro."
+  },
+  {
+    "spell_id": "create-undead",
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "arcana-domain",
+    "feature_name": "Maestria Arcana",
+    "minimum_level": 17,
+    "source_id": "scag-2015",
+    "note": "O Domínio da Arcana pode escolher uma magia de Mago de 6º círculo para ficar sempre preparada; esta magia é uma opção, não é concedida automaticamente."
+  },
+  {
+    "spell_id": "disintegrate",
+    "class_id": "sorcerer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "disintegrate",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "disintegrate",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 14,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher esta magia de outra lista ao receber Segredos Mágicos no 14º nível, quando já pode conjurar magias de 6º círculo."
+  },
+  {
+    "spell_id": "disintegrate",
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "arcana-domain",
+    "feature_name": "Maestria Arcana",
+    "minimum_level": 17,
+    "source_id": "scag-2015",
+    "note": "O Domínio da Arcana pode escolher uma magia de Mago de 6º círculo para ficar sempre preparada; esta magia é uma opção, não é concedida automaticamente."
+  },
+  {
+    "spell_id": "drawmijs-instant-summons",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "drawmijs-instant-summons",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 14,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher esta magia de outra lista ao receber Segredos Mágicos no 14º nível, quando já pode conjurar magias de 6º círculo."
+  },
+  {
+    "spell_id": "drawmijs-instant-summons",
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "arcana-domain",
+    "feature_name": "Maestria Arcana",
+    "minimum_level": 17,
+    "source_id": "scag-2015",
+    "note": "O Domínio da Arcana pode escolher uma magia de Mago de 6º círculo para ficar sempre preparada; esta magia é uma opção, não é concedida automaticamente."
+  },
+  {
+    "spell_id": "druid-grove",
+    "class_id": "druid",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "druid-grove",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 14,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher esta magia de outra lista ao receber Segredos Mágicos no 14º nível, quando já pode conjurar magias de 6º círculo."
+  },
+  {
+    "spell_id": "eyebite",
+    "class_id": "bard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "eyebite",
+    "class_id": "sorcerer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "eyebite",
+    "class_id": "warlock",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "eyebite",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "eyebite",
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "arcana-domain",
+    "feature_name": "Maestria Arcana",
+    "minimum_level": 17,
+    "source_id": "scag-2015",
+    "note": "O Domínio da Arcana pode escolher uma magia de Mago de 6º círculo para ficar sempre preparada; esta magia é uma opção, não é concedida automaticamente."
+  },
+  {
+    "spell_id": "find-the-path",
+    "class_id": "bard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "find-the-path",
+    "class_id": "cleric",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "find-the-path",
+    "class_id": "druid",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "find-the-path",
+    "class_id": "sorcerer",
+    "type": "subclass_option",
+    "subclass_id": "divine-soul",
+    "feature_name": "Magia Divina",
+    "minimum_level": 11,
+    "source_id": "xanathar-2017",
+    "note": "A Alma Divina pode escolher esta magia da lista de Clérigo ao aprender ou substituir uma magia de Feiticeiro; ela passa a contar como magia de Feiticeiro."
+  },
+  {
+    "spell_id": "fizbans-platinum-shield",
+    "class_id": "sorcerer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "fizbans-platinum-shield",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "fizbans-platinum-shield",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 14,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher esta magia de outra lista ao receber Segredos Mágicos no 14º nível, quando já pode conjurar magias de 6º círculo."
+  },
+  {
+    "spell_id": "fizbans-platinum-shield",
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "arcana-domain",
+    "feature_name": "Maestria Arcana",
+    "minimum_level": 17,
+    "source_id": "scag-2015",
+    "note": "O Domínio da Arcana pode escolher uma magia de Mago de 6º círculo para ficar sempre preparada; esta magia é uma opção, não é concedida automaticamente."
+  },
+  {
+    "spell_id": "flesh-to-stone",
+    "class_id": "warlock",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "flesh-to-stone",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "flesh-to-stone",
+    "class_id": "druid",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "flesh-to-stone",
+    "class_id": "sorcerer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "flesh-to-stone",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 14,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher esta magia de outra lista ao receber Segredos Mágicos no 14º nível, quando já pode conjurar magias de 6º círculo."
+  },
+  {
+    "spell_id": "flesh-to-stone",
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "arcana-domain",
+    "feature_name": "Maestria Arcana",
+    "minimum_level": 17,
+    "source_id": "scag-2015",
+    "note": "O Domínio da Arcana pode escolher uma magia de Mago de 6º círculo para ficar sempre preparada; esta magia é uma opção, não é concedida automaticamente."
+  },
+  {
+    "spell_id": "forbiddance",
+    "class_id": "cleric",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "forbiddance",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 14,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher esta magia de outra lista ao receber Segredos Mágicos no 14º nível, quando já pode conjurar magias de 6º círculo."
+  },
+  {
+    "spell_id": "forbiddance",
+    "class_id": "sorcerer",
+    "type": "subclass_option",
+    "subclass_id": "divine-soul",
+    "feature_name": "Magia Divina",
+    "minimum_level": 11,
+    "source_id": "xanathar-2017",
+    "note": "A Alma Divina pode escolher esta magia da lista de Clérigo ao aprender ou substituir uma magia de Feiticeiro; ela passa a contar como magia de Feiticeiro."
+  },
+  {
+    "spell_id": "globe-of-invulnerability",
+    "class_id": "sorcerer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "globe-of-invulnerability",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "globe-of-invulnerability",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 14,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher esta magia de outra lista ao receber Segredos Mágicos no 14º nível, quando já pode conjurar magias de 6º círculo."
+  },
+  {
+    "spell_id": "globe-of-invulnerability",
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "arcana-domain",
+    "feature_name": "Maestria Arcana",
+    "minimum_level": 17,
+    "source_id": "scag-2015",
+    "note": "O Domínio da Arcana pode escolher uma magia de Mago de 6º círculo para ficar sempre preparada; esta magia é uma opção, não é concedida automaticamente."
+  },
+  {
+    "spell_id": "gravity-fissure",
+    "class_id": "wizard",
+    "type": "special_access",
+    "subclass_id": "chronurgy-magic",
+    "feature_name": "Magias de Dunamancia",
+    "minimum_level": 11,
+    "source_id": "wildemount-2020",
+    "note": "Magia de Dunamancia disponível para Cronurgista ou Graviturgo; o acesso depende da permissão do Mestre."
+  },
+  {
+    "spell_id": "gravity-fissure",
+    "class_id": "wizard",
+    "type": "special_access",
+    "subclass_id": "graviturgy-magic",
+    "feature_name": "Magias de Dunamancia",
+    "minimum_level": 11,
+    "source_id": "wildemount-2020",
+    "note": "Magia de Dunamancia disponível para Cronurgista ou Graviturgo; o acesso depende da permissão do Mestre."
+  },
+  {
+    "spell_id": "guards-and-wards",
+    "class_id": "bard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "guards-and-wards",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "guards-and-wards",
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "arcana-domain",
+    "feature_name": "Maestria Arcana",
+    "minimum_level": 17,
+    "source_id": "scag-2015",
+    "note": "O Domínio da Arcana pode escolher uma magia de Mago de 6º círculo para ficar sempre preparada; esta magia é uma opção, não é concedida automaticamente."
+  },
+  {
+    "spell_id": "harm",
+    "class_id": "cleric",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "harm",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 14,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher esta magia de outra lista ao receber Segredos Mágicos no 14º nível, quando já pode conjurar magias de 6º círculo."
+  },
+  {
+    "spell_id": "harm",
+    "class_id": "sorcerer",
+    "type": "subclass_option",
+    "subclass_id": "divine-soul",
+    "feature_name": "Magia Divina",
+    "minimum_level": 11,
+    "source_id": "xanathar-2017",
+    "note": "A Alma Divina pode escolher esta magia da lista de Clérigo ao aprender ou substituir uma magia de Feiticeiro; ela passa a contar como magia de Feiticeiro."
+  },
+  {
+    "spell_id": "heal",
+    "class_id": "cleric",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "heal",
+    "class_id": "druid",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "heal",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 14,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher esta magia de outra lista ao receber Segredos Mágicos no 14º nível, quando já pode conjurar magias de 6º círculo."
+  },
+  {
+    "spell_id": "heal",
+    "class_id": "sorcerer",
+    "type": "subclass_option",
+    "subclass_id": "divine-soul",
+    "feature_name": "Magia Divina",
+    "minimum_level": 11,
+    "source_id": "xanathar-2017",
+    "note": "A Alma Divina pode escolher esta magia da lista de Clérigo ao aprender ou substituir uma magia de Feiticeiro; ela passa a contar como magia de Feiticeiro."
+  },
+  {
+    "spell_id": "heroes-feast",
+    "class_id": "cleric",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "heroes-feast",
+    "class_id": "druid",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "heroes-feast",
+    "class_id": "bard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "heroes-feast",
+    "class_id": "sorcerer",
+    "type": "subclass_option",
+    "subclass_id": "divine-soul",
+    "feature_name": "Magia Divina",
+    "minimum_level": 11,
+    "source_id": "xanathar-2017",
+    "note": "A Alma Divina pode escolher esta magia da lista de Clérigo ao aprender ou substituir uma magia de Feiticeiro; ela passa a contar como magia de Feiticeiro."
+  },
+  {
+    "spell_id": "investiture-of-flame",
+    "class_id": "druid",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "investiture-of-flame",
+    "class_id": "sorcerer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "investiture-of-flame",
+    "class_id": "warlock",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "investiture-of-flame",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "investiture-of-flame",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 14,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher esta magia de outra lista ao receber Segredos Mágicos no 14º nível, quando já pode conjurar magias de 6º círculo."
+  },
+  {
+    "spell_id": "investiture-of-flame",
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "arcana-domain",
+    "feature_name": "Maestria Arcana",
+    "minimum_level": 17,
+    "source_id": "scag-2015",
+    "note": "O Domínio da Arcana pode escolher uma magia de Mago de 6º círculo para ficar sempre preparada; esta magia é uma opção, não é concedida automaticamente."
+  },
+  {
+    "spell_id": "investiture-of-ice",
+    "class_id": "druid",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "investiture-of-ice",
+    "class_id": "sorcerer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "investiture-of-ice",
+    "class_id": "warlock",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "investiture-of-ice",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "investiture-of-ice",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 14,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher esta magia de outra lista ao receber Segredos Mágicos no 14º nível, quando já pode conjurar magias de 6º círculo."
+  },
+  {
+    "spell_id": "investiture-of-ice",
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "arcana-domain",
+    "feature_name": "Maestria Arcana",
+    "minimum_level": 17,
+    "source_id": "scag-2015",
+    "note": "O Domínio da Arcana pode escolher uma magia de Mago de 6º círculo para ficar sempre preparada; esta magia é uma opção, não é concedida automaticamente."
+  },
+  {
+    "spell_id": "investiture-of-stone",
+    "class_id": "druid",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "investiture-of-stone",
+    "class_id": "sorcerer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "investiture-of-stone",
+    "class_id": "warlock",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "investiture-of-stone",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "investiture-of-stone",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 14,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher esta magia de outra lista ao receber Segredos Mágicos no 14º nível, quando já pode conjurar magias de 6º círculo."
+  },
+  {
+    "spell_id": "investiture-of-stone",
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "arcana-domain",
+    "feature_name": "Maestria Arcana",
+    "minimum_level": 17,
+    "source_id": "scag-2015",
+    "note": "O Domínio da Arcana pode escolher uma magia de Mago de 6º círculo para ficar sempre preparada; esta magia é uma opção, não é concedida automaticamente."
+  },
+  {
+    "spell_id": "investiture-of-wind",
+    "class_id": "druid",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "investiture-of-wind",
+    "class_id": "sorcerer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "investiture-of-wind",
+    "class_id": "warlock",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "investiture-of-wind",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "investiture-of-wind",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 14,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher esta magia de outra lista ao receber Segredos Mágicos no 14º nível, quando já pode conjurar magias de 6º círculo."
+  },
+  {
+    "spell_id": "investiture-of-wind",
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "arcana-domain",
+    "feature_name": "Maestria Arcana",
+    "minimum_level": 17,
+    "source_id": "scag-2015",
+    "note": "O Domínio da Arcana pode escolher uma magia de Mago de 6º círculo para ficar sempre preparada; esta magia é uma opção, não é concedida automaticamente."
+  },
+  {
+    "spell_id": "magic-jar",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "magic-jar",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 14,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher esta magia de outra lista ao receber Segredos Mágicos no 14º nível, quando já pode conjurar magias de 6º círculo."
+  },
+  {
+    "spell_id": "magic-jar",
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "arcana-domain",
+    "feature_name": "Maestria Arcana",
+    "minimum_level": 17,
+    "source_id": "scag-2015",
+    "note": "O Domínio da Arcana pode escolher uma magia de Mago de 6º círculo para ficar sempre preparada; esta magia é uma opção, não é concedida automaticamente."
+  },
+  {
+    "spell_id": "mass-suggestion",
+    "class_id": "bard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "mass-suggestion",
+    "class_id": "sorcerer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "mass-suggestion",
+    "class_id": "warlock",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "mass-suggestion",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "mass-suggestion",
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "arcana-domain",
+    "feature_name": "Maestria Arcana",
+    "minimum_level": 17,
+    "source_id": "scag-2015",
+    "note": "O Domínio da Arcana pode escolher uma magia de Mago de 6º círculo para ficar sempre preparada; esta magia é uma opção, não é concedida automaticamente."
+  },
+  {
+    "spell_id": "mental-prison",
+    "class_id": "sorcerer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "mental-prison",
+    "class_id": "warlock",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "mental-prison",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "mental-prison",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 14,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher esta magia de outra lista ao receber Segredos Mágicos no 14º nível, quando já pode conjurar magias de 6º círculo."
+  },
+  {
+    "spell_id": "mental-prison",
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "arcana-domain",
+    "feature_name": "Maestria Arcana",
+    "minimum_level": 17,
+    "source_id": "scag-2015",
+    "note": "O Domínio da Arcana pode escolher uma magia de Mago de 6º círculo para ficar sempre preparada; esta magia é uma opção, não é concedida automaticamente."
+  },
+  {
+    "spell_id": "move-earth",
+    "class_id": "druid",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "move-earth",
+    "class_id": "sorcerer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "move-earth",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "move-earth",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 14,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher esta magia de outra lista ao receber Segredos Mágicos no 14º nível, quando já pode conjurar magias de 6º círculo."
+  },
+  {
+    "spell_id": "move-earth",
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "arcana-domain",
+    "feature_name": "Maestria Arcana",
+    "minimum_level": 17,
+    "source_id": "scag-2015",
+    "note": "O Domínio da Arcana pode escolher uma magia de Mago de 6º círculo para ficar sempre preparada; esta magia é uma opção, não é concedida automaticamente."
+  },
+  {
+    "spell_id": "otilukes-freezing-sphere",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "otilukes-freezing-sphere",
+    "class_id": "sorcerer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "otilukes-freezing-sphere",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 14,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher esta magia de outra lista ao receber Segredos Mágicos no 14º nível, quando já pode conjurar magias de 6º círculo."
+  },
+  {
+    "spell_id": "otilukes-freezing-sphere",
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "arcana-domain",
+    "feature_name": "Maestria Arcana",
+    "minimum_level": 17,
+    "source_id": "scag-2015",
+    "note": "O Domínio da Arcana pode escolher uma magia de Mago de 6º círculo para ficar sempre preparada; esta magia é uma opção, não é concedida automaticamente."
+  },
+  {
+    "spell_id": "ottos-irresistible-dance",
+    "class_id": "bard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "ottos-irresistible-dance",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "ottos-irresistible-dance",
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "arcana-domain",
+    "feature_name": "Maestria Arcana",
+    "minimum_level": 17,
+    "source_id": "scag-2015",
+    "note": "O Domínio da Arcana pode escolher uma magia de Mago de 6º círculo para ficar sempre preparada; esta magia é uma opção, não é concedida automaticamente."
+  },
+  {
+    "spell_id": "planar-ally",
+    "class_id": "cleric",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "planar-ally",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 14,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher esta magia de outra lista ao receber Segredos Mágicos no 14º nível, quando já pode conjurar magias de 6º círculo."
+  },
+  {
+    "spell_id": "planar-ally",
+    "class_id": "sorcerer",
+    "type": "subclass_option",
+    "subclass_id": "divine-soul",
+    "feature_name": "Magia Divina",
+    "minimum_level": 11,
+    "source_id": "xanathar-2017",
+    "note": "A Alma Divina pode escolher esta magia da lista de Clérigo ao aprender ou substituir uma magia de Feiticeiro; ela passa a contar como magia de Feiticeiro."
+  },
+  {
+    "spell_id": "primordial-ward",
+    "class_id": "druid",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "primordial-ward",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 14,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher esta magia de outra lista ao receber Segredos Mágicos no 14º nível, quando já pode conjurar magias de 6º círculo."
+  },
+  {
+    "spell_id": "programmed-illusion",
+    "class_id": "bard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "programmed-illusion",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "programmed-illusion",
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "arcana-domain",
+    "feature_name": "Maestria Arcana",
+    "minimum_level": 17,
+    "source_id": "scag-2015",
+    "note": "O Domínio da Arcana pode escolher uma magia de Mago de 6º círculo para ficar sempre preparada; esta magia é uma opção, não é concedida automaticamente."
+  },
+  {
+    "spell_id": "scatter",
+    "class_id": "sorcerer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "scatter",
+    "class_id": "warlock",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "scatter",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "scatter",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 14,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher esta magia de outra lista ao receber Segredos Mágicos no 14º nível, quando já pode conjurar magias de 6º círculo."
+  },
+  {
+    "spell_id": "scatter",
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "arcana-domain",
+    "feature_name": "Maestria Arcana",
+    "minimum_level": 17,
+    "source_id": "scag-2015",
+    "note": "O Domínio da Arcana pode escolher uma magia de Mago de 6º círculo para ficar sempre preparada; esta magia é uma opção, não é concedida automaticamente."
+  },
+  {
+    "spell_id": "soul-cage",
+    "class_id": "warlock",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "soul-cage",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "soul-cage",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 14,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher esta magia de outra lista ao receber Segredos Mágicos no 14º nível, quando já pode conjurar magias de 6º círculo."
+  },
+  {
+    "spell_id": "soul-cage",
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "arcana-domain",
+    "feature_name": "Maestria Arcana",
+    "minimum_level": 17,
+    "source_id": "scag-2015",
+    "note": "O Domínio da Arcana pode escolher uma magia de Mago de 6º círculo para ficar sempre preparada; esta magia é uma opção, não é concedida automaticamente."
+  },
+  {
+    "spell_id": "summon-fiend",
+    "class_id": "warlock",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "summon-fiend",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "summon-fiend",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 14,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher esta magia de outra lista ao receber Segredos Mágicos no 14º nível, quando já pode conjurar magias de 6º círculo."
+  },
+  {
+    "spell_id": "summon-fiend",
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "arcana-domain",
+    "feature_name": "Maestria Arcana",
+    "minimum_level": 17,
+    "source_id": "scag-2015",
+    "note": "O Domínio da Arcana pode escolher uma magia de Mago de 6º círculo para ficar sempre preparada; esta magia é uma opção, não é concedida automaticamente."
+  },
+  {
+    "spell_id": "sunbeam",
+    "class_id": "druid",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "sunbeam",
+    "class_id": "sorcerer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "sunbeam",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "sunbeam",
+    "class_id": "cleric",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "sunbeam",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 14,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher esta magia de outra lista ao receber Segredos Mágicos no 14º nível, quando já pode conjurar magias de 6º círculo."
+  },
+  {
+    "spell_id": "sunbeam",
+    "class_id": "sorcerer",
+    "type": "subclass_option",
+    "subclass_id": "divine-soul",
+    "feature_name": "Magia Divina",
+    "minimum_level": 11,
+    "source_id": "xanathar-2017",
+    "note": "A Alma Divina pode escolher esta magia da lista de Clérigo ao aprender ou substituir uma magia de Feiticeiro; ela passa a contar como magia de Feiticeiro."
+  },
+  {
+    "spell_id": "sunbeam",
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "arcana-domain",
+    "feature_name": "Maestria Arcana",
+    "minimum_level": 17,
+    "source_id": "scag-2015",
+    "note": "O Domínio da Arcana pode escolher uma magia de Mago de 6º círculo para ficar sempre preparada; esta magia é uma opção, não é concedida automaticamente."
+  },
+  {
+    "spell_id": "tashas-otherworldly-guise",
+    "class_id": "sorcerer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "tashas-otherworldly-guise",
+    "class_id": "warlock",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "tashas-otherworldly-guise",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "tashas-otherworldly-guise",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 14,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher esta magia de outra lista ao receber Segredos Mágicos no 14º nível, quando já pode conjurar magias de 6º círculo."
+  },
+  {
+    "spell_id": "tashas-otherworldly-guise",
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "arcana-domain",
+    "feature_name": "Maestria Arcana",
+    "minimum_level": 17,
+    "source_id": "scag-2015",
+    "note": "O Domínio da Arcana pode escolher uma magia de Mago de 6º círculo para ficar sempre preparada; esta magia é uma opção, não é concedida automaticamente."
+  },
+  {
+    "spell_id": "tensers-transformation",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "tensers-transformation",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 14,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher esta magia de outra lista ao receber Segredos Mágicos no 14º nível, quando já pode conjurar magias de 6º círculo."
+  },
+  {
+    "spell_id": "tensers-transformation",
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "arcana-domain",
+    "feature_name": "Maestria Arcana",
+    "minimum_level": 17,
+    "source_id": "scag-2015",
+    "note": "O Domínio da Arcana pode escolher uma magia de Mago de 6º círculo para ficar sempre preparada; esta magia é uma opção, não é concedida automaticamente."
+  },
+  {
+    "spell_id": "transport-via-plants",
+    "class_id": "druid",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "transport-via-plants",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 14,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher esta magia de outra lista ao receber Segredos Mágicos no 14º nível, quando já pode conjurar magias de 6º círculo."
+  },
+  {
+    "spell_id": "true-seeing",
+    "class_id": "bard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "true-seeing",
+    "class_id": "cleric",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "true-seeing",
+    "class_id": "sorcerer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "true-seeing",
+    "class_id": "warlock",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "true-seeing",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "true-seeing",
+    "class_id": "sorcerer",
+    "type": "subclass_option",
+    "subclass_id": "divine-soul",
+    "feature_name": "Magia Divina",
+    "minimum_level": 11,
+    "source_id": "xanathar-2017",
+    "note": "A Alma Divina pode escolher esta magia da lista de Clérigo ao aprender ou substituir uma magia de Feiticeiro; ela passa a contar como magia de Feiticeiro."
+  },
+  {
+    "spell_id": "true-seeing",
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "arcana-domain",
+    "feature_name": "Maestria Arcana",
+    "minimum_level": 17,
+    "source_id": "scag-2015",
+    "note": "O Domínio da Arcana pode escolher uma magia de Mago de 6º círculo para ficar sempre preparada; esta magia é uma opção, não é concedida automaticamente."
+  },
+  {
+    "spell_id": "wall-of-ice",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "wall-of-ice",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 14,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher esta magia de outra lista ao receber Segredos Mágicos no 14º nível, quando já pode conjurar magias de 6º círculo."
+  },
+  {
+    "spell_id": "wall-of-ice",
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "arcana-domain",
+    "feature_name": "Maestria Arcana",
+    "minimum_level": 17,
+    "source_id": "scag-2015",
+    "note": "O Domínio da Arcana pode escolher uma magia de Mago de 6º círculo para ficar sempre preparada; esta magia é uma opção, não é concedida automaticamente."
+  },
+  {
+    "spell_id": "wall-of-thorns",
+    "class_id": "druid",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "wall-of-thorns",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 14,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher esta magia de outra lista ao receber Segredos Mágicos no 14º nível, quando já pode conjurar magias de 6º círculo."
+  },
+  {
+    "spell_id": "wind-walk",
+    "class_id": "druid",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "wind-walk",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 14,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher esta magia de outra lista ao receber Segredos Mágicos no 14º nível, quando já pode conjurar magias de 6º círculo."
+  },
+  {
+    "spell_id": "word-of-recall",
+    "class_id": "cleric",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "word-of-recall",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 14,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher esta magia de outra lista ao receber Segredos Mágicos no 14º nível, quando já pode conjurar magias de 6º círculo."
+  },
+  {
+    "spell_id": "word-of-recall",
+    "class_id": "sorcerer",
+    "type": "subclass_option",
+    "subclass_id": "divine-soul",
+    "feature_name": "Magia Divina",
+    "minimum_level": 11,
+    "source_id": "xanathar-2017",
+    "note": "A Alma Divina pode escolher esta magia da lista de Clérigo ao aprender ou substituir uma magia de Feiticeiro; ela passa a contar como magia de Feiticeiro."
   }
 ]
