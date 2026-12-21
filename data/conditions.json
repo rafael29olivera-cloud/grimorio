@@ -2,6 +2,41 @@
   {
     "id": "caido",
     "name": "Caído",
-    "summary": "A criatura está no chão. Ela tem desvantagem nas próprias jogadas de ataque. Um ataque contra ela tem vantagem se o atacante estiver a até 1,5 m; caso contrário, tem desvantagem. Para se levantar, a criatura gasta metade do deslocamento. Enquanto permanecer caída, seu deslocamento de movimento é rastejar, a menos que se levante."
+    "summary": "A criatura está no chão. Seus ataques têm desvantagem; ataques contra ela têm vantagem se o atacante estiver a até 1,5 m, e desvantagem se estiver mais distante. Levantar-se custa metade do deslocamento."
+  },
+  {
+    "id": "charmed",
+    "name": "Enfeitiçado",
+    "summary": "A criatura não pode atacar quem a enfeitiçou nem escolher essa pessoa como alvo de habilidades ou efeitos nocivos. Quem a enfeitiçou tem vantagem em testes sociais para interagir com ela."
+  },
+  {
+    "id": "blinded",
+    "name": "Cego",
+    "summary": "A criatura não enxerga. Falha automaticamente em testes que dependam da visão; ataques contra ela têm vantagem e seus próprios ataques têm desvantagem."
+  },
+  {
+    "id": "restrained",
+    "name": "Contido",
+    "summary": "O deslocamento da criatura é 0. Ataques contra ela têm vantagem, seus ataques têm desvantagem e ela tem desvantagem em testes de resistência de Destreza."
+  },
+  {
+    "id": "frightened",
+    "name": "Amedrontado",
+    "summary": "A criatura tem desvantagem em testes de habilidade e ataques enquanto a fonte do medo estiver visível; não pode se aproximar voluntariamente dela."
+  },
+  {
+    "id": "poisoned",
+    "name": "Envenenado",
+    "summary": "A criatura tem desvantagem em jogadas de ataque e testes de habilidade."
+  },
+  {
+    "id": "unconscious",
+    "name": "Inconsciente",
+    "summary": "A criatura fica incapacitada, não pode se mover ou falar, solta o que estiver segurando e cai. Falha em testes de Força e Destreza; ataques contra ela têm vantagem, e ataques corpo a corpo que acertem a até 1,5 m são críticos."
+  },
+  {
+    "id": "incapacitated",
+    "name": "Incapacitado",
+    "summary": "A criatura não pode realizar ações nem reações."
   }
 ]
