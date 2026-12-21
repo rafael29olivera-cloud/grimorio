@@ -4,7 +4,7 @@ Biblioteca independente de magias para D&D 5ª edição — regras de referênci
 
 ## Estado do projeto
 
-O catálogo contém 46 truques (0º círculo), 79 magias de 1º círculo, 88 magias de 2º círculo, 75 magias de 3º círculo, 52 magias de 4º círculo e 62 magias de 5º círculo. Os círculos de 6º a 9º serão preenchidos em etapas, com conferência das listas de classe, subclasses, efeitos e fontes.
+O catálogo contém 46 truques (0º círculo), 79 magias de 1º círculo, 88 magias de 2º círculo, 75 magias de 3º círculo, 52 magias de 4º círculo, 62 magias de 5º círculo e 48 magias de 6º círculo. Os círculos de 7º a 9º serão preenchidos em etapas, com conferência das listas de classe, subclasses, efeitos e fontes.
 
 ## Estrutura
 
@@ -50,6 +50,10 @@ Foram cadastradas 52 magias únicas de 4º círculo, reunindo Livro do Jogador, 
 
 Foram cadastradas 62 magias únicas de 5º círculo, reunindo Livro do Jogador, Guia de Xanathar para Tudo, Caldeirão de Tudo de Tasha, Explorer's Guide to Wildemount, Fizban's Treasury of Dragons e o guia de Spelljammer. Cada registro inclui descrição original em português, tempo, alcance, componentes materiais, duração, concentração, dano ou cura, testes, condições, progressão e página de referência. As listas de classe e subclasses distinguem magias normais, sempre preparadas, adicionais conhecidas, listas expandidas e acessos especiais.
 
+## Catálogo de 6º círculo
+
+Foram cadastradas 48 magias únicas de 6º círculo, reunindo Livro do Jogador, Guia de Xanathar para Tudo, Caldeirão de Tudo de Tasha, Explorer's Guide to Wildemount e Fizban's Treasury of Dragons. Os registros incluem descrições originais em português, tempo, alcance, componentes, duração, concentração, efeitos, testes, dano ou cura, progressão e páginas de referência. Os acessos especiais incluem Segredos Mágicos do Bardo, Magia Divina, Maestria Arcana do Domínio da Arcana e Dunamancia.
+
 ## Modelo de dados
 
 Cada registro usa identificador estável, nome, círculo, escola, tempo de conjuração, alcance, componentes, duração, concentração, ritual, resumo, explicação original, testes, condições, progressão e referência bibliográfica. O formato está documentado em `data/spell-schema.json`.
@@ -62,7 +66,7 @@ Os tipos de acesso em `data/access.json` são `class_list`, `expanded_list`, `al
 2. Truques: 46 registros.
 3. 1º círculo: 79 registros e acessos revisados.
 4. 2º círculo: 88 registros; acessos de classe/subclasse em revisão.
-5. Seguir do 6º ao 9º círculo.
+5. Seguir do 7º ao 9º círculo.
 6. Revisar magias especiais, condições, progressões e fontes.
 
 O projeto não copia textos integrais de livros. As descrições são redigidas de forma original e as fontes são identificadas.
