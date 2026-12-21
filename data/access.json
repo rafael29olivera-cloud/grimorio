@@ -14879,5 +14879,25 @@
     "spell_id": "vortex-warp",
     "class_id": "artificer",
     "type": "class_list"
+  },
+  {
+    "spell_id": "tashas-mind-whip",
+    "class_id": "fighter",
+    "subclass_id": "eldritch-knight",
+    "type": "special_access",
+    "feature_name": "Magia do Cavaleiro Arcano",
+    "minimum_level": 7,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a maioria das escolhas deve ser de Abjuração ou Evocação, conforme a subclasse."
+  },
+  {
+    "spell_id": "tashas-mind-whip",
+    "class_id": "rogue",
+    "subclass_id": "arcane-trickster",
+    "type": "special_access",
+    "feature_name": "Magia do Trapaceiro Arcano",
+    "minimum_level": 7,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a maioria das escolhas deve ser de Encantamento ou Ilusão, conforme a subclasse."
   }
 ]
