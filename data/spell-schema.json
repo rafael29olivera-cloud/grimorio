@@ -15,7 +15,10 @@
     "duration",
     "concentration",
     "ritual",
-    "source_id"
+    "source_id",
+    "summary",
+    "description",
+    "source_ids"
   ],
   "properties": {
     "id": {
@@ -141,17 +144,45 @@
     },
     "damage": {
       "type": [
-        "string",
+        "object",
         "null"
       ],
-      "description": "Resumo original do dano e de suas condições."
+      "properties": {
+        "formula": {
+          "type": "string"
+        },
+        "type": {
+          "type": "string"
+        },
+        "application": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "formula",
+        "type"
+      ],
+      "additionalProperties": false,
+      "description": "Expressão de dano, tipo de dano e circunstância de aplicação."
     },
     "attack_or_save": {
       "type": [
         "string",
         "null"
+      ]
+    },
+    "original_name": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "attack_type": {
+      "type": [
+        "string",
+        "null"
       ],
-      "description": "Tipo de ataque ou teste exigido para resolver a magia."
+      "description": "Tipo de jogada de ataque realizada pela magia, quando aplicável."
     }
   },
   "additionalProperties": false
