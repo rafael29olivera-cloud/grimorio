@@ -124,16 +124,20 @@
     const rows = spellAccess(spell.id);
     return rows.some(function (row) {
       if (classId && row.class_id !== classId) return false;
-      if (subclassId && row.subclass_id && row.subclass_id !== subclassId) return false;
-      return true;
+      if (row.subclass_id) return Boolean(subclassId && row.subclass_id === subclassId);
+      return row.type !== "special_access";
     });
   }
 
   function matchesFilters(spell) {
     const query = normalize(el.search.value);
+    const damageSearch = spell.damage && typeof spell.damage === "object"
+      ? [spell.damage.formula, spell.damage.type, spell.damage.application].join(" ")
+      : spell.damage;
     const searchText = normalize([
-      spell.name, spell.school, spell.summary, spell.description, spell.effect_summary,
-      spell.damage, spell.attack_or_save, spell.scaling
+      spell.name, spell.original_name, spell.school, spell.summary, spell.description,
+      spell.effect_summary, damageSearch, spell.attack_type, spell.saving_throw,
+      spell.scaling, ...(spell.tags || [])
     ].join(" "));
     if (query && !searchText.includes(query)) return false;
     if (el.levelFilter.value !== "" && Number(spell.level) !== Number(el.levelFilter.value)) return false;
@@ -148,8 +152,8 @@
     const subclassId = el.subclassFilter.value;
     const visible = rows.filter(function (row) {
       if (classId && row.class_id !== classId) return false;
-      if (subclassId && row.subclass_id && row.subclass_id !== subclassId) return false;
-      return true;
+      if (row.subclass_id) return Boolean(subclassId && row.subclass_id === subclassId);
+      return row.type !== "special_access";
     });
     const labels = [];
     visible.forEach(function (row) {
@@ -229,6 +233,15 @@
     return '<section class="detail-section"><h2>' + escapeHtml(title) + '</h2>' + markup + '</section>';
   }
 
+  function damageDescription(damage) {
+    if (!damage) return "";
+    if (typeof damage === "string") return damage;
+    const formula = damage.formula || "";
+    const type = damage.type ? " de dano " + damage.type : "";
+    const application = damage.application ? " — " + damage.application : "";
+    return (formula + type + application).trim();
+  }
+
   function renderAccessDetail(spell) {
     const rows = spellAccess(spell.id);
     if (!rows.length) return '<p>A disponibilidade por classe ainda será cadastrada.</p>';
@@ -238,6 +251,7 @@
       if (row.minimum_level) label += " · nível " + row.minimum_level + "+";
       if (row.feature_name && row.class_id) label += " · " + row.feature_name;
       if (row.note) label += " · " + row.note;
+      if (row.source_id) label += " · Fonte: " + sourceName(row.source_id);
       return "<li>" + escapeHtml(label) + "</li>";
     }).join("") + "</ul>";
   }
@@ -297,12 +311,12 @@
     html += section("Resumo", spell.summary);
     html += section("Descrição e funcionamento", spell.description);
     html += section("Efeitos e limitações", spell.effect_summary);
-    html += section("Teste de resistência", spell.saving_throw);
     html += sectionMarkup("Condições aplicadas", renderConditions(spell));
     html += section("Progressão em círculos superiores", spell.upcast);
     html += '<section class="detail-section"><h2>Classes e formas de acesso</h2>' + renderAccessDetail(spell) + "</section>";
-    html += section("Dano", spell.damage);
-    html += section("Ataque ou teste de resistência", spell.attack_or_save);
+    html += section("Tipo de ataque", spell.attack_type);
+    html += section("Dano", damageDescription(spell.damage));
+    html += section("Teste de resistência", spell.saving_throw);
     html += section("Progressão por nível do personagem", spell.scaling);
     const spellSourceIds = Array.isArray(spell.source_ids) ? spell.source_ids : [spell.source_id];
     const spellSourceText = spellSourceIds.map(sourceName).filter(Boolean).join(" · ");
