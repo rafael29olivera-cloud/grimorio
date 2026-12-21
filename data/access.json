@@ -4390,7 +4390,7 @@
     "feature_name": "Magias do Especialista",
     "source_id": "tasha-2020",
     "note": "Esta magia fica sempre preparada e não conta no limite de magias preparadas do Artífice.",
-    "minimum_level": 1
+    "minimum_level": 3
   },
   {
     "spell_id": "ray-of-sickness",
@@ -4400,7 +4400,7 @@
     "feature_name": "Magias do Especialista",
     "source_id": "tasha-2020",
     "note": "Esta magia fica sempre preparada e não conta no limite de magias preparadas do Artífice.",
-    "minimum_level": 1
+    "minimum_level": 3
   },
   {
     "spell_id": "magic-missile",
@@ -4410,7 +4410,7 @@
     "feature_name": "Magias do Especialista",
     "source_id": "tasha-2020",
     "note": "Esta magia fica sempre preparada e não conta no limite de magias preparadas do Artífice.",
-    "minimum_level": 1
+    "minimum_level": 3
   },
   {
     "spell_id": "thunderwave",
@@ -4420,7 +4420,7 @@
     "feature_name": "Magias do Especialista",
     "source_id": "tasha-2020",
     "note": "Esta magia fica sempre preparada e não conta no limite de magias preparadas do Artífice.",
-    "minimum_level": 1
+    "minimum_level": 3
   },
   {
     "spell_id": "shield",
@@ -4430,7 +4430,7 @@
     "feature_name": "Magias do Especialista",
     "source_id": "eberron-2019",
     "note": "Esta magia fica sempre preparada e não conta no limite de magias preparadas do Artífice.",
-    "minimum_level": 1
+    "minimum_level": 3
   },
   {
     "spell_id": "thunderwave",
@@ -4440,7 +4440,7 @@
     "feature_name": "Magias do Especialista",
     "source_id": "eberron-2019",
     "note": "Esta magia fica sempre preparada e não conta no limite de magias preparadas do Artífice.",
-    "minimum_level": 1
+    "minimum_level": 3
   },
   {
     "spell_id": "heroism",
@@ -4450,7 +4450,7 @@
     "feature_name": "Magias do Especialista",
     "source_id": "eberron-2019",
     "note": "Esta magia fica sempre preparada e não conta no limite de magias preparadas do Artífice.",
-    "minimum_level": 1
+    "minimum_level": 3
   },
   {
     "spell_id": "shield",
@@ -4460,7 +4460,7 @@
     "feature_name": "Magias do Especialista",
     "source_id": "eberron-2019",
     "note": "Esta magia fica sempre preparada e não conta no limite de magias preparadas do Artífice.",
-    "minimum_level": 1
+    "minimum_level": 3
   },
   {
     "spell_id": "command",
@@ -7550,44 +7550,6 @@
     "note": "No 6º nível, o Colégio do Conhecimento escolhe duas magias de qualquer lista; contam como magias de Bardo e não contam contra o limite de magias conhecidas."
   },
   {
-    "spell_id": "gift-of-alacrity",
-    "class_id": "bard",
-    "type": "special_access",
-    "feature_name": "Magias Secretas",
-    "source_id": "phb-2014",
-    "minimum_level": 10,
-    "note": "A partir do 10º nível, o Bardo pode escolher magias de qualquer lista; a magia escolhida conta como magia de Bardo."
-  },
-  {
-    "spell_id": "gift-of-alacrity",
-    "class_id": "bard",
-    "type": "special_access",
-    "subclass_id": "lore",
-    "feature_name": "Segredos Adicionais",
-    "source_id": "phb-2014",
-    "minimum_level": 6,
-    "note": "No 6º nível, o Colégio do Conhecimento escolhe duas magias de qualquer lista; contam como magias de Bardo e não contam contra o limite de magias conhecidas."
-  },
-  {
-    "spell_id": "magnify-gravity",
-    "class_id": "bard",
-    "type": "special_access",
-    "feature_name": "Magias Secretas",
-    "source_id": "phb-2014",
-    "minimum_level": 10,
-    "note": "A partir do 10º nível, o Bardo pode escolher magias de qualquer lista; a magia escolhida conta como magia de Bardo."
-  },
-  {
-    "spell_id": "magnify-gravity",
-    "class_id": "bard",
-    "type": "special_access",
-    "subclass_id": "lore",
-    "feature_name": "Segredos Adicionais",
-    "source_id": "phb-2014",
-    "minimum_level": 6,
-    "note": "No 6º nível, o Colégio do Conhecimento escolhe duas magias de qualquer lista; contam como magias de Bardo e não contam contra o limite de magias conhecidas."
-  },
-  {
     "spell_id": "frost-fingers",
     "class_id": "bard",
     "type": "special_access",
@@ -9736,5 +9698,25 @@
     "feature_name": "Magias da Guilda Simic",
     "source_id": "guildmasters-ravnica-2018",
     "note": "Antecedente de guilda de Ravnica: a magia é adicionada à lista da classe se o personagem tiver Conjuração ou Magia de Pacto; não é automaticamente conhecida ou preparada."
+  },
+  {
+    "spell_id": "burning-hands",
+    "class_id": "druid",
+    "subclass_id": "wildfire",
+    "type": "always_prepared",
+    "feature_name": "Magias do Círculo do Fogo Selvagem",
+    "source_id": "tasha-2020",
+    "minimum_level": 2,
+    "note": "Magia do Círculo do Fogo Selvagem; fica sempre preparada e não conta no limite de magias preparadas do Druida."
+  },
+  {
+    "spell_id": "cure-wounds",
+    "class_id": "druid",
+    "subclass_id": "wildfire",
+    "type": "always_prepared",
+    "feature_name": "Magias do Círculo do Fogo Selvagem",
+    "source_id": "tasha-2020",
+    "minimum_level": 2,
+    "note": "Magia do Círculo do Fogo Selvagem; fica sempre preparada e não conta no limite de magias preparadas do Druida."
   }
 ]
