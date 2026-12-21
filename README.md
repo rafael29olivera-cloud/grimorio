@@ -4,7 +4,7 @@ Biblioteca independente de magias para D&D 5ª edição — regras de referênci
 
 ## Estado do projeto
 
-O repositório começa pela estrutura da aplicação. O catálogo de truques (0º círculo) foi iniciado com 46 magias. Os demais círculos permanecem vazios e serão preenchidos em etapas, com conferência de listas e regras.
+O catálogo contém 46 truques (0º círculo) e 79 magias de 1º círculo. Os círculos de 2º a 9º permanecem vazios e serão preenchidos em etapas, com conferência das listas de classe, subclasses, efeitos e fontes.
 
 ## Estrutura
 
@@ -30,6 +30,12 @@ O arquivo `data/spells/circle-0.json` contém 46 truques publicados, reunindo Li
 
 As descrições são resumos originais em português. A disponibilidade por classe e acesso de subclasse está separada em `data/access.json`. A página individual mostra dano, tipo de ataque/teste, progressão por nível e condições aplicadas.
 
+## Catálogo de 1º círculo
+
+Foram cadastradas 79 magias únicas, com descrições originais em português, dados de conjuração, alcance, componentes, duração, concentração, ritual, dano ou cura, testes, condições e progressão quando aplicável. As fontes incluem o Livro do Jogador, Elemental Evil Player's Companion, Xanathar, Tasha, Explorer's Guide to Wildemount, Icewind Dale: Rime of the Frostmaiden, Acquisitions Incorporated, Guildmasters' Guide to Ravnica e Strixhaven. Reimpressões são referenciadas sem duplicar a magia.
+
+Os acessos ficam separados por classe, listas expandidas, magias sempre preparadas, magias adicionais conhecidas, opções de subclasse e acessos especiais. Materiais de playtest/Unearthed Arcana não entram no catálogo oficial.
+
 ## Modelo previsto para cada magia
 
 Cada registro de magia poderá conter:
@@ -42,13 +48,14 @@ Cada registro de magia poderá conter:
 - Progressão quando conjurada em círculos superiores.
 - Fonte bibliográfica e página.
 
-O formato de cada registro está documentado em `data/spell-schema.json`. As permissões de acesso ficam em `data/access.json`, e não duplicadas dentro do cadastro da magia. Tipos previstos: `class_list`, `expanded_list`, `always_prepared`, `additional_known` e `special_access`. Uma relação pode ter `subclass_id` para representar uma concessão específica de subclasse.
+O formato de cada registro está documentado em `data/spell-schema.json`. As permissões de acesso ficam em `data/access.json`, e não duplicadas dentro do cadastro da magia. Tipos registrados: `class_list`, `expanded_list`, `always_prepared`, `additional_known`, `subclass_option` e `special_access`. Uma relação pode ter `subclass_id` para representar uma concessão específica de subclasse.
 
 ## Desenvolvimento
 
 1. Construir e revisar a interface.
-2. Truques (0º círculo): 46 registros iniciais, em revisão e auditoria de listas e acessos especiais.
-3. Seguir círculo por círculo, do 1º ao 9º.
-4. Revisar magias especiais, condições, progressões e fontes.
+2. Truques (0º círculo): 46 registros cadastrados.
+3. Magias de 1º círculo: 79 registros cadastrados e relações de acesso revisadas.
+4. Seguir círculo por círculo, do 2º ao 9º.
+5. Revisar magias especiais, condições, progressões e fontes.
 
 O projeto não copia textos integrais de livros. As descrições serão redigidas de forma original e as fontes serão identificadas.
