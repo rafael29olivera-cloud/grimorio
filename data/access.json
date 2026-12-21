@@ -4385,16 +4385,6 @@
     "type": "class_list"
   },
   {
-    "spell_id": "cure-wounds",
-    "class_id": "artificer",
-    "type": "always_prepared",
-    "subclass_id": "alchemist",
-    "feature_name": "Magias do Especialista",
-    "source_id": "tasha-2020",
-    "note": "Esta magia fica sempre preparada e não conta no limite de magias preparadas do Artífice.",
-    "minimum_level": 3
-  },
-  {
     "spell_id": "ray-of-sickness",
     "class_id": "artificer",
     "type": "always_prepared",
@@ -9816,5 +9806,15 @@
     "source_id": "tasha-2020",
     "minimum_level": 2,
     "note": "Magia do Círculo do Fogo Selvagem; fica sempre preparada e não conta no limite de magias preparadas do Druida."
+  },
+  {
+    "spell_id": "healing-word",
+    "class_id": "artificer",
+    "subclass_id": "alchemist",
+    "type": "always_prepared",
+    "feature_name": "Magias do Especialista",
+    "source_id": "tasha-2020",
+    "minimum_level": 3,
+    "note": "Palavra Curativa fica sempre preparada para o Artífice Alquimista e não conta no limite de magias preparadas."
   }
 ]
