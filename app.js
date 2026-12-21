@@ -122,9 +122,9 @@
 
     const rows = spellAccess(spell.id);
     return rows.some(function (row) {
-      if (row.class_id !== classId) return false;
-      if (!subclassId) return !row.subclass_id;
-      return !row.subclass_id || row.subclass_id === subclassId;
+      if (classId && row.class_id !== classId) return false;
+      if (subclassId && row.subclass_id && row.subclass_id !== subclassId) return false;
+      return true;
     });
   }
 
@@ -146,7 +146,6 @@
     const visible = rows.filter(function (row) {
       if (classId && row.class_id !== classId) return false;
       if (subclassId && row.subclass_id && row.subclass_id !== subclassId) return false;
-      if (classId && !subclassId && row.subclass_id) return false;
       return true;
     });
     const labels = [];
