@@ -1,0 +1,67 @@
+[
+  {
+    "id": "artificer",
+    "name": "Artífice",
+    "spellcasting": "half"
+  },
+  {
+    "id": "barbarian",
+    "name": "Bárbaro",
+    "spellcasting": "subclass"
+  },
+  {
+    "id": "bard",
+    "name": "Bardo",
+    "spellcasting": "full"
+  },
+  {
+    "id": "cleric",
+    "name": "Clérigo",
+    "spellcasting": "full"
+  },
+  {
+    "id": "druid",
+    "name": "Druida",
+    "spellcasting": "full"
+  },
+  {
+    "id": "fighter",
+    "name": "Guerreiro",
+    "spellcasting": "subclass"
+  },
+  {
+    "id": "monk",
+    "name": "Monge",
+    "spellcasting": "subclass"
+  },
+  {
+    "id": "paladin",
+    "name": "Paladino",
+    "spellcasting": "half"
+  },
+  {
+    "id": "ranger",
+    "name": "Patrulheiro",
+    "spellcasting": "half"
+  },
+  {
+    "id": "rogue",
+    "name": "Ladino",
+    "spellcasting": "subclass"
+  },
+  {
+    "id": "sorcerer",
+    "name": "Feiticeiro",
+    "spellcasting": "full"
+  },
+  {
+    "id": "warlock",
+    "name": "Bruxo",
+    "spellcasting": "pact"
+  },
+  {
+    "id": "wizard",
+    "name": "Mago",
+    "spellcasting": "full"
+  }
+]
