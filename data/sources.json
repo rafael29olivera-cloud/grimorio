@@ -70,5 +70,23 @@
     "name": "Bigby's Glory of the Giants (2023)",
     "original_title": "Bigby's Glory of the Giants",
     "year": 2023
+  },
+  {
+    "id": "icewind-dale-2020",
+    "name": "Icewind Dale: Rime of the Frostmaiden (2020)",
+    "original_title": "Icewind Dale: Rime of the Frostmaiden",
+    "year": 2020
+  },
+  {
+    "id": "acquisitions-incorporated-2019",
+    "name": "Acquisitions Incorporated (2019)",
+    "original_title": "Acquisitions Incorporated",
+    "year": 2019
+  },
+  {
+    "id": "strixhaven-2021",
+    "name": "Strixhaven: A Curriculum of Chaos (2021)",
+    "original_title": "Strixhaven: A Curriculum of Chaos",
+    "year": 2021
   }
 ]
