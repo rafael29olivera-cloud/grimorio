@@ -1,1 +1,62 @@
-[]
+[
+  {
+    "id": "phb-2014",
+    "name": "Livro do Jogador (2014)",
+    "original_title": "Player's Handbook",
+    "year": 2014
+  },
+  {
+    "id": "dmg-2014",
+    "name": "Guia do Mestre (2014)",
+    "original_title": "Dungeon Master's Guide",
+    "year": 2014
+  },
+  {
+    "id": "scag-2015",
+    "name": "Guia de Aventureiros da Costa da Espada (2015)",
+    "original_title": "Sword Coast Adventurer's Guide",
+    "year": 2015
+  },
+  {
+    "id": "xanathar-2017",
+    "name": "Guia de Xanathar para Tudo (2017)",
+    "original_title": "Xanathar's Guide to Everything",
+    "year": 2017
+  },
+  {
+    "id": "eberron-2019",
+    "name": "Eberron: Rising from the Last War (2019)",
+    "original_title": "Eberron: Rising from the Last War",
+    "year": 2019
+  },
+  {
+    "id": "wildemount-2020",
+    "name": "Explorer's Guide to Wildemount (2020)",
+    "original_title": "Explorer's Guide to Wildemount",
+    "year": 2020
+  },
+  {
+    "id": "tasha-2020",
+    "name": "Caldeirão de Tudo de Tasha (2020)",
+    "original_title": "Tasha's Cauldron of Everything",
+    "year": 2020
+  },
+  {
+    "id": "van-richten-2021",
+    "name": "Van Richten's Guide to Ravenloft (2021)",
+    "original_title": "Van Richten's Guide to Ravenloft",
+    "year": 2021
+  },
+  {
+    "id": "fizban-2021",
+    "name": "Fizban's Treasury of Dragons (2021)",
+    "original_title": "Fizban's Treasury of Dragons",
+    "year": 2021
+  },
+  {
+    "id": "bigby-2023",
+    "name": "Bigby's Glory of the Giants (2023)",
+    "original_title": "Bigby's Glory of the Giants",
+    "year": 2023
+  }
+]
