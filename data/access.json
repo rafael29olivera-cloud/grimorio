@@ -10979,12 +10979,6 @@
   },
   {
     "spell_id": "tashas-mind-whip",
-    "class_id": "sorcerer",
-    "type": "class_list",
-    "note": "Opção adicional de lista apresentada em Tasha's Cauldron of Everything."
-  },
-  {
-    "spell_id": "tashas-mind-whip",
     "class_id": "wizard",
     "type": "class_list",
     "note": "Opção adicional de lista apresentada em Tasha's Cauldron of Everything."
@@ -12065,7 +12059,7 @@
     "type": "special_access",
     "subclass_id": "shadow",
     "feature_name": "Artes das Sombras",
-    "minimum_level": 6,
+    "minimum_level": 3,
     "source_id": "phb-2014",
     "note": "O Monge da Sombra pode gastar 2 pontos de ki para conjurar a magia, sem componentes materiais."
   },
@@ -12075,7 +12069,7 @@
     "type": "special_access",
     "subclass_id": "shadow",
     "feature_name": "Artes das Sombras",
-    "minimum_level": 6,
+    "minimum_level": 3,
     "source_id": "phb-2014",
     "note": "O Monge da Sombra pode gastar 2 pontos de ki para conjurar a magia, sem componentes materiais."
   },
@@ -14875,5 +14869,15 @@
     "minimum_level": 7,
     "source_id": "phb-2014",
     "note": "Da lista de Mago; a maioria deve ser de Encantamento ou Ilusão. As escolhas livres da subclasse seguem seus níveis próprios."
+  },
+  {
+    "spell_id": "cordon-of-arrows",
+    "class_id": "ranger",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "vortex-warp",
+    "class_id": "artificer",
+    "type": "class_list"
   }
 ]
