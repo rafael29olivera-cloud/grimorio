@@ -47,8 +47,8 @@ O formato de cada registro está documentado em `data/spell-schema.json`. As per
 ## Desenvolvimento
 
 1. Construir e revisar a interface.
-2. Cadastrar todos os truques e auditar as listas de acesso.
-3. Seguir círculo por círculo, até o 9º.
+2. Truques (0º círculo): 46 registros iniciais, em revisão e auditoria de listas e acessos especiais.
+3. Seguir círculo por círculo, do 1º ao 9º.
 4. Revisar magias especiais, condições, progressões e fontes.
 
 O projeto não copia textos integrais de livros. As descrições serão redigidas de forma original e as fontes serão identificadas.
