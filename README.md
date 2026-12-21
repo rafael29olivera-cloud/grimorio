@@ -4,7 +4,7 @@ Biblioteca independente de magias para D&D 5ª edição — regras de referênci
 
 ## Estado do projeto
 
-O repositório começa pela estrutura da aplicação. O catálogo de magias ainda está vazio: os registros serão adicionados e conferidos por círculo, começando pelos truques.
+O repositório começa pela estrutura da aplicação. O catálogo de truques (0º círculo) foi iniciado com 46 magias. Os demais círculos permanecem vazios e serão preenchidos em etapas, com conferência de listas e regras.
 
 ## Estrutura
 
@@ -23,6 +23,12 @@ O repositório começa pela estrutura da aplicação. O catálogo de magias aind
 A página apresenta o catálogo completo quando nenhum filtro está ativo. A pesquisa textual localiza magias pelo nome e pelos resumos. Os filtros podem ser combinados: classe, subclasse, círculo e fonte. Ao escolher apenas uma classe, entram também as magias que ela recebe por subclasses; ao selecionar uma subclasse, permanecem as opções gerais da classe e as específicas daquela subclasse. O botão **Ver grimório completo** remove todos os filtros.
 
 O seletor de subclasses foi preenchido com as 117 subclasses/especializações já catalogadas no Compêndio de Personagens. Os projetos continuam independentes: os dados foram copiados para este repositório e serão mantidos aqui.
+
+## Primeiro catálogo: truques
+
+O arquivo `data/spells/circle-0.json` contém 46 truques publicados, reunindo Livro do Jogador, Elemental Evil Player's Companion, Sword Coast Adventurer's Guide, Guildmasters' Guide to Ravnica, Xanathar, Tasha e Explorer's Guide to Wildemount. Conteúdo de Unearthed Arcana/playtest não foi incluído como regra oficial.
+
+As descrições são resumos originais em português. A disponibilidade por classe e acesso de subclasse está separada em `data/access.json`. A página individual mostra dano, tipo de ataque/teste, progressão por nível e condições aplicadas.
 
 ## Modelo previsto para cada magia
 
