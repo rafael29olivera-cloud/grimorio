@@ -2543,22 +2543,22 @@
   {
     "spell_id": "mind-sliver",
     "class_id": "sorcerer",
-    "type": "class_list",
+    "type": "expanded_list",
     "source_id": "tasha-2020",
-    "note": "Magia acrescentada às listas de classe em Tasha's Cauldron of Everything."
+    "note": "Magia adicionada à lista expandida desta classe em Tasha's Cauldron of Everything."
   },
   {
     "spell_id": "mind-sliver",
     "class_id": "warlock",
-    "type": "class_list",
+    "type": "expanded_list",
     "source_id": "tasha-2020",
-    "note": "Magia acrescentada às listas de classe em Tasha's Cauldron of Everything."
+    "note": "Magia adicionada à lista expandida desta classe em Tasha's Cauldron of Everything."
   },
   {
     "spell_id": "mind-sliver",
     "class_id": "wizard",
-    "type": "class_list",
+    "type": "expanded_list",
     "source_id": "tasha-2020",
-    "note": "Magia acrescentada às listas de classe em Tasha's Cauldron of Everything."
+    "note": "Magia adicionada à lista expandida desta classe em Tasha's Cauldron of Everything."
   }
 ]
