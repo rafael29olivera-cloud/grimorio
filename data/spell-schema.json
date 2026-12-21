@@ -97,7 +97,8 @@
       "type": "array",
       "items": {
         "type": "string"
-      }
+      },
+      "description": "IDs de condições do glossário data/conditions.json aplicadas pela magia."
     },
     "upcast": {
       "type": [
@@ -111,10 +112,11 @@
         "string",
         "null"
       ],
-      "description": "Escala por nível de personagem ou outro avanço, quando houver."
+      "description": "Progressão do truque por nível de personagem."
     },
     "source_id": {
-      "type": "string"
+      "type": "string",
+      "description": "Fonte principal do registro; source_ids pode listar reimpressões e fontes adicionais."
     },
     "source_page": {
       "type": [
@@ -128,6 +130,28 @@
       "items": {
         "type": "string"
       }
+    },
+    "source_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "damage": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Resumo original do dano e de suas condições."
+    },
+    "attack_or_save": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Tipo de ataque ou teste exigido para resolver a magia."
     }
   },
   "additionalProperties": false
