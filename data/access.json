@@ -2,2452 +2,2703 @@
   {
     "spell_id": "acid-splash",
     "class_id": "artificer",
-    "type": "class_list",
-    "source_id": "eberron-2019",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "acid-splash",
     "class_id": "sorcerer",
-    "type": "class_list",
-    "source_id": "phb-2014",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "acid-splash",
     "class_id": "wizard",
-    "type": "class_list",
-    "source_id": "phb-2014",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "blade-ward",
     "class_id": "bard",
-    "type": "class_list",
-    "source_id": "phb-2014",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "blade-ward",
     "class_id": "sorcerer",
-    "type": "class_list",
-    "source_id": "phb-2014",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "blade-ward",
     "class_id": "warlock",
-    "type": "class_list",
-    "source_id": "phb-2014",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "blade-ward",
     "class_id": "wizard",
-    "type": "class_list",
-    "source_id": "phb-2014",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "booming-blade",
     "class_id": "artificer",
-    "type": "class_list",
-    "source_id": "eberron-2019",
-    "note": null
+    "type": "class_list"
+  },
+  {
+    "spell_id": "booming-blade",
+    "class_id": "sorcerer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "booming-blade",
+    "class_id": "warlock",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "booming-blade",
+    "class_id": "wizard",
+    "type": "class_list"
   },
   {
     "spell_id": "chill-touch",
     "class_id": "sorcerer",
-    "type": "class_list",
-    "source_id": "phb-2014",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "chill-touch",
     "class_id": "warlock",
-    "type": "class_list",
-    "source_id": "phb-2014",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "chill-touch",
     "class_id": "wizard",
-    "type": "class_list",
-    "source_id": "phb-2014",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "control-flames",
     "class_id": "druid",
-    "type": "class_list",
-    "source_id": "ee-player-companion-2015",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "control-flames",
     "class_id": "sorcerer",
-    "type": "class_list",
-    "source_id": "ee-player-companion-2015",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "control-flames",
     "class_id": "wizard",
-    "type": "class_list",
-    "source_id": "ee-player-companion-2015",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "create-bonfire",
     "class_id": "artificer",
-    "type": "class_list",
-    "source_id": "eberron-2019",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "create-bonfire",
     "class_id": "druid",
-    "type": "class_list",
-    "source_id": "ee-player-companion-2015",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "create-bonfire",
     "class_id": "sorcerer",
-    "type": "class_list",
-    "source_id": "ee-player-companion-2015",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "create-bonfire",
     "class_id": "warlock",
-    "type": "class_list",
-    "source_id": "ee-player-companion-2015",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "create-bonfire",
     "class_id": "wizard",
-    "type": "class_list",
-    "source_id": "ee-player-companion-2015",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "dancing-lights",
     "class_id": "artificer",
-    "type": "class_list",
-    "source_id": "eberron-2019",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "dancing-lights",
     "class_id": "bard",
-    "type": "class_list",
-    "source_id": "phb-2014",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "dancing-lights",
     "class_id": "sorcerer",
-    "type": "class_list",
-    "source_id": "phb-2014",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "dancing-lights",
     "class_id": "wizard",
-    "type": "class_list",
-    "source_id": "phb-2014",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "druidcraft",
     "class_id": "druid",
-    "type": "class_list",
-    "source_id": "phb-2014",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "eldritch-blast",
     "class_id": "warlock",
-    "type": "class_list",
-    "source_id": "phb-2014",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "fire-bolt",
     "class_id": "artificer",
-    "type": "class_list",
-    "source_id": "eberron-2019",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "fire-bolt",
     "class_id": "sorcerer",
-    "type": "class_list",
-    "source_id": "phb-2014",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "fire-bolt",
     "class_id": "wizard",
-    "type": "class_list",
-    "source_id": "phb-2014",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "friends",
     "class_id": "bard",
-    "type": "class_list",
-    "source_id": "phb-2014",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "friends",
     "class_id": "sorcerer",
-    "type": "class_list",
-    "source_id": "phb-2014",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "friends",
     "class_id": "warlock",
-    "type": "class_list",
-    "source_id": "phb-2014",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "friends",
     "class_id": "wizard",
-    "type": "class_list",
-    "source_id": "phb-2014",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "frostbite",
     "class_id": "artificer",
-    "type": "class_list",
-    "source_id": "eberron-2019",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "frostbite",
     "class_id": "druid",
-    "type": "class_list",
-    "source_id": "ee-player-companion-2015",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "frostbite",
     "class_id": "sorcerer",
-    "type": "class_list",
-    "source_id": "ee-player-companion-2015",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "frostbite",
     "class_id": "warlock",
-    "type": "class_list",
-    "source_id": "ee-player-companion-2015",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "frostbite",
     "class_id": "wizard",
-    "type": "class_list",
-    "source_id": "ee-player-companion-2015",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "green-flame-blade",
     "class_id": "artificer",
-    "type": "class_list",
-    "source_id": "eberron-2019",
-    "note": null
+    "type": "class_list"
+  },
+  {
+    "spell_id": "green-flame-blade",
+    "class_id": "sorcerer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "green-flame-blade",
+    "class_id": "warlock",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "green-flame-blade",
+    "class_id": "wizard",
+    "type": "class_list"
   },
   {
     "spell_id": "guidance",
     "class_id": "artificer",
-    "type": "class_list",
-    "source_id": "eberron-2019",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "guidance",
     "class_id": "cleric",
-    "type": "class_list",
-    "source_id": "phb-2014",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "guidance",
     "class_id": "druid",
-    "type": "class_list",
-    "source_id": "phb-2014",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "gust",
     "class_id": "druid",
-    "type": "class_list",
-    "source_id": "ee-player-companion-2015",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "gust",
     "class_id": "sorcerer",
-    "type": "class_list",
-    "source_id": "ee-player-companion-2015",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "gust",
     "class_id": "wizard",
-    "type": "class_list",
-    "source_id": "ee-player-companion-2015",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "infestation",
     "class_id": "druid",
-    "type": "class_list",
-    "source_id": "xanathar-2017",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "infestation",
     "class_id": "sorcerer",
-    "type": "class_list",
-    "source_id": "xanathar-2017",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "infestation",
     "class_id": "warlock",
-    "type": "class_list",
-    "source_id": "xanathar-2017",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "infestation",
     "class_id": "wizard",
-    "type": "class_list",
-    "source_id": "xanathar-2017",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "light",
     "class_id": "artificer",
-    "type": "class_list",
-    "source_id": "eberron-2019",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "light",
     "class_id": "bard",
-    "type": "class_list",
-    "source_id": "phb-2014",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "light",
     "class_id": "cleric",
-    "type": "class_list",
-    "source_id": "phb-2014",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "light",
     "class_id": "sorcerer",
-    "type": "class_list",
-    "source_id": "phb-2014",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "light",
     "class_id": "wizard",
-    "type": "class_list",
-    "source_id": "phb-2014",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "lightning-lure",
     "class_id": "artificer",
-    "type": "class_list",
-    "source_id": "eberron-2019",
-    "note": null
+    "type": "class_list"
+  },
+  {
+    "spell_id": "lightning-lure",
+    "class_id": "sorcerer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "lightning-lure",
+    "class_id": "warlock",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "lightning-lure",
+    "class_id": "wizard",
+    "type": "class_list"
   },
   {
     "spell_id": "mage-hand",
     "class_id": "artificer",
-    "type": "class_list",
-    "source_id": "eberron-2019",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "mage-hand",
     "class_id": "bard",
-    "type": "class_list",
-    "source_id": "phb-2014",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "mage-hand",
     "class_id": "sorcerer",
-    "type": "class_list",
-    "source_id": "phb-2014",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "mage-hand",
     "class_id": "warlock",
-    "type": "class_list",
-    "source_id": "phb-2014",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "mage-hand",
     "class_id": "wizard",
-    "type": "class_list",
-    "source_id": "phb-2014",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "magic-stone",
     "class_id": "artificer",
-    "type": "class_list",
-    "source_id": "eberron-2019",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "magic-stone",
     "class_id": "druid",
-    "type": "class_list",
-    "source_id": "ee-player-companion-2015",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "magic-stone",
     "class_id": "warlock",
-    "type": "class_list",
-    "source_id": "ee-player-companion-2015",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "mending",
     "class_id": "artificer",
-    "type": "class_list",
-    "source_id": "eberron-2019",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "mending",
     "class_id": "bard",
-    "type": "class_list",
-    "source_id": "phb-2014",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "mending",
     "class_id": "cleric",
-    "type": "class_list",
-    "source_id": "phb-2014",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "mending",
     "class_id": "druid",
-    "type": "class_list",
-    "source_id": "phb-2014",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "mending",
     "class_id": "sorcerer",
-    "type": "class_list",
-    "source_id": "phb-2014",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "mending",
     "class_id": "wizard",
-    "type": "class_list",
-    "source_id": "phb-2014",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "message",
     "class_id": "artificer",
-    "type": "class_list",
-    "source_id": "eberron-2019",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "message",
     "class_id": "bard",
-    "type": "class_list",
-    "source_id": "phb-2014",
-    "note": null
+    "type": "class_list"
+  },
+  {
+    "spell_id": "message",
+    "class_id": "druid",
+    "type": "class_list"
   },
   {
     "spell_id": "message",
     "class_id": "sorcerer",
-    "type": "class_list",
-    "source_id": "phb-2014",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "message",
     "class_id": "wizard",
-    "type": "class_list",
-    "source_id": "phb-2014",
-    "note": null
+    "type": "class_list"
+  },
+  {
+    "spell_id": "mind-sliver",
+    "class_id": "sorcerer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "mind-sliver",
+    "class_id": "warlock",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "mind-sliver",
+    "class_id": "wizard",
+    "type": "class_list"
   },
   {
     "spell_id": "minor-illusion",
     "class_id": "bard",
-    "type": "class_list",
-    "source_id": "phb-2014",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "minor-illusion",
     "class_id": "sorcerer",
-    "type": "class_list",
-    "source_id": "phb-2014",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "minor-illusion",
     "class_id": "warlock",
-    "type": "class_list",
-    "source_id": "phb-2014",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "minor-illusion",
     "class_id": "wizard",
-    "type": "class_list",
-    "source_id": "phb-2014",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "mold-earth",
     "class_id": "druid",
-    "type": "class_list",
-    "source_id": "ee-player-companion-2015",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "mold-earth",
     "class_id": "sorcerer",
-    "type": "class_list",
-    "source_id": "ee-player-companion-2015",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "mold-earth",
     "class_id": "wizard",
-    "type": "class_list",
-    "source_id": "ee-player-companion-2015",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "poison-spray",
     "class_id": "artificer",
-    "type": "class_list",
-    "source_id": "eberron-2019",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "poison-spray",
     "class_id": "druid",
-    "type": "class_list",
-    "source_id": "phb-2014",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "poison-spray",
     "class_id": "sorcerer",
-    "type": "class_list",
-    "source_id": "phb-2014",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "poison-spray",
     "class_id": "warlock",
-    "type": "class_list",
-    "source_id": "phb-2014",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "poison-spray",
     "class_id": "wizard",
-    "type": "class_list",
-    "source_id": "phb-2014",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "prestidigitation",
     "class_id": "artificer",
-    "type": "class_list",
-    "source_id": "eberron-2019",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "prestidigitation",
     "class_id": "bard",
-    "type": "class_list",
-    "source_id": "phb-2014",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "prestidigitation",
     "class_id": "sorcerer",
-    "type": "class_list",
-    "source_id": "phb-2014",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "prestidigitation",
     "class_id": "warlock",
-    "type": "class_list",
-    "source_id": "phb-2014",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "prestidigitation",
     "class_id": "wizard",
-    "type": "class_list",
-    "source_id": "phb-2014",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "primal-savagery",
     "class_id": "druid",
-    "type": "class_list",
-    "source_id": "xanathar-2017",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "produce-flame",
     "class_id": "druid",
-    "type": "class_list",
-    "source_id": "phb-2014",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "ray-of-frost",
     "class_id": "artificer",
-    "type": "class_list",
-    "source_id": "eberron-2019",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "ray-of-frost",
     "class_id": "sorcerer",
-    "type": "class_list",
-    "source_id": "phb-2014",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "ray-of-frost",
     "class_id": "wizard",
-    "type": "class_list",
-    "source_id": "phb-2014",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "resistance",
     "class_id": "artificer",
-    "type": "class_list",
-    "source_id": "eberron-2019",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "resistance",
     "class_id": "cleric",
-    "type": "class_list",
-    "source_id": "phb-2014",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "resistance",
     "class_id": "druid",
-    "type": "class_list",
-    "source_id": "phb-2014",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "sacred-flame",
     "class_id": "cleric",
-    "type": "class_list",
-    "source_id": "phb-2014",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "shape-water",
     "class_id": "druid",
-    "type": "class_list",
-    "source_id": "ee-player-companion-2015",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "shape-water",
     "class_id": "sorcerer",
-    "type": "class_list",
-    "source_id": "ee-player-companion-2015",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "shape-water",
     "class_id": "wizard",
-    "type": "class_list",
-    "source_id": "ee-player-companion-2015",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "shillelagh",
     "class_id": "druid",
-    "type": "class_list",
-    "source_id": "phb-2014",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "shocking-grasp",
     "class_id": "artificer",
-    "type": "class_list",
-    "source_id": "eberron-2019",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "shocking-grasp",
     "class_id": "sorcerer",
-    "type": "class_list",
-    "source_id": "phb-2014",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "shocking-grasp",
     "class_id": "wizard",
-    "type": "class_list",
-    "source_id": "phb-2014",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "spare-the-dying",
     "class_id": "artificer",
-    "type": "class_list",
-    "source_id": "eberron-2019",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "spare-the-dying",
     "class_id": "cleric",
-    "type": "class_list",
-    "source_id": "phb-2014",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "sword-burst",
     "class_id": "artificer",
-    "type": "class_list",
-    "source_id": "eberron-2019",
-    "note": null
+    "type": "class_list"
+  },
+  {
+    "spell_id": "sword-burst",
+    "class_id": "sorcerer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "sword-burst",
+    "class_id": "warlock",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "sword-burst",
+    "class_id": "wizard",
+    "type": "class_list"
   },
   {
     "spell_id": "thaumaturgy",
     "class_id": "cleric",
-    "type": "class_list",
-    "source_id": "phb-2014",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "thorn-whip",
     "class_id": "artificer",
-    "type": "class_list",
-    "source_id": "eberron-2019",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "thorn-whip",
     "class_id": "druid",
-    "type": "class_list",
-    "source_id": "phb-2014",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "thunderclap",
     "class_id": "artificer",
-    "type": "class_list",
-    "source_id": "eberron-2019",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "thunderclap",
     "class_id": "bard",
-    "type": "class_list",
-    "source_id": "ee-player-companion-2015",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "thunderclap",
     "class_id": "druid",
-    "type": "class_list",
-    "source_id": "ee-player-companion-2015",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "thunderclap",
     "class_id": "sorcerer",
-    "type": "class_list",
-    "source_id": "ee-player-companion-2015",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "thunderclap",
     "class_id": "warlock",
-    "type": "class_list",
-    "source_id": "ee-player-companion-2015",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "thunderclap",
     "class_id": "wizard",
-    "type": "class_list",
-    "source_id": "ee-player-companion-2015",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "toll-the-dead",
     "class_id": "cleric",
-    "type": "class_list",
-    "source_id": "xanathar-2017",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "toll-the-dead",
     "class_id": "warlock",
-    "type": "class_list",
-    "source_id": "xanathar-2017",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "toll-the-dead",
     "class_id": "wizard",
-    "type": "class_list",
-    "source_id": "xanathar-2017",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "true-strike",
     "class_id": "bard",
-    "type": "class_list",
-    "source_id": "phb-2014",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "true-strike",
     "class_id": "sorcerer",
-    "type": "class_list",
-    "source_id": "phb-2014",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "true-strike",
     "class_id": "warlock",
-    "type": "class_list",
-    "source_id": "phb-2014",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "true-strike",
     "class_id": "wizard",
-    "type": "class_list",
-    "source_id": "phb-2014",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "vicious-mockery",
     "class_id": "bard",
-    "type": "class_list",
-    "source_id": "phb-2014",
-    "note": null
+    "type": "class_list"
   },
   {
     "spell_id": "word-of-radiance",
     "class_id": "cleric",
-    "type": "class_list",
-    "source_id": "xanathar-2017",
-    "note": null
+    "type": "class_list"
   },
   {
-    "spell_id": "acid-splash",
-    "class_id": "cleric",
-    "subclass_id": "arcana-domain",
-    "type": "subclass_choice",
-    "feature_id": "iniciado-arcano",
-    "feature_name": "Iniciado Arcano",
-    "note": "Escolha dois truques da lista de Mago; eles contam como truques de Clérigo para você.",
-    "source_id": "scag-2015"
+    "spell_id": "light",
+    "class_id": "warlock",
+    "type": "additional_known",
+    "subclass_id": "celestial",
+    "note": "O Patrono Celestial concede este truque adicional, sem consumir a escolha normal de truques conhecidos.",
+    "minimum_level": 1
   },
   {
-    "spell_id": "chill-touch",
-    "class_id": "cleric",
-    "subclass_id": "arcana-domain",
-    "type": "subclass_choice",
-    "feature_id": "iniciado-arcano",
-    "feature_name": "Iniciado Arcano",
-    "note": "Escolha dois truques da lista de Mago; eles contam como truques de Clérigo para você.",
-    "source_id": "scag-2015"
-  },
-  {
-    "spell_id": "dancing-lights",
-    "class_id": "cleric",
-    "subclass_id": "arcana-domain",
-    "type": "subclass_choice",
-    "feature_id": "iniciado-arcano",
-    "feature_name": "Iniciado Arcano",
-    "note": "Escolha dois truques da lista de Mago; eles contam como truques de Clérigo para você.",
-    "source_id": "scag-2015"
-  },
-  {
-    "spell_id": "fire-bolt",
-    "class_id": "cleric",
-    "subclass_id": "arcana-domain",
-    "type": "subclass_choice",
-    "feature_id": "iniciado-arcano",
-    "feature_name": "Iniciado Arcano",
-    "note": "Escolha dois truques da lista de Mago; eles contam como truques de Clérigo para você.",
-    "source_id": "scag-2015"
+    "spell_id": "sacred-flame",
+    "class_id": "warlock",
+    "type": "additional_known",
+    "subclass_id": "celestial",
+    "note": "O Patrono Celestial concede este truque adicional, sem consumir a escolha normal de truques conhecidos.",
+    "minimum_level": 1
   },
   {
     "spell_id": "light",
     "class_id": "cleric",
-    "subclass_id": "arcana-domain",
-    "type": "subclass_choice",
-    "feature_id": "iniciado-arcano",
-    "feature_name": "Iniciado Arcano",
-    "note": "Escolha dois truques da lista de Mago; eles contam como truques de Clérigo para você.",
-    "source_id": "scag-2015"
-  },
-  {
-    "spell_id": "mage-hand",
-    "class_id": "cleric",
-    "subclass_id": "arcana-domain",
-    "type": "subclass_choice",
-    "feature_id": "iniciado-arcano",
-    "feature_name": "Iniciado Arcano",
-    "note": "Escolha dois truques da lista de Mago; eles contam como truques de Clérigo para você.",
-    "source_id": "scag-2015"
-  },
-  {
-    "spell_id": "mending",
-    "class_id": "cleric",
-    "subclass_id": "arcana-domain",
-    "type": "subclass_choice",
-    "feature_id": "iniciado-arcano",
-    "feature_name": "Iniciado Arcano",
-    "note": "Escolha dois truques da lista de Mago; eles contam como truques de Clérigo para você.",
-    "source_id": "scag-2015"
-  },
-  {
-    "spell_id": "message",
-    "class_id": "cleric",
-    "subclass_id": "arcana-domain",
-    "type": "subclass_choice",
-    "feature_id": "iniciado-arcano",
-    "feature_name": "Iniciado Arcano",
-    "note": "Escolha dois truques da lista de Mago; eles contam como truques de Clérigo para você.",
-    "source_id": "scag-2015"
-  },
-  {
-    "spell_id": "minor-illusion",
-    "class_id": "cleric",
-    "subclass_id": "arcana-domain",
-    "type": "subclass_choice",
-    "feature_id": "iniciado-arcano",
-    "feature_name": "Iniciado Arcano",
-    "note": "Escolha dois truques da lista de Mago; eles contam como truques de Clérigo para você.",
-    "source_id": "scag-2015"
-  },
-  {
-    "spell_id": "poison-spray",
-    "class_id": "cleric",
-    "subclass_id": "arcana-domain",
-    "type": "subclass_choice",
-    "feature_id": "iniciado-arcano",
-    "feature_name": "Iniciado Arcano",
-    "note": "Escolha dois truques da lista de Mago; eles contam como truques de Clérigo para você.",
-    "source_id": "scag-2015"
-  },
-  {
-    "spell_id": "prestidigitation",
-    "class_id": "cleric",
-    "subclass_id": "arcana-domain",
-    "type": "subclass_choice",
-    "feature_id": "iniciado-arcano",
-    "feature_name": "Iniciado Arcano",
-    "note": "Escolha dois truques da lista de Mago; eles contam como truques de Clérigo para você.",
-    "source_id": "scag-2015"
-  },
-  {
-    "spell_id": "ray-of-frost",
-    "class_id": "cleric",
-    "subclass_id": "arcana-domain",
-    "type": "subclass_choice",
-    "feature_id": "iniciado-arcano",
-    "feature_name": "Iniciado Arcano",
-    "note": "Escolha dois truques da lista de Mago; eles contam como truques de Clérigo para você.",
-    "source_id": "scag-2015"
-  },
-  {
-    "spell_id": "shocking-grasp",
-    "class_id": "cleric",
-    "subclass_id": "arcana-domain",
-    "type": "subclass_choice",
-    "feature_id": "iniciado-arcano",
-    "feature_name": "Iniciado Arcano",
-    "note": "Escolha dois truques da lista de Mago; eles contam como truques de Clérigo para você.",
-    "source_id": "scag-2015"
-  },
-  {
-    "spell_id": "true-strike",
-    "class_id": "cleric",
-    "subclass_id": "arcana-domain",
-    "type": "subclass_choice",
-    "feature_id": "iniciado-arcano",
-    "feature_name": "Iniciado Arcano",
-    "note": "Escolha dois truques da lista de Mago; eles contam como truques de Clérigo para você.",
-    "source_id": "scag-2015"
-  },
-  {
-    "spell_id": "control-flames",
-    "class_id": "cleric",
-    "subclass_id": "arcana-domain",
-    "type": "subclass_choice",
-    "feature_id": "iniciado-arcano",
-    "feature_name": "Iniciado Arcano",
-    "note": "Escolha dois truques da lista de Mago; eles contam como truques de Clérigo para você.",
-    "source_id": "scag-2015"
-  },
-  {
-    "spell_id": "create-bonfire",
-    "class_id": "cleric",
-    "subclass_id": "arcana-domain",
-    "type": "subclass_choice",
-    "feature_id": "iniciado-arcano",
-    "feature_name": "Iniciado Arcano",
-    "note": "Escolha dois truques da lista de Mago; eles contam como truques de Clérigo para você.",
-    "source_id": "scag-2015"
-  },
-  {
-    "spell_id": "frostbite",
-    "class_id": "cleric",
-    "subclass_id": "arcana-domain",
-    "type": "subclass_choice",
-    "feature_id": "iniciado-arcano",
-    "feature_name": "Iniciado Arcano",
-    "note": "Escolha dois truques da lista de Mago; eles contam como truques de Clérigo para você.",
-    "source_id": "scag-2015"
-  },
-  {
-    "spell_id": "gust",
-    "class_id": "cleric",
-    "subclass_id": "arcana-domain",
-    "type": "subclass_choice",
-    "feature_id": "iniciado-arcano",
-    "feature_name": "Iniciado Arcano",
-    "note": "Escolha dois truques da lista de Mago; eles contam como truques de Clérigo para você.",
-    "source_id": "scag-2015"
-  },
-  {
-    "spell_id": "infestation",
-    "class_id": "cleric",
-    "subclass_id": "arcana-domain",
-    "type": "subclass_choice",
-    "feature_id": "iniciado-arcano",
-    "feature_name": "Iniciado Arcano",
-    "note": "Escolha dois truques da lista de Mago; eles contam como truques de Clérigo para você.",
-    "source_id": "scag-2015"
-  },
-  {
-    "spell_id": "mold-earth",
-    "class_id": "cleric",
-    "subclass_id": "arcana-domain",
-    "type": "subclass_choice",
-    "feature_id": "iniciado-arcano",
-    "feature_name": "Iniciado Arcano",
-    "note": "Escolha dois truques da lista de Mago; eles contam como truques de Clérigo para você.",
-    "source_id": "scag-2015"
-  },
-  {
-    "spell_id": "shape-water",
-    "class_id": "cleric",
-    "subclass_id": "arcana-domain",
-    "type": "subclass_choice",
-    "feature_id": "iniciado-arcano",
-    "feature_name": "Iniciado Arcano",
-    "note": "Escolha dois truques da lista de Mago; eles contam como truques de Clérigo para você.",
-    "source_id": "scag-2015"
-  },
-  {
-    "spell_id": "thunderclap",
-    "class_id": "cleric",
-    "subclass_id": "arcana-domain",
-    "type": "subclass_choice",
-    "feature_id": "iniciado-arcano",
-    "feature_name": "Iniciado Arcano",
-    "note": "Escolha dois truques da lista de Mago; eles contam como truques de Clérigo para você.",
-    "source_id": "scag-2015"
-  },
-  {
-    "spell_id": "mind-sliver",
-    "class_id": "cleric",
-    "subclass_id": "arcana-domain",
-    "type": "subclass_choice",
-    "feature_id": "iniciado-arcano",
-    "feature_name": "Iniciado Arcano",
-    "note": "Escolha dois truques da lista de Mago; eles contam como truques de Clérigo para você.",
-    "source_id": "scag-2015"
-  },
-  {
-    "spell_id": "booming-blade",
-    "class_id": "cleric",
-    "subclass_id": "arcana-domain",
-    "type": "subclass_choice",
-    "feature_id": "iniciado-arcano",
-    "feature_name": "Iniciado Arcano",
-    "note": "Escolha dois truques da lista de Mago; eles contam como truques de Clérigo para você.",
-    "source_id": "scag-2015"
-  },
-  {
-    "spell_id": "green-flame-blade",
-    "class_id": "cleric",
-    "subclass_id": "arcana-domain",
-    "type": "subclass_choice",
-    "feature_id": "iniciado-arcano",
-    "feature_name": "Iniciado Arcano",
-    "note": "Escolha dois truques da lista de Mago; eles contam como truques de Clérigo para você.",
-    "source_id": "scag-2015"
-  },
-  {
-    "spell_id": "lightning-lure",
-    "class_id": "cleric",
-    "subclass_id": "arcana-domain",
-    "type": "subclass_choice",
-    "feature_id": "iniciado-arcano",
-    "feature_name": "Iniciado Arcano",
-    "note": "Escolha dois truques da lista de Mago; eles contam como truques de Clérigo para você.",
-    "source_id": "scag-2015"
-  },
-  {
-    "spell_id": "sword-burst",
-    "class_id": "cleric",
-    "subclass_id": "arcana-domain",
-    "type": "subclass_choice",
-    "feature_id": "iniciado-arcano",
-    "feature_name": "Iniciado Arcano",
-    "note": "Escolha dois truques da lista de Mago; eles contam como truques de Clérigo para você.",
-    "source_id": "scag-2015"
-  },
-  {
-    "spell_id": "druidcraft",
-    "class_id": "cleric",
-    "subclass_id": "nature",
-    "type": "subclass_choice",
-    "feature_id": "ac-lito-da-natureza",
-    "feature_name": "Acólito da Natureza",
-    "note": "Escolha um truque da lista de Druida; ele conta como truque de Clérigo para você.",
-    "source_id": "phb-2014"
-  },
-  {
-    "spell_id": "guidance",
-    "class_id": "cleric",
-    "subclass_id": "nature",
-    "type": "subclass_choice",
-    "feature_id": "ac-lito-da-natureza",
-    "feature_name": "Acólito da Natureza",
-    "note": "Escolha um truque da lista de Druida; ele conta como truque de Clérigo para você.",
-    "source_id": "phb-2014"
-  },
-  {
-    "spell_id": "mending",
-    "class_id": "cleric",
-    "subclass_id": "nature",
-    "type": "subclass_choice",
-    "feature_id": "ac-lito-da-natureza",
-    "feature_name": "Acólito da Natureza",
-    "note": "Escolha um truque da lista de Druida; ele conta como truque de Clérigo para você.",
-    "source_id": "phb-2014"
-  },
-  {
-    "spell_id": "poison-spray",
-    "class_id": "cleric",
-    "subclass_id": "nature",
-    "type": "subclass_choice",
-    "feature_id": "ac-lito-da-natureza",
-    "feature_name": "Acólito da Natureza",
-    "note": "Escolha um truque da lista de Druida; ele conta como truque de Clérigo para você.",
-    "source_id": "phb-2014"
-  },
-  {
-    "spell_id": "produce-flame",
-    "class_id": "cleric",
-    "subclass_id": "nature",
-    "type": "subclass_choice",
-    "feature_id": "ac-lito-da-natureza",
-    "feature_name": "Acólito da Natureza",
-    "note": "Escolha um truque da lista de Druida; ele conta como truque de Clérigo para você.",
-    "source_id": "phb-2014"
-  },
-  {
-    "spell_id": "resistance",
-    "class_id": "cleric",
-    "subclass_id": "nature",
-    "type": "subclass_choice",
-    "feature_id": "ac-lito-da-natureza",
-    "feature_name": "Acólito da Natureza",
-    "note": "Escolha um truque da lista de Druida; ele conta como truque de Clérigo para você.",
-    "source_id": "phb-2014"
-  },
-  {
-    "spell_id": "shillelagh",
-    "class_id": "cleric",
-    "subclass_id": "nature",
-    "type": "subclass_choice",
-    "feature_id": "ac-lito-da-natureza",
-    "feature_name": "Acólito da Natureza",
-    "note": "Escolha um truque da lista de Druida; ele conta como truque de Clérigo para você.",
-    "source_id": "phb-2014"
-  },
-  {
-    "spell_id": "thorn-whip",
-    "class_id": "cleric",
-    "subclass_id": "nature",
-    "type": "subclass_choice",
-    "feature_id": "ac-lito-da-natureza",
-    "feature_name": "Acólito da Natureza",
-    "note": "Escolha um truque da lista de Druida; ele conta como truque de Clérigo para você.",
-    "source_id": "phb-2014"
-  },
-  {
-    "spell_id": "control-flames",
-    "class_id": "cleric",
-    "subclass_id": "nature",
-    "type": "subclass_choice",
-    "feature_id": "ac-lito-da-natureza",
-    "feature_name": "Acólito da Natureza",
-    "note": "Escolha um truque da lista de Druida; ele conta como truque de Clérigo para você.",
-    "source_id": "phb-2014"
-  },
-  {
-    "spell_id": "create-bonfire",
-    "class_id": "cleric",
-    "subclass_id": "nature",
-    "type": "subclass_choice",
-    "feature_id": "ac-lito-da-natureza",
-    "feature_name": "Acólito da Natureza",
-    "note": "Escolha um truque da lista de Druida; ele conta como truque de Clérigo para você.",
-    "source_id": "phb-2014"
-  },
-  {
-    "spell_id": "frostbite",
-    "class_id": "cleric",
-    "subclass_id": "nature",
-    "type": "subclass_choice",
-    "feature_id": "ac-lito-da-natureza",
-    "feature_name": "Acólito da Natureza",
-    "note": "Escolha um truque da lista de Druida; ele conta como truque de Clérigo para você.",
-    "source_id": "phb-2014"
-  },
-  {
-    "spell_id": "gust",
-    "class_id": "cleric",
-    "subclass_id": "nature",
-    "type": "subclass_choice",
-    "feature_id": "ac-lito-da-natureza",
-    "feature_name": "Acólito da Natureza",
-    "note": "Escolha um truque da lista de Druida; ele conta como truque de Clérigo para você.",
-    "source_id": "phb-2014"
-  },
-  {
-    "spell_id": "infestation",
-    "class_id": "cleric",
-    "subclass_id": "nature",
-    "type": "subclass_choice",
-    "feature_id": "ac-lito-da-natureza",
-    "feature_name": "Acólito da Natureza",
-    "note": "Escolha um truque da lista de Druida; ele conta como truque de Clérigo para você.",
-    "source_id": "phb-2014"
-  },
-  {
-    "spell_id": "magic-stone",
-    "class_id": "cleric",
-    "subclass_id": "nature",
-    "type": "subclass_choice",
-    "feature_id": "ac-lito-da-natureza",
-    "feature_name": "Acólito da Natureza",
-    "note": "Escolha um truque da lista de Druida; ele conta como truque de Clérigo para você.",
-    "source_id": "phb-2014"
-  },
-  {
-    "spell_id": "mold-earth",
-    "class_id": "cleric",
-    "subclass_id": "nature",
-    "type": "subclass_choice",
-    "feature_id": "ac-lito-da-natureza",
-    "feature_name": "Acólito da Natureza",
-    "note": "Escolha um truque da lista de Druida; ele conta como truque de Clérigo para você.",
-    "source_id": "phb-2014"
-  },
-  {
-    "spell_id": "shape-water",
-    "class_id": "cleric",
-    "subclass_id": "nature",
-    "type": "subclass_choice",
-    "feature_id": "ac-lito-da-natureza",
-    "feature_name": "Acólito da Natureza",
-    "note": "Escolha um truque da lista de Druida; ele conta como truque de Clérigo para você.",
-    "source_id": "phb-2014"
-  },
-  {
-    "spell_id": "thunderclap",
-    "class_id": "cleric",
-    "subclass_id": "nature",
-    "type": "subclass_choice",
-    "feature_id": "ac-lito-da-natureza",
-    "feature_name": "Acólito da Natureza",
-    "note": "Escolha um truque da lista de Druida; ele conta como truque de Clérigo para você.",
-    "source_id": "phb-2014"
-  },
-  {
-    "spell_id": "primal-savagery",
-    "class_id": "cleric",
-    "subclass_id": "nature",
-    "type": "subclass_choice",
-    "feature_id": "ac-lito-da-natureza",
-    "feature_name": "Acólito da Natureza",
-    "note": "Escolha um truque da lista de Druida; ele conta como truque de Clérigo para você.",
-    "source_id": "phb-2014"
-  },
-  {
-    "spell_id": "light",
-    "class_id": "cleric",
+    "type": "additional_known",
     "subclass_id": "light",
-    "type": "additional_known",
-    "feature_id": "bonus-cantrip",
-    "feature_name": "Truque bônus do Domínio da Luz",
-    "note": "Você aprende Luz se ainda não o conhecer.",
-    "source_id": "phb-2014"
-  },
-  {
-    "spell_id": "chill-touch",
-    "class_id": "cleric",
-    "subclass_id": "death-domain",
-    "type": "subclass_choice",
-    "feature_id": "ceifador",
-    "feature_name": "Ceifador",
-    "note": "Escolha um truque de Necromancia de qualquer lista de magias; o recurso Ceifador também pode afetar duas criaturas próximas quando a magia normalmente mira apenas uma.",
-    "source_id": "dmg-2014"
-  },
-  {
-    "spell_id": "spare-the-dying",
-    "class_id": "cleric",
-    "subclass_id": "death-domain",
-    "type": "subclass_choice",
-    "feature_id": "ceifador",
-    "feature_name": "Ceifador",
-    "note": "Escolha um truque de Necromancia de qualquer lista de magias; o recurso Ceifador também pode afetar duas criaturas próximas quando a magia normalmente mira apenas uma.",
-    "source_id": "dmg-2014"
-  },
-  {
-    "spell_id": "toll-the-dead",
-    "class_id": "cleric",
-    "subclass_id": "death-domain",
-    "type": "subclass_choice",
-    "feature_id": "ceifador",
-    "feature_name": "Ceifador",
-    "note": "Escolha um truque de Necromancia de qualquer lista de magias; o recurso Ceifador também pode afetar duas criaturas próximas quando a magia normalmente mira apenas uma.",
-    "source_id": "dmg-2014"
-  },
-  {
-    "spell_id": "sapping-sting",
-    "class_id": "cleric",
-    "subclass_id": "death-domain",
-    "type": "subclass_choice",
-    "feature_id": "ceifador",
-    "feature_name": "Ceifador",
-    "note": "Escolha um truque de Necromancia de qualquer lista de magias; o recurso Ceifador também pode afetar duas criaturas próximas quando a magia normalmente mira apenas uma.",
-    "source_id": "dmg-2014"
-  },
-  {
-    "spell_id": "light",
-    "class_id": "warlock",
-    "subclass_id": "celestial",
-    "type": "additional_known",
-    "feature_id": "bonus-cantrips",
-    "feature_name": "Truques bônus do Patrono Celestial",
-    "note": "Aprendido automaticamente no 1º nível de Bruxo; não conta contra os truques conhecidos.",
-    "source_id": "xanathar-2017"
-  },
-  {
-    "spell_id": "sacred-flame",
-    "class_id": "warlock",
-    "subclass_id": "celestial",
-    "type": "additional_known",
-    "feature_id": "bonus-cantrips",
-    "feature_name": "Truques bônus do Patrono Celestial",
-    "note": "Aprendido automaticamente no 1º nível de Bruxo; não conta contra os truques conhecidos.",
-    "source_id": "xanathar-2017"
-  },
-  {
-    "spell_id": "light",
-    "class_id": "fighter",
-    "subclass_id": "eldritch-knight",
-    "type": "subclass_choice",
-    "feature_id": "conjura-o-cavaleiro-arcano",
-    "feature_name": "Conjuração — Cavaleiro Arcano",
-    "note": "Escolha dois truques da lista de Mago; disponíveis a partir do 3º nível de Guerreiro.",
-    "source_id": "phb-2014"
-  },
-  {
-    "spell_id": "mage-hand",
-    "class_id": "fighter",
-    "subclass_id": "eldritch-knight",
-    "type": "subclass_choice",
-    "feature_id": "conjura-o-cavaleiro-arcano",
-    "feature_name": "Conjuração — Cavaleiro Arcano",
-    "note": "Escolha dois truques da lista de Mago; disponíveis a partir do 3º nível de Guerreiro.",
-    "source_id": "phb-2014"
-  },
-  {
-    "spell_id": "minor-illusion",
-    "class_id": "fighter",
-    "subclass_id": "eldritch-knight",
-    "type": "subclass_choice",
-    "feature_id": "conjura-o-cavaleiro-arcano",
-    "feature_name": "Conjuração — Cavaleiro Arcano",
-    "note": "Escolha dois truques da lista de Mago; disponíveis a partir do 3º nível de Guerreiro.",
-    "source_id": "phb-2014"
-  },
-  {
-    "spell_id": "prestidigitation",
-    "class_id": "fighter",
-    "subclass_id": "eldritch-knight",
-    "type": "subclass_choice",
-    "feature_id": "conjura-o-cavaleiro-arcano",
-    "feature_name": "Conjuração — Cavaleiro Arcano",
-    "note": "Escolha dois truques da lista de Mago; disponíveis a partir do 3º nível de Guerreiro.",
-    "source_id": "phb-2014"
-  },
-  {
-    "spell_id": "true-strike",
-    "class_id": "fighter",
-    "subclass_id": "eldritch-knight",
-    "type": "subclass_choice",
-    "feature_id": "conjura-o-cavaleiro-arcano",
-    "feature_name": "Conjuração — Cavaleiro Arcano",
-    "note": "Escolha dois truques da lista de Mago; disponíveis a partir do 3º nível de Guerreiro.",
-    "source_id": "phb-2014"
-  },
-  {
-    "spell_id": "acid-splash",
-    "class_id": "fighter",
-    "subclass_id": "eldritch-knight",
-    "type": "subclass_choice",
-    "feature_id": "conjura-o-cavaleiro-arcano",
-    "feature_name": "Conjuração — Cavaleiro Arcano",
-    "note": "Escolha dois truques da lista de Mago; disponíveis a partir do 3º nível de Guerreiro.",
-    "source_id": "phb-2014"
-  },
-  {
-    "spell_id": "chill-touch",
-    "class_id": "fighter",
-    "subclass_id": "eldritch-knight",
-    "type": "subclass_choice",
-    "feature_id": "conjura-o-cavaleiro-arcano",
-    "feature_name": "Conjuração — Cavaleiro Arcano",
-    "note": "Escolha dois truques da lista de Mago; disponíveis a partir do 3º nível de Guerreiro.",
-    "source_id": "phb-2014"
-  },
-  {
-    "spell_id": "dancing-lights",
-    "class_id": "fighter",
-    "subclass_id": "eldritch-knight",
-    "type": "subclass_choice",
-    "feature_id": "conjura-o-cavaleiro-arcano",
-    "feature_name": "Conjuração — Cavaleiro Arcano",
-    "note": "Escolha dois truques da lista de Mago; disponíveis a partir do 3º nível de Guerreiro.",
-    "source_id": "phb-2014"
-  },
-  {
-    "spell_id": "fire-bolt",
-    "class_id": "fighter",
-    "subclass_id": "eldritch-knight",
-    "type": "subclass_choice",
-    "feature_id": "conjura-o-cavaleiro-arcano",
-    "feature_name": "Conjuração — Cavaleiro Arcano",
-    "note": "Escolha dois truques da lista de Mago; disponíveis a partir do 3º nível de Guerreiro.",
-    "source_id": "phb-2014"
-  },
-  {
-    "spell_id": "mending",
-    "class_id": "fighter",
-    "subclass_id": "eldritch-knight",
-    "type": "subclass_choice",
-    "feature_id": "conjura-o-cavaleiro-arcano",
-    "feature_name": "Conjuração — Cavaleiro Arcano",
-    "note": "Escolha dois truques da lista de Mago; disponíveis a partir do 3º nível de Guerreiro.",
-    "source_id": "phb-2014"
-  },
-  {
-    "spell_id": "message",
-    "class_id": "fighter",
-    "subclass_id": "eldritch-knight",
-    "type": "subclass_choice",
-    "feature_id": "conjura-o-cavaleiro-arcano",
-    "feature_name": "Conjuração — Cavaleiro Arcano",
-    "note": "Escolha dois truques da lista de Mago; disponíveis a partir do 3º nível de Guerreiro.",
-    "source_id": "phb-2014"
-  },
-  {
-    "spell_id": "poison-spray",
-    "class_id": "fighter",
-    "subclass_id": "eldritch-knight",
-    "type": "subclass_choice",
-    "feature_id": "conjura-o-cavaleiro-arcano",
-    "feature_name": "Conjuração — Cavaleiro Arcano",
-    "note": "Escolha dois truques da lista de Mago; disponíveis a partir do 3º nível de Guerreiro.",
-    "source_id": "phb-2014"
-  },
-  {
-    "spell_id": "ray-of-frost",
-    "class_id": "fighter",
-    "subclass_id": "eldritch-knight",
-    "type": "subclass_choice",
-    "feature_id": "conjura-o-cavaleiro-arcano",
-    "feature_name": "Conjuração — Cavaleiro Arcano",
-    "note": "Escolha dois truques da lista de Mago; disponíveis a partir do 3º nível de Guerreiro.",
-    "source_id": "phb-2014"
-  },
-  {
-    "spell_id": "shocking-grasp",
-    "class_id": "fighter",
-    "subclass_id": "eldritch-knight",
-    "type": "subclass_choice",
-    "feature_id": "conjura-o-cavaleiro-arcano",
-    "feature_name": "Conjuração — Cavaleiro Arcano",
-    "note": "Escolha dois truques da lista de Mago; disponíveis a partir do 3º nível de Guerreiro.",
-    "source_id": "phb-2014"
+    "note": "O Domínio da Luz concede este truque se o clérigo ainda não o conhecer.",
+    "minimum_level": 1
   },
   {
     "spell_id": "control-flames",
-    "class_id": "fighter",
-    "subclass_id": "eldritch-knight",
-    "type": "subclass_choice",
-    "feature_id": "conjura-o-cavaleiro-arcano",
-    "feature_name": "Conjuração — Cavaleiro Arcano",
-    "note": "Escolha dois truques da lista de Mago; disponíveis a partir do 3º nível de Guerreiro.",
-    "source_id": "phb-2014"
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "nature",
+    "note": "Escolha um truque da lista de Druida; ele passa a contar como truque de clérigo.",
+    "minimum_level": 1
   },
   {
     "spell_id": "create-bonfire",
-    "class_id": "fighter",
-    "subclass_id": "eldritch-knight",
-    "type": "subclass_choice",
-    "feature_id": "conjura-o-cavaleiro-arcano",
-    "feature_name": "Conjuração — Cavaleiro Arcano",
-    "note": "Escolha dois truques da lista de Mago; disponíveis a partir do 3º nível de Guerreiro.",
-    "source_id": "phb-2014"
-  },
-  {
-    "spell_id": "frostbite",
-    "class_id": "fighter",
-    "subclass_id": "eldritch-knight",
-    "type": "subclass_choice",
-    "feature_id": "conjura-o-cavaleiro-arcano",
-    "feature_name": "Conjuração — Cavaleiro Arcano",
-    "note": "Escolha dois truques da lista de Mago; disponíveis a partir do 3º nível de Guerreiro.",
-    "source_id": "phb-2014"
-  },
-  {
-    "spell_id": "gust",
-    "class_id": "fighter",
-    "subclass_id": "eldritch-knight",
-    "type": "subclass_choice",
-    "feature_id": "conjura-o-cavaleiro-arcano",
-    "feature_name": "Conjuração — Cavaleiro Arcano",
-    "note": "Escolha dois truques da lista de Mago; disponíveis a partir do 3º nível de Guerreiro.",
-    "source_id": "phb-2014"
-  },
-  {
-    "spell_id": "infestation",
-    "class_id": "fighter",
-    "subclass_id": "eldritch-knight",
-    "type": "subclass_choice",
-    "feature_id": "conjura-o-cavaleiro-arcano",
-    "feature_name": "Conjuração — Cavaleiro Arcano",
-    "note": "Escolha dois truques da lista de Mago; disponíveis a partir do 3º nível de Guerreiro.",
-    "source_id": "phb-2014"
-  },
-  {
-    "spell_id": "mold-earth",
-    "class_id": "fighter",
-    "subclass_id": "eldritch-knight",
-    "type": "subclass_choice",
-    "feature_id": "conjura-o-cavaleiro-arcano",
-    "feature_name": "Conjuração — Cavaleiro Arcano",
-    "note": "Escolha dois truques da lista de Mago; disponíveis a partir do 3º nível de Guerreiro.",
-    "source_id": "phb-2014"
-  },
-  {
-    "spell_id": "shape-water",
-    "class_id": "fighter",
-    "subclass_id": "eldritch-knight",
-    "type": "subclass_choice",
-    "feature_id": "conjura-o-cavaleiro-arcano",
-    "feature_name": "Conjuração — Cavaleiro Arcano",
-    "note": "Escolha dois truques da lista de Mago; disponíveis a partir do 3º nível de Guerreiro.",
-    "source_id": "phb-2014"
-  },
-  {
-    "spell_id": "thunderclap",
-    "class_id": "fighter",
-    "subclass_id": "eldritch-knight",
-    "type": "subclass_choice",
-    "feature_id": "conjura-o-cavaleiro-arcano",
-    "feature_name": "Conjuração — Cavaleiro Arcano",
-    "note": "Escolha dois truques da lista de Mago; disponíveis a partir do 3º nível de Guerreiro.",
-    "source_id": "phb-2014"
-  },
-  {
-    "spell_id": "mind-sliver",
-    "class_id": "fighter",
-    "subclass_id": "eldritch-knight",
-    "type": "subclass_choice",
-    "feature_id": "conjura-o-cavaleiro-arcano",
-    "feature_name": "Conjuração — Cavaleiro Arcano",
-    "note": "Escolha dois truques da lista de Mago; disponíveis a partir do 3º nível de Guerreiro.",
-    "source_id": "phb-2014"
-  },
-  {
-    "spell_id": "booming-blade",
-    "class_id": "fighter",
-    "subclass_id": "eldritch-knight",
-    "type": "subclass_choice",
-    "feature_id": "conjura-o-cavaleiro-arcano",
-    "feature_name": "Conjuração — Cavaleiro Arcano",
-    "note": "Escolha dois truques da lista de Mago; disponíveis a partir do 3º nível de Guerreiro.",
-    "source_id": "phb-2014"
-  },
-  {
-    "spell_id": "green-flame-blade",
-    "class_id": "fighter",
-    "subclass_id": "eldritch-knight",
-    "type": "subclass_choice",
-    "feature_id": "conjura-o-cavaleiro-arcano",
-    "feature_name": "Conjuração — Cavaleiro Arcano",
-    "note": "Escolha dois truques da lista de Mago; disponíveis a partir do 3º nível de Guerreiro.",
-    "source_id": "phb-2014"
-  },
-  {
-    "spell_id": "lightning-lure",
-    "class_id": "fighter",
-    "subclass_id": "eldritch-knight",
-    "type": "subclass_choice",
-    "feature_id": "conjura-o-cavaleiro-arcano",
-    "feature_name": "Conjuração — Cavaleiro Arcano",
-    "note": "Escolha dois truques da lista de Mago; disponíveis a partir do 3º nível de Guerreiro.",
-    "source_id": "phb-2014"
-  },
-  {
-    "spell_id": "sword-burst",
-    "class_id": "fighter",
-    "subclass_id": "eldritch-knight",
-    "type": "subclass_choice",
-    "feature_id": "conjura-o-cavaleiro-arcano",
-    "feature_name": "Conjuração — Cavaleiro Arcano",
-    "note": "Escolha dois truques da lista de Mago; disponíveis a partir do 3º nível de Guerreiro.",
-    "source_id": "phb-2014"
-  },
-  {
-    "spell_id": "mage-hand",
-    "class_id": "rogue",
-    "subclass_id": "arcane-trickster",
-    "type": "additional_known",
-    "feature_id": "mage-hand",
-    "feature_name": "Mão Mágica obrigatória",
-    "note": "O Trapaceiro Arcano aprende este truque; ele não conta entre os outros dois truques escolhidos.",
-    "source_id": "phb-2014"
-  },
-  {
-    "spell_id": "acid-splash",
-    "class_id": "rogue",
-    "subclass_id": "arcane-trickster",
-    "type": "subclass_choice",
-    "feature_id": "truques-de-mago-do-trapaceiro-arcano",
-    "feature_name": "Truques de Mago do Trapaceiro Arcano",
-    "note": "Escolha dois truques adicionais da lista de Mago a partir do 3º nível de Ladino.",
-    "source_id": "phb-2014"
-  },
-  {
-    "spell_id": "chill-touch",
-    "class_id": "rogue",
-    "subclass_id": "arcane-trickster",
-    "type": "subclass_choice",
-    "feature_id": "truques-de-mago-do-trapaceiro-arcano",
-    "feature_name": "Truques de Mago do Trapaceiro Arcano",
-    "note": "Escolha dois truques adicionais da lista de Mago a partir do 3º nível de Ladino.",
-    "source_id": "phb-2014"
-  },
-  {
-    "spell_id": "dancing-lights",
-    "class_id": "rogue",
-    "subclass_id": "arcane-trickster",
-    "type": "subclass_choice",
-    "feature_id": "truques-de-mago-do-trapaceiro-arcano",
-    "feature_name": "Truques de Mago do Trapaceiro Arcano",
-    "note": "Escolha dois truques adicionais da lista de Mago a partir do 3º nível de Ladino.",
-    "source_id": "phb-2014"
-  },
-  {
-    "spell_id": "fire-bolt",
-    "class_id": "rogue",
-    "subclass_id": "arcane-trickster",
-    "type": "subclass_choice",
-    "feature_id": "truques-de-mago-do-trapaceiro-arcano",
-    "feature_name": "Truques de Mago do Trapaceiro Arcano",
-    "note": "Escolha dois truques adicionais da lista de Mago a partir do 3º nível de Ladino.",
-    "source_id": "phb-2014"
-  },
-  {
-    "spell_id": "light",
-    "class_id": "rogue",
-    "subclass_id": "arcane-trickster",
-    "type": "subclass_choice",
-    "feature_id": "truques-de-mago-do-trapaceiro-arcano",
-    "feature_name": "Truques de Mago do Trapaceiro Arcano",
-    "note": "Escolha dois truques adicionais da lista de Mago a partir do 3º nível de Ladino.",
-    "source_id": "phb-2014"
-  },
-  {
-    "spell_id": "mending",
-    "class_id": "rogue",
-    "subclass_id": "arcane-trickster",
-    "type": "subclass_choice",
-    "feature_id": "truques-de-mago-do-trapaceiro-arcano",
-    "feature_name": "Truques de Mago do Trapaceiro Arcano",
-    "note": "Escolha dois truques adicionais da lista de Mago a partir do 3º nível de Ladino.",
-    "source_id": "phb-2014"
-  },
-  {
-    "spell_id": "message",
-    "class_id": "rogue",
-    "subclass_id": "arcane-trickster",
-    "type": "subclass_choice",
-    "feature_id": "truques-de-mago-do-trapaceiro-arcano",
-    "feature_name": "Truques de Mago do Trapaceiro Arcano",
-    "note": "Escolha dois truques adicionais da lista de Mago a partir do 3º nível de Ladino.",
-    "source_id": "phb-2014"
-  },
-  {
-    "spell_id": "minor-illusion",
-    "class_id": "rogue",
-    "subclass_id": "arcane-trickster",
-    "type": "subclass_choice",
-    "feature_id": "truques-de-mago-do-trapaceiro-arcano",
-    "feature_name": "Truques de Mago do Trapaceiro Arcano",
-    "note": "Escolha dois truques adicionais da lista de Mago a partir do 3º nível de Ladino.",
-    "source_id": "phb-2014"
-  },
-  {
-    "spell_id": "poison-spray",
-    "class_id": "rogue",
-    "subclass_id": "arcane-trickster",
-    "type": "subclass_choice",
-    "feature_id": "truques-de-mago-do-trapaceiro-arcano",
-    "feature_name": "Truques de Mago do Trapaceiro Arcano",
-    "note": "Escolha dois truques adicionais da lista de Mago a partir do 3º nível de Ladino.",
-    "source_id": "phb-2014"
-  },
-  {
-    "spell_id": "prestidigitation",
-    "class_id": "rogue",
-    "subclass_id": "arcane-trickster",
-    "type": "subclass_choice",
-    "feature_id": "truques-de-mago-do-trapaceiro-arcano",
-    "feature_name": "Truques de Mago do Trapaceiro Arcano",
-    "note": "Escolha dois truques adicionais da lista de Mago a partir do 3º nível de Ladino.",
-    "source_id": "phb-2014"
-  },
-  {
-    "spell_id": "ray-of-frost",
-    "class_id": "rogue",
-    "subclass_id": "arcane-trickster",
-    "type": "subclass_choice",
-    "feature_id": "truques-de-mago-do-trapaceiro-arcano",
-    "feature_name": "Truques de Mago do Trapaceiro Arcano",
-    "note": "Escolha dois truques adicionais da lista de Mago a partir do 3º nível de Ladino.",
-    "source_id": "phb-2014"
-  },
-  {
-    "spell_id": "shocking-grasp",
-    "class_id": "rogue",
-    "subclass_id": "arcane-trickster",
-    "type": "subclass_choice",
-    "feature_id": "truques-de-mago-do-trapaceiro-arcano",
-    "feature_name": "Truques de Mago do Trapaceiro Arcano",
-    "note": "Escolha dois truques adicionais da lista de Mago a partir do 3º nível de Ladino.",
-    "source_id": "phb-2014"
-  },
-  {
-    "spell_id": "true-strike",
-    "class_id": "rogue",
-    "subclass_id": "arcane-trickster",
-    "type": "subclass_choice",
-    "feature_id": "truques-de-mago-do-trapaceiro-arcano",
-    "feature_name": "Truques de Mago do Trapaceiro Arcano",
-    "note": "Escolha dois truques adicionais da lista de Mago a partir do 3º nível de Ladino.",
-    "source_id": "phb-2014"
-  },
-  {
-    "spell_id": "control-flames",
-    "class_id": "rogue",
-    "subclass_id": "arcane-trickster",
-    "type": "subclass_choice",
-    "feature_id": "truques-de-mago-do-trapaceiro-arcano",
-    "feature_name": "Truques de Mago do Trapaceiro Arcano",
-    "note": "Escolha dois truques adicionais da lista de Mago a partir do 3º nível de Ladino.",
-    "source_id": "phb-2014"
-  },
-  {
-    "spell_id": "create-bonfire",
-    "class_id": "rogue",
-    "subclass_id": "arcane-trickster",
-    "type": "subclass_choice",
-    "feature_id": "truques-de-mago-do-trapaceiro-arcano",
-    "feature_name": "Truques de Mago do Trapaceiro Arcano",
-    "note": "Escolha dois truques adicionais da lista de Mago a partir do 3º nível de Ladino.",
-    "source_id": "phb-2014"
-  },
-  {
-    "spell_id": "frostbite",
-    "class_id": "rogue",
-    "subclass_id": "arcane-trickster",
-    "type": "subclass_choice",
-    "feature_id": "truques-de-mago-do-trapaceiro-arcano",
-    "feature_name": "Truques de Mago do Trapaceiro Arcano",
-    "note": "Escolha dois truques adicionais da lista de Mago a partir do 3º nível de Ladino.",
-    "source_id": "phb-2014"
-  },
-  {
-    "spell_id": "gust",
-    "class_id": "rogue",
-    "subclass_id": "arcane-trickster",
-    "type": "subclass_choice",
-    "feature_id": "truques-de-mago-do-trapaceiro-arcano",
-    "feature_name": "Truques de Mago do Trapaceiro Arcano",
-    "note": "Escolha dois truques adicionais da lista de Mago a partir do 3º nível de Ladino.",
-    "source_id": "phb-2014"
-  },
-  {
-    "spell_id": "infestation",
-    "class_id": "rogue",
-    "subclass_id": "arcane-trickster",
-    "type": "subclass_choice",
-    "feature_id": "truques-de-mago-do-trapaceiro-arcano",
-    "feature_name": "Truques de Mago do Trapaceiro Arcano",
-    "note": "Escolha dois truques adicionais da lista de Mago a partir do 3º nível de Ladino.",
-    "source_id": "phb-2014"
-  },
-  {
-    "spell_id": "mold-earth",
-    "class_id": "rogue",
-    "subclass_id": "arcane-trickster",
-    "type": "subclass_choice",
-    "feature_id": "truques-de-mago-do-trapaceiro-arcano",
-    "feature_name": "Truques de Mago do Trapaceiro Arcano",
-    "note": "Escolha dois truques adicionais da lista de Mago a partir do 3º nível de Ladino.",
-    "source_id": "phb-2014"
-  },
-  {
-    "spell_id": "shape-water",
-    "class_id": "rogue",
-    "subclass_id": "arcane-trickster",
-    "type": "subclass_choice",
-    "feature_id": "truques-de-mago-do-trapaceiro-arcano",
-    "feature_name": "Truques de Mago do Trapaceiro Arcano",
-    "note": "Escolha dois truques adicionais da lista de Mago a partir do 3º nível de Ladino.",
-    "source_id": "phb-2014"
-  },
-  {
-    "spell_id": "thunderclap",
-    "class_id": "rogue",
-    "subclass_id": "arcane-trickster",
-    "type": "subclass_choice",
-    "feature_id": "truques-de-mago-do-trapaceiro-arcano",
-    "feature_name": "Truques de Mago do Trapaceiro Arcano",
-    "note": "Escolha dois truques adicionais da lista de Mago a partir do 3º nível de Ladino.",
-    "source_id": "phb-2014"
-  },
-  {
-    "spell_id": "mind-sliver",
-    "class_id": "rogue",
-    "subclass_id": "arcane-trickster",
-    "type": "subclass_choice",
-    "feature_id": "truques-de-mago-do-trapaceiro-arcano",
-    "feature_name": "Truques de Mago do Trapaceiro Arcano",
-    "note": "Escolha dois truques adicionais da lista de Mago a partir do 3º nível de Ladino.",
-    "source_id": "phb-2014"
-  },
-  {
-    "spell_id": "booming-blade",
-    "class_id": "rogue",
-    "subclass_id": "arcane-trickster",
-    "type": "subclass_choice",
-    "feature_id": "truques-de-mago-do-trapaceiro-arcano",
-    "feature_name": "Truques de Mago do Trapaceiro Arcano",
-    "note": "Escolha dois truques adicionais da lista de Mago a partir do 3º nível de Ladino.",
-    "source_id": "phb-2014"
-  },
-  {
-    "spell_id": "green-flame-blade",
-    "class_id": "rogue",
-    "subclass_id": "arcane-trickster",
-    "type": "subclass_choice",
-    "feature_id": "truques-de-mago-do-trapaceiro-arcano",
-    "feature_name": "Truques de Mago do Trapaceiro Arcano",
-    "note": "Escolha dois truques adicionais da lista de Mago a partir do 3º nível de Ladino.",
-    "source_id": "phb-2014"
-  },
-  {
-    "spell_id": "lightning-lure",
-    "class_id": "rogue",
-    "subclass_id": "arcane-trickster",
-    "type": "subclass_choice",
-    "feature_id": "truques-de-mago-do-trapaceiro-arcano",
-    "feature_name": "Truques de Mago do Trapaceiro Arcano",
-    "note": "Escolha dois truques adicionais da lista de Mago a partir do 3º nível de Ladino.",
-    "source_id": "phb-2014"
-  },
-  {
-    "spell_id": "sword-burst",
-    "class_id": "rogue",
-    "subclass_id": "arcane-trickster",
-    "type": "subclass_choice",
-    "feature_id": "truques-de-mago-do-trapaceiro-arcano",
-    "feature_name": "Truques de Mago do Trapaceiro Arcano",
-    "note": "Escolha dois truques adicionais da lista de Mago a partir do 3º nível de Ladino.",
-    "source_id": "phb-2014"
-  },
-  {
-    "spell_id": "guidance",
-    "class_id": "sorcerer",
-    "subclass_id": "divine-soul",
-    "type": "subclass_choice",
-    "feature_id": "magia-divina",
-    "feature_name": "Magia Divina",
-    "note": "Ao aprender ou substituir um truque de Feiticeiro, você pode escolher um truque da lista de Clérigo; ele conta como truque de Feiticeiro.",
-    "source_id": "xanathar-2017"
-  },
-  {
-    "spell_id": "light",
-    "class_id": "sorcerer",
-    "subclass_id": "divine-soul",
-    "type": "subclass_choice",
-    "feature_id": "magia-divina",
-    "feature_name": "Magia Divina",
-    "note": "Ao aprender ou substituir um truque de Feiticeiro, você pode escolher um truque da lista de Clérigo; ele conta como truque de Feiticeiro.",
-    "source_id": "xanathar-2017"
-  },
-  {
-    "spell_id": "mending",
-    "class_id": "sorcerer",
-    "subclass_id": "divine-soul",
-    "type": "subclass_choice",
-    "feature_id": "magia-divina",
-    "feature_name": "Magia Divina",
-    "note": "Ao aprender ou substituir um truque de Feiticeiro, você pode escolher um truque da lista de Clérigo; ele conta como truque de Feiticeiro.",
-    "source_id": "xanathar-2017"
-  },
-  {
-    "spell_id": "resistance",
-    "class_id": "sorcerer",
-    "subclass_id": "divine-soul",
-    "type": "subclass_choice",
-    "feature_id": "magia-divina",
-    "feature_name": "Magia Divina",
-    "note": "Ao aprender ou substituir um truque de Feiticeiro, você pode escolher um truque da lista de Clérigo; ele conta como truque de Feiticeiro.",
-    "source_id": "xanathar-2017"
-  },
-  {
-    "spell_id": "sacred-flame",
-    "class_id": "sorcerer",
-    "subclass_id": "divine-soul",
-    "type": "subclass_choice",
-    "feature_id": "magia-divina",
-    "feature_name": "Magia Divina",
-    "note": "Ao aprender ou substituir um truque de Feiticeiro, você pode escolher um truque da lista de Clérigo; ele conta como truque de Feiticeiro.",
-    "source_id": "xanathar-2017"
-  },
-  {
-    "spell_id": "spare-the-dying",
-    "class_id": "sorcerer",
-    "subclass_id": "divine-soul",
-    "type": "subclass_choice",
-    "feature_id": "magia-divina",
-    "feature_name": "Magia Divina",
-    "note": "Ao aprender ou substituir um truque de Feiticeiro, você pode escolher um truque da lista de Clérigo; ele conta como truque de Feiticeiro.",
-    "source_id": "xanathar-2017"
-  },
-  {
-    "spell_id": "thaumaturgy",
-    "class_id": "sorcerer",
-    "subclass_id": "divine-soul",
-    "type": "subclass_choice",
-    "feature_id": "magia-divina",
-    "feature_name": "Magia Divina",
-    "note": "Ao aprender ou substituir um truque de Feiticeiro, você pode escolher um truque da lista de Clérigo; ele conta como truque de Feiticeiro.",
-    "source_id": "xanathar-2017"
-  },
-  {
-    "spell_id": "toll-the-dead",
-    "class_id": "sorcerer",
-    "subclass_id": "divine-soul",
-    "type": "subclass_choice",
-    "feature_id": "magia-divina",
-    "feature_name": "Magia Divina",
-    "note": "Ao aprender ou substituir um truque de Feiticeiro, você pode escolher um truque da lista de Clérigo; ele conta como truque de Feiticeiro.",
-    "source_id": "xanathar-2017"
-  },
-  {
-    "spell_id": "word-of-radiance",
-    "class_id": "sorcerer",
-    "subclass_id": "divine-soul",
-    "type": "subclass_choice",
-    "feature_id": "magia-divina",
-    "feature_name": "Magia Divina",
-    "note": "Ao aprender ou substituir um truque de Feiticeiro, você pode escolher um truque da lista de Clérigo; ele conta como truque de Feiticeiro.",
-    "source_id": "xanathar-2017"
-  },
-  {
-    "spell_id": "acid-splash",
-    "class_id": "warlock",
-    "type": "special_access",
-    "feature_id": "pact-of-the-tome",
-    "feature_name": "Dádiva do Pacto — Pacto do Tomo",
-    "note": "O Bruxo pode escolher este truque se ele constar da lista de qualquer classe; escolha três truques no total. O Livro das Sombras deve estar com você para conjurá-los.",
-    "source_id": "phb-2014"
-  },
-  {
-    "spell_id": "control-flames",
-    "class_id": "warlock",
-    "type": "special_access",
-    "feature_id": "pact-of-the-tome",
-    "feature_name": "Dádiva do Pacto — Pacto do Tomo",
-    "note": "O Bruxo pode escolher este truque se ele constar da lista de qualquer classe; escolha três truques no total. O Livro das Sombras deve estar com você para conjurá-los.",
-    "source_id": "phb-2014"
-  },
-  {
-    "spell_id": "dancing-lights",
-    "class_id": "warlock",
-    "type": "special_access",
-    "feature_id": "pact-of-the-tome",
-    "feature_name": "Dádiva do Pacto — Pacto do Tomo",
-    "note": "O Bruxo pode escolher este truque se ele constar da lista de qualquer classe; escolha três truques no total. O Livro das Sombras deve estar com você para conjurá-los.",
-    "source_id": "phb-2014"
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "nature",
+    "note": "Escolha um truque da lista de Druida; ele passa a contar como truque de clérigo.",
+    "minimum_level": 1
   },
   {
     "spell_id": "druidcraft",
-    "class_id": "warlock",
-    "type": "special_access",
-    "feature_id": "pact-of-the-tome",
-    "feature_name": "Dádiva do Pacto — Pacto do Tomo",
-    "note": "O Bruxo pode escolher este truque se ele constar da lista de qualquer classe; escolha três truques no total. O Livro das Sombras deve estar com você para conjurá-los.",
-    "source_id": "phb-2014"
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "nature",
+    "note": "Escolha um truque da lista de Druida; ele passa a contar como truque de clérigo.",
+    "minimum_level": 1
   },
   {
-    "spell_id": "fire-bolt",
-    "class_id": "warlock",
-    "type": "special_access",
-    "feature_id": "pact-of-the-tome",
-    "feature_name": "Dádiva do Pacto — Pacto do Tomo",
-    "note": "O Bruxo pode escolher este truque se ele constar da lista de qualquer classe; escolha três truques no total. O Livro das Sombras deve estar com você para conjurá-los.",
-    "source_id": "phb-2014"
+    "spell_id": "frostbite",
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "nature",
+    "note": "Escolha um truque da lista de Druida; ele passa a contar como truque de clérigo.",
+    "minimum_level": 1
   },
   {
     "spell_id": "guidance",
-    "class_id": "warlock",
-    "type": "special_access",
-    "feature_id": "pact-of-the-tome",
-    "feature_name": "Dádiva do Pacto — Pacto do Tomo",
-    "note": "O Bruxo pode escolher este truque se ele constar da lista de qualquer classe; escolha três truques no total. O Livro das Sombras deve estar com você para conjurá-los.",
-    "source_id": "phb-2014"
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "nature",
+    "note": "Escolha um truque da lista de Druida; ele passa a contar como truque de clérigo.",
+    "minimum_level": 1
   },
   {
     "spell_id": "gust",
-    "class_id": "warlock",
-    "type": "special_access",
-    "feature_id": "pact-of-the-tome",
-    "feature_name": "Dádiva do Pacto — Pacto do Tomo",
-    "note": "O Bruxo pode escolher este truque se ele constar da lista de qualquer classe; escolha três truques no total. O Livro das Sombras deve estar com você para conjurá-los.",
-    "source_id": "phb-2014"
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "nature",
+    "note": "Escolha um truque da lista de Druida; ele passa a contar como truque de clérigo.",
+    "minimum_level": 1
   },
   {
-    "spell_id": "light",
-    "class_id": "warlock",
-    "type": "special_access",
-    "feature_id": "pact-of-the-tome",
-    "feature_name": "Dádiva do Pacto — Pacto do Tomo",
-    "note": "O Bruxo pode escolher este truque se ele constar da lista de qualquer classe; escolha três truques no total. O Livro das Sombras deve estar com você para conjurá-los.",
-    "source_id": "phb-2014"
+    "spell_id": "infestation",
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "nature",
+    "note": "Escolha um truque da lista de Druida; ele passa a contar como truque de clérigo.",
+    "minimum_level": 1
+  },
+  {
+    "spell_id": "magic-stone",
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "nature",
+    "note": "Escolha um truque da lista de Druida; ele passa a contar como truque de clérigo.",
+    "minimum_level": 1
   },
   {
     "spell_id": "mending",
-    "class_id": "warlock",
-    "type": "special_access",
-    "feature_id": "pact-of-the-tome",
-    "feature_name": "Dádiva do Pacto — Pacto do Tomo",
-    "note": "O Bruxo pode escolher este truque se ele constar da lista de qualquer classe; escolha três truques no total. O Livro das Sombras deve estar com você para conjurá-los.",
-    "source_id": "phb-2014"
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "nature",
+    "note": "Escolha um truque da lista de Druida; ele passa a contar como truque de clérigo.",
+    "minimum_level": 1
   },
   {
     "spell_id": "message",
-    "class_id": "warlock",
-    "type": "special_access",
-    "feature_id": "pact-of-the-tome",
-    "feature_name": "Dádiva do Pacto — Pacto do Tomo",
-    "note": "O Bruxo pode escolher este truque se ele constar da lista de qualquer classe; escolha três truques no total. O Livro das Sombras deve estar com você para conjurá-los.",
-    "source_id": "phb-2014"
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "nature",
+    "note": "Escolha um truque da lista de Druida; ele passa a contar como truque de clérigo.",
+    "minimum_level": 1
   },
   {
     "spell_id": "mold-earth",
-    "class_id": "warlock",
-    "type": "special_access",
-    "feature_id": "pact-of-the-tome",
-    "feature_name": "Dádiva do Pacto — Pacto do Tomo",
-    "note": "O Bruxo pode escolher este truque se ele constar da lista de qualquer classe; escolha três truques no total. O Livro das Sombras deve estar com você para conjurá-los.",
-    "source_id": "phb-2014"
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "nature",
+    "note": "Escolha um truque da lista de Druida; ele passa a contar como truque de clérigo.",
+    "minimum_level": 1
+  },
+  {
+    "spell_id": "poison-spray",
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "nature",
+    "note": "Escolha um truque da lista de Druida; ele passa a contar como truque de clérigo.",
+    "minimum_level": 1
   },
   {
     "spell_id": "primal-savagery",
-    "class_id": "warlock",
-    "type": "special_access",
-    "feature_id": "pact-of-the-tome",
-    "feature_name": "Dádiva do Pacto — Pacto do Tomo",
-    "note": "O Bruxo pode escolher este truque se ele constar da lista de qualquer classe; escolha três truques no total. O Livro das Sombras deve estar com você para conjurá-los.",
-    "source_id": "phb-2014"
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "nature",
+    "note": "Escolha um truque da lista de Druida; ele passa a contar como truque de clérigo.",
+    "minimum_level": 1
   },
   {
     "spell_id": "produce-flame",
-    "class_id": "warlock",
-    "type": "special_access",
-    "feature_id": "pact-of-the-tome",
-    "feature_name": "Dádiva do Pacto — Pacto do Tomo",
-    "note": "O Bruxo pode escolher este truque se ele constar da lista de qualquer classe; escolha três truques no total. O Livro das Sombras deve estar com você para conjurá-los.",
-    "source_id": "phb-2014"
-  },
-  {
-    "spell_id": "ray-of-frost",
-    "class_id": "warlock",
-    "type": "special_access",
-    "feature_id": "pact-of-the-tome",
-    "feature_name": "Dádiva do Pacto — Pacto do Tomo",
-    "note": "O Bruxo pode escolher este truque se ele constar da lista de qualquer classe; escolha três truques no total. O Livro das Sombras deve estar com você para conjurá-los.",
-    "source_id": "phb-2014"
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "nature",
+    "note": "Escolha um truque da lista de Druida; ele passa a contar como truque de clérigo.",
+    "minimum_level": 1
   },
   {
     "spell_id": "resistance",
-    "class_id": "warlock",
-    "type": "special_access",
-    "feature_id": "pact-of-the-tome",
-    "feature_name": "Dádiva do Pacto — Pacto do Tomo",
-    "note": "O Bruxo pode escolher este truque se ele constar da lista de qualquer classe; escolha três truques no total. O Livro das Sombras deve estar com você para conjurá-los.",
-    "source_id": "phb-2014"
-  },
-  {
-    "spell_id": "sacred-flame",
-    "class_id": "warlock",
-    "type": "special_access",
-    "feature_id": "pact-of-the-tome",
-    "feature_name": "Dádiva do Pacto — Pacto do Tomo",
-    "note": "O Bruxo pode escolher este truque se ele constar da lista de qualquer classe; escolha três truques no total. O Livro das Sombras deve estar com você para conjurá-los.",
-    "source_id": "phb-2014"
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "nature",
+    "note": "Escolha um truque da lista de Druida; ele passa a contar como truque de clérigo.",
+    "minimum_level": 1
   },
   {
     "spell_id": "shape-water",
-    "class_id": "warlock",
-    "type": "special_access",
-    "feature_id": "pact-of-the-tome",
-    "feature_name": "Dádiva do Pacto — Pacto do Tomo",
-    "note": "O Bruxo pode escolher este truque se ele constar da lista de qualquer classe; escolha três truques no total. O Livro das Sombras deve estar com você para conjurá-los.",
-    "source_id": "phb-2014"
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "nature",
+    "note": "Escolha um truque da lista de Druida; ele passa a contar como truque de clérigo.",
+    "minimum_level": 1
   },
   {
     "spell_id": "shillelagh",
-    "class_id": "warlock",
-    "type": "special_access",
-    "feature_id": "pact-of-the-tome",
-    "feature_name": "Dádiva do Pacto — Pacto do Tomo",
-    "note": "O Bruxo pode escolher este truque se ele constar da lista de qualquer classe; escolha três truques no total. O Livro das Sombras deve estar com você para conjurá-los.",
-    "source_id": "phb-2014"
-  },
-  {
-    "spell_id": "shocking-grasp",
-    "class_id": "warlock",
-    "type": "special_access",
-    "feature_id": "pact-of-the-tome",
-    "feature_name": "Dádiva do Pacto — Pacto do Tomo",
-    "note": "O Bruxo pode escolher este truque se ele constar da lista de qualquer classe; escolha três truques no total. O Livro das Sombras deve estar com você para conjurá-los.",
-    "source_id": "phb-2014"
-  },
-  {
-    "spell_id": "spare-the-dying",
-    "class_id": "warlock",
-    "type": "special_access",
-    "feature_id": "pact-of-the-tome",
-    "feature_name": "Dádiva do Pacto — Pacto do Tomo",
-    "note": "O Bruxo pode escolher este truque se ele constar da lista de qualquer classe; escolha três truques no total. O Livro das Sombras deve estar com você para conjurá-los.",
-    "source_id": "phb-2014"
-  },
-  {
-    "spell_id": "thaumaturgy",
-    "class_id": "warlock",
-    "type": "special_access",
-    "feature_id": "pact-of-the-tome",
-    "feature_name": "Dádiva do Pacto — Pacto do Tomo",
-    "note": "O Bruxo pode escolher este truque se ele constar da lista de qualquer classe; escolha três truques no total. O Livro das Sombras deve estar com você para conjurá-los.",
-    "source_id": "phb-2014"
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "nature",
+    "note": "Escolha um truque da lista de Druida; ele passa a contar como truque de clérigo.",
+    "minimum_level": 1
   },
   {
     "spell_id": "thorn-whip",
-    "class_id": "warlock",
-    "type": "special_access",
-    "feature_id": "pact-of-the-tome",
-    "feature_name": "Dádiva do Pacto — Pacto do Tomo",
-    "note": "O Bruxo pode escolher este truque se ele constar da lista de qualquer classe; escolha três truques no total. O Livro das Sombras deve estar com você para conjurá-los.",
-    "source_id": "phb-2014"
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "nature",
+    "note": "Escolha um truque da lista de Druida; ele passa a contar como truque de clérigo.",
+    "minimum_level": 1
   },
   {
-    "spell_id": "vicious-mockery",
-    "class_id": "warlock",
-    "type": "special_access",
-    "feature_id": "pact-of-the-tome",
-    "feature_name": "Dádiva do Pacto — Pacto do Tomo",
-    "note": "O Bruxo pode escolher este truque se ele constar da lista de qualquer classe; escolha três truques no total. O Livro das Sombras deve estar com você para conjurá-los.",
-    "source_id": "phb-2014"
+    "spell_id": "thunderclap",
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "nature",
+    "note": "Escolha um truque da lista de Druida; ele passa a contar como truque de clérigo.",
+    "minimum_level": 1
   },
   {
-    "spell_id": "word-of-radiance",
-    "class_id": "warlock",
-    "type": "special_access",
-    "feature_id": "pact-of-the-tome",
-    "feature_name": "Dádiva do Pacto — Pacto do Tomo",
-    "note": "O Bruxo pode escolher este truque se ele constar da lista de qualquer classe; escolha três truques no total. O Livro das Sombras deve estar com você para conjurá-los.",
-    "source_id": "phb-2014"
+    "spell_id": "acid-splash",
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "arcana-domain",
+    "note": "O Domínio da Arcana permite escolher dois truques da lista de Mago; eles contam como truques de clérigo.",
+    "minimum_level": 1
+  },
+  {
+    "spell_id": "blade-ward",
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "arcana-domain",
+    "note": "O Domínio da Arcana permite escolher dois truques da lista de Mago; eles contam como truques de clérigo.",
+    "minimum_level": 1
+  },
+  {
+    "spell_id": "booming-blade",
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "arcana-domain",
+    "note": "O Domínio da Arcana permite escolher dois truques da lista de Mago; eles contam como truques de clérigo.",
+    "minimum_level": 1
+  },
+  {
+    "spell_id": "chill-touch",
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "arcana-domain",
+    "note": "O Domínio da Arcana permite escolher dois truques da lista de Mago; eles contam como truques de clérigo.",
+    "minimum_level": 1
+  },
+  {
+    "spell_id": "control-flames",
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "arcana-domain",
+    "note": "O Domínio da Arcana permite escolher dois truques da lista de Mago; eles contam como truques de clérigo.",
+    "minimum_level": 1
+  },
+  {
+    "spell_id": "create-bonfire",
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "arcana-domain",
+    "note": "O Domínio da Arcana permite escolher dois truques da lista de Mago; eles contam como truques de clérigo.",
+    "minimum_level": 1
+  },
+  {
+    "spell_id": "dancing-lights",
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "arcana-domain",
+    "note": "O Domínio da Arcana permite escolher dois truques da lista de Mago; eles contam como truques de clérigo.",
+    "minimum_level": 1
+  },
+  {
+    "spell_id": "fire-bolt",
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "arcana-domain",
+    "note": "O Domínio da Arcana permite escolher dois truques da lista de Mago; eles contam como truques de clérigo.",
+    "minimum_level": 1
+  },
+  {
+    "spell_id": "friends",
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "arcana-domain",
+    "note": "O Domínio da Arcana permite escolher dois truques da lista de Mago; eles contam como truques de clérigo.",
+    "minimum_level": 1
+  },
+  {
+    "spell_id": "frostbite",
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "arcana-domain",
+    "note": "O Domínio da Arcana permite escolher dois truques da lista de Mago; eles contam como truques de clérigo.",
+    "minimum_level": 1
+  },
+  {
+    "spell_id": "green-flame-blade",
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "arcana-domain",
+    "note": "O Domínio da Arcana permite escolher dois truques da lista de Mago; eles contam como truques de clérigo.",
+    "minimum_level": 1
+  },
+  {
+    "spell_id": "gust",
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "arcana-domain",
+    "note": "O Domínio da Arcana permite escolher dois truques da lista de Mago; eles contam como truques de clérigo.",
+    "minimum_level": 1
+  },
+  {
+    "spell_id": "infestation",
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "arcana-domain",
+    "note": "O Domínio da Arcana permite escolher dois truques da lista de Mago; eles contam como truques de clérigo.",
+    "minimum_level": 1
+  },
+  {
+    "spell_id": "light",
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "arcana-domain",
+    "note": "O Domínio da Arcana permite escolher dois truques da lista de Mago; eles contam como truques de clérigo.",
+    "minimum_level": 1
+  },
+  {
+    "spell_id": "lightning-lure",
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "arcana-domain",
+    "note": "O Domínio da Arcana permite escolher dois truques da lista de Mago; eles contam como truques de clérigo.",
+    "minimum_level": 1
+  },
+  {
+    "spell_id": "mage-hand",
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "arcana-domain",
+    "note": "O Domínio da Arcana permite escolher dois truques da lista de Mago; eles contam como truques de clérigo.",
+    "minimum_level": 1
+  },
+  {
+    "spell_id": "mending",
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "arcana-domain",
+    "note": "O Domínio da Arcana permite escolher dois truques da lista de Mago; eles contam como truques de clérigo.",
+    "minimum_level": 1
+  },
+  {
+    "spell_id": "message",
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "arcana-domain",
+    "note": "O Domínio da Arcana permite escolher dois truques da lista de Mago; eles contam como truques de clérigo.",
+    "minimum_level": 1
+  },
+  {
+    "spell_id": "mind-sliver",
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "arcana-domain",
+    "note": "O Domínio da Arcana permite escolher dois truques da lista de Mago; eles contam como truques de clérigo.",
+    "minimum_level": 1
+  },
+  {
+    "spell_id": "minor-illusion",
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "arcana-domain",
+    "note": "O Domínio da Arcana permite escolher dois truques da lista de Mago; eles contam como truques de clérigo.",
+    "minimum_level": 1
+  },
+  {
+    "spell_id": "mold-earth",
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "arcana-domain",
+    "note": "O Domínio da Arcana permite escolher dois truques da lista de Mago; eles contam como truques de clérigo.",
+    "minimum_level": 1
+  },
+  {
+    "spell_id": "poison-spray",
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "arcana-domain",
+    "note": "O Domínio da Arcana permite escolher dois truques da lista de Mago; eles contam como truques de clérigo.",
+    "minimum_level": 1
+  },
+  {
+    "spell_id": "prestidigitation",
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "arcana-domain",
+    "note": "O Domínio da Arcana permite escolher dois truques da lista de Mago; eles contam como truques de clérigo.",
+    "minimum_level": 1
+  },
+  {
+    "spell_id": "ray-of-frost",
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "arcana-domain",
+    "note": "O Domínio da Arcana permite escolher dois truques da lista de Mago; eles contam como truques de clérigo.",
+    "minimum_level": 1
+  },
+  {
+    "spell_id": "shape-water",
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "arcana-domain",
+    "note": "O Domínio da Arcana permite escolher dois truques da lista de Mago; eles contam como truques de clérigo.",
+    "minimum_level": 1
+  },
+  {
+    "spell_id": "shocking-grasp",
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "arcana-domain",
+    "note": "O Domínio da Arcana permite escolher dois truques da lista de Mago; eles contam como truques de clérigo.",
+    "minimum_level": 1
+  },
+  {
+    "spell_id": "sword-burst",
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "arcana-domain",
+    "note": "O Domínio da Arcana permite escolher dois truques da lista de Mago; eles contam como truques de clérigo.",
+    "minimum_level": 1
+  },
+  {
+    "spell_id": "thunderclap",
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "arcana-domain",
+    "note": "O Domínio da Arcana permite escolher dois truques da lista de Mago; eles contam como truques de clérigo.",
+    "minimum_level": 1
+  },
+  {
+    "spell_id": "toll-the-dead",
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "arcana-domain",
+    "note": "O Domínio da Arcana permite escolher dois truques da lista de Mago; eles contam como truques de clérigo.",
+    "minimum_level": 1
+  },
+  {
+    "spell_id": "true-strike",
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "arcana-domain",
+    "note": "O Domínio da Arcana permite escolher dois truques da lista de Mago; eles contam como truques de clérigo.",
+    "minimum_level": 1
+  },
+  {
+    "spell_id": "chill-touch",
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "death-domain",
+    "note": "O Domínio da Morte permite escolher um truque de necromancia de qualquer lista.",
+    "minimum_level": 1
   },
   {
     "spell_id": "sapping-sting",
-    "class_id": "wizard",
-    "subclass_id": "chronurgy-magic",
-    "type": "special_access",
-    "feature_id": "dunamancy-spells",
-    "feature_name": "Dunamancia — Cronurgia",
-    "note": "Truque de Dunamancia disponível à tradição de Cronurgia; outras classes dependem da autorização do Mestre.",
-    "source_id": "wildemount-2020"
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "death-domain",
+    "note": "O Domínio da Morte permite escolher um truque de necromancia de qualquer lista.",
+    "minimum_level": 1
   },
   {
-    "spell_id": "sapping-sting",
-    "class_id": "wizard",
-    "subclass_id": "graviturgy-magic",
-    "type": "special_access",
-    "feature_id": "dunamancy-spells",
-    "feature_name": "Dunamancia — Graviturquia",
-    "note": "Truque de Dunamancia disponível à tradição de Graviturquia; outras classes dependem da autorização do Mestre.",
-    "source_id": "wildemount-2020"
+    "spell_id": "spare-the-dying",
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "death-domain",
+    "note": "O Domínio da Morte permite escolher um truque de necromancia de qualquer lista.",
+    "minimum_level": 1
   },
   {
-    "spell_id": "sapping-sting",
-    "class_id": "warlock",
+    "spell_id": "toll-the-dead",
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "death-domain",
+    "note": "O Domínio da Morte permite escolher um truque de necromancia de qualquer lista.",
+    "minimum_level": 1
+  },
+  {
+    "spell_id": "acid-splash",
+    "class_id": "fighter",
+    "type": "subclass_option",
+    "subclass_id": "eldritch-knight",
+    "note": "O Cavaleiro Arcano escolhe truques da lista de Mago; são considerados magias de guerreiro.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "blade-ward",
+    "class_id": "fighter",
+    "type": "subclass_option",
+    "subclass_id": "eldritch-knight",
+    "note": "O Cavaleiro Arcano escolhe truques da lista de Mago; são considerados magias de guerreiro.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "booming-blade",
+    "class_id": "fighter",
+    "type": "subclass_option",
+    "subclass_id": "eldritch-knight",
+    "note": "O Cavaleiro Arcano escolhe truques da lista de Mago; são considerados magias de guerreiro.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "chill-touch",
+    "class_id": "fighter",
+    "type": "subclass_option",
+    "subclass_id": "eldritch-knight",
+    "note": "O Cavaleiro Arcano escolhe truques da lista de Mago; são considerados magias de guerreiro.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "control-flames",
+    "class_id": "fighter",
+    "type": "subclass_option",
+    "subclass_id": "eldritch-knight",
+    "note": "O Cavaleiro Arcano escolhe truques da lista de Mago; são considerados magias de guerreiro.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "create-bonfire",
+    "class_id": "fighter",
+    "type": "subclass_option",
+    "subclass_id": "eldritch-knight",
+    "note": "O Cavaleiro Arcano escolhe truques da lista de Mago; são considerados magias de guerreiro.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "dancing-lights",
+    "class_id": "fighter",
+    "type": "subclass_option",
+    "subclass_id": "eldritch-knight",
+    "note": "O Cavaleiro Arcano escolhe truques da lista de Mago; são considerados magias de guerreiro.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "fire-bolt",
+    "class_id": "fighter",
+    "type": "subclass_option",
+    "subclass_id": "eldritch-knight",
+    "note": "O Cavaleiro Arcano escolhe truques da lista de Mago; são considerados magias de guerreiro.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "friends",
+    "class_id": "fighter",
+    "type": "subclass_option",
+    "subclass_id": "eldritch-knight",
+    "note": "O Cavaleiro Arcano escolhe truques da lista de Mago; são considerados magias de guerreiro.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "frostbite",
+    "class_id": "fighter",
+    "type": "subclass_option",
+    "subclass_id": "eldritch-knight",
+    "note": "O Cavaleiro Arcano escolhe truques da lista de Mago; são considerados magias de guerreiro.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "green-flame-blade",
+    "class_id": "fighter",
+    "type": "subclass_option",
+    "subclass_id": "eldritch-knight",
+    "note": "O Cavaleiro Arcano escolhe truques da lista de Mago; são considerados magias de guerreiro.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "gust",
+    "class_id": "fighter",
+    "type": "subclass_option",
+    "subclass_id": "eldritch-knight",
+    "note": "O Cavaleiro Arcano escolhe truques da lista de Mago; são considerados magias de guerreiro.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "infestation",
+    "class_id": "fighter",
+    "type": "subclass_option",
+    "subclass_id": "eldritch-knight",
+    "note": "O Cavaleiro Arcano escolhe truques da lista de Mago; são considerados magias de guerreiro.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "light",
+    "class_id": "fighter",
+    "type": "subclass_option",
+    "subclass_id": "eldritch-knight",
+    "note": "O Cavaleiro Arcano escolhe truques da lista de Mago; são considerados magias de guerreiro.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "lightning-lure",
+    "class_id": "fighter",
+    "type": "subclass_option",
+    "subclass_id": "eldritch-knight",
+    "note": "O Cavaleiro Arcano escolhe truques da lista de Mago; são considerados magias de guerreiro.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "mage-hand",
+    "class_id": "fighter",
+    "type": "subclass_option",
+    "subclass_id": "eldritch-knight",
+    "note": "O Cavaleiro Arcano escolhe truques da lista de Mago; são considerados magias de guerreiro.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "mending",
+    "class_id": "fighter",
+    "type": "subclass_option",
+    "subclass_id": "eldritch-knight",
+    "note": "O Cavaleiro Arcano escolhe truques da lista de Mago; são considerados magias de guerreiro.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "message",
+    "class_id": "fighter",
+    "type": "subclass_option",
+    "subclass_id": "eldritch-knight",
+    "note": "O Cavaleiro Arcano escolhe truques da lista de Mago; são considerados magias de guerreiro.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "mind-sliver",
+    "class_id": "fighter",
+    "type": "subclass_option",
+    "subclass_id": "eldritch-knight",
+    "note": "O Cavaleiro Arcano escolhe truques da lista de Mago; são considerados magias de guerreiro.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "minor-illusion",
+    "class_id": "fighter",
+    "type": "subclass_option",
+    "subclass_id": "eldritch-knight",
+    "note": "O Cavaleiro Arcano escolhe truques da lista de Mago; são considerados magias de guerreiro.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "mold-earth",
+    "class_id": "fighter",
+    "type": "subclass_option",
+    "subclass_id": "eldritch-knight",
+    "note": "O Cavaleiro Arcano escolhe truques da lista de Mago; são considerados magias de guerreiro.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "poison-spray",
+    "class_id": "fighter",
+    "type": "subclass_option",
+    "subclass_id": "eldritch-knight",
+    "note": "O Cavaleiro Arcano escolhe truques da lista de Mago; são considerados magias de guerreiro.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "prestidigitation",
+    "class_id": "fighter",
+    "type": "subclass_option",
+    "subclass_id": "eldritch-knight",
+    "note": "O Cavaleiro Arcano escolhe truques da lista de Mago; são considerados magias de guerreiro.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "ray-of-frost",
+    "class_id": "fighter",
+    "type": "subclass_option",
+    "subclass_id": "eldritch-knight",
+    "note": "O Cavaleiro Arcano escolhe truques da lista de Mago; são considerados magias de guerreiro.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "shape-water",
+    "class_id": "fighter",
+    "type": "subclass_option",
+    "subclass_id": "eldritch-knight",
+    "note": "O Cavaleiro Arcano escolhe truques da lista de Mago; são considerados magias de guerreiro.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "shocking-grasp",
+    "class_id": "fighter",
+    "type": "subclass_option",
+    "subclass_id": "eldritch-knight",
+    "note": "O Cavaleiro Arcano escolhe truques da lista de Mago; são considerados magias de guerreiro.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "sword-burst",
+    "class_id": "fighter",
+    "type": "subclass_option",
+    "subclass_id": "eldritch-knight",
+    "note": "O Cavaleiro Arcano escolhe truques da lista de Mago; são considerados magias de guerreiro.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "thunderclap",
+    "class_id": "fighter",
+    "type": "subclass_option",
+    "subclass_id": "eldritch-knight",
+    "note": "O Cavaleiro Arcano escolhe truques da lista de Mago; são considerados magias de guerreiro.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "toll-the-dead",
+    "class_id": "fighter",
+    "type": "subclass_option",
+    "subclass_id": "eldritch-knight",
+    "note": "O Cavaleiro Arcano escolhe truques da lista de Mago; são considerados magias de guerreiro.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "true-strike",
+    "class_id": "fighter",
+    "type": "subclass_option",
+    "subclass_id": "eldritch-knight",
+    "note": "O Cavaleiro Arcano escolhe truques da lista de Mago; são considerados magias de guerreiro.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "acid-splash",
+    "class_id": "rogue",
+    "type": "subclass_option",
+    "subclass_id": "arcane-trickster",
+    "note": "O Trapaceiro Arcano escolhe truques da lista de Mago: dois devem ser de Ilusão ou Encantamento; o terceiro pode ser de qualquer escola.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "blade-ward",
+    "class_id": "rogue",
+    "type": "subclass_option",
+    "subclass_id": "arcane-trickster",
+    "note": "O Trapaceiro Arcano escolhe truques da lista de Mago: dois devem ser de Ilusão ou Encantamento; o terceiro pode ser de qualquer escola.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "booming-blade",
+    "class_id": "rogue",
+    "type": "subclass_option",
+    "subclass_id": "arcane-trickster",
+    "note": "O Trapaceiro Arcano escolhe truques da lista de Mago: dois devem ser de Ilusão ou Encantamento; o terceiro pode ser de qualquer escola.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "chill-touch",
+    "class_id": "rogue",
+    "type": "subclass_option",
+    "subclass_id": "arcane-trickster",
+    "note": "O Trapaceiro Arcano escolhe truques da lista de Mago: dois devem ser de Ilusão ou Encantamento; o terceiro pode ser de qualquer escola.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "control-flames",
+    "class_id": "rogue",
+    "type": "subclass_option",
+    "subclass_id": "arcane-trickster",
+    "note": "O Trapaceiro Arcano escolhe truques da lista de Mago: dois devem ser de Ilusão ou Encantamento; o terceiro pode ser de qualquer escola.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "create-bonfire",
+    "class_id": "rogue",
+    "type": "subclass_option",
+    "subclass_id": "arcane-trickster",
+    "note": "O Trapaceiro Arcano escolhe truques da lista de Mago: dois devem ser de Ilusão ou Encantamento; o terceiro pode ser de qualquer escola.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "dancing-lights",
+    "class_id": "rogue",
+    "type": "subclass_option",
+    "subclass_id": "arcane-trickster",
+    "note": "O Trapaceiro Arcano escolhe truques da lista de Mago: dois devem ser de Ilusão ou Encantamento; o terceiro pode ser de qualquer escola.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "fire-bolt",
+    "class_id": "rogue",
+    "type": "subclass_option",
+    "subclass_id": "arcane-trickster",
+    "note": "O Trapaceiro Arcano escolhe truques da lista de Mago: dois devem ser de Ilusão ou Encantamento; o terceiro pode ser de qualquer escola.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "friends",
+    "class_id": "rogue",
+    "type": "subclass_option",
+    "subclass_id": "arcane-trickster",
+    "note": "O Trapaceiro Arcano escolhe truques da lista de Mago: dois devem ser de Ilusão ou Encantamento; o terceiro pode ser de qualquer escola.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "frostbite",
+    "class_id": "rogue",
+    "type": "subclass_option",
+    "subclass_id": "arcane-trickster",
+    "note": "O Trapaceiro Arcano escolhe truques da lista de Mago: dois devem ser de Ilusão ou Encantamento; o terceiro pode ser de qualquer escola.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "green-flame-blade",
+    "class_id": "rogue",
+    "type": "subclass_option",
+    "subclass_id": "arcane-trickster",
+    "note": "O Trapaceiro Arcano escolhe truques da lista de Mago: dois devem ser de Ilusão ou Encantamento; o terceiro pode ser de qualquer escola.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "gust",
+    "class_id": "rogue",
+    "type": "subclass_option",
+    "subclass_id": "arcane-trickster",
+    "note": "O Trapaceiro Arcano escolhe truques da lista de Mago: dois devem ser de Ilusão ou Encantamento; o terceiro pode ser de qualquer escola.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "infestation",
+    "class_id": "rogue",
+    "type": "subclass_option",
+    "subclass_id": "arcane-trickster",
+    "note": "O Trapaceiro Arcano escolhe truques da lista de Mago: dois devem ser de Ilusão ou Encantamento; o terceiro pode ser de qualquer escola.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "light",
+    "class_id": "rogue",
+    "type": "subclass_option",
+    "subclass_id": "arcane-trickster",
+    "note": "O Trapaceiro Arcano escolhe truques da lista de Mago: dois devem ser de Ilusão ou Encantamento; o terceiro pode ser de qualquer escola.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "lightning-lure",
+    "class_id": "rogue",
+    "type": "subclass_option",
+    "subclass_id": "arcane-trickster",
+    "note": "O Trapaceiro Arcano escolhe truques da lista de Mago: dois devem ser de Ilusão ou Encantamento; o terceiro pode ser de qualquer escola.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "mage-hand",
+    "class_id": "rogue",
+    "type": "subclass_option",
+    "subclass_id": "arcane-trickster",
+    "note": "O Trapaceiro Arcano escolhe truques da lista de Mago: dois devem ser de Ilusão ou Encantamento; o terceiro pode ser de qualquer escola.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "mending",
+    "class_id": "rogue",
+    "type": "subclass_option",
+    "subclass_id": "arcane-trickster",
+    "note": "O Trapaceiro Arcano escolhe truques da lista de Mago: dois devem ser de Ilusão ou Encantamento; o terceiro pode ser de qualquer escola.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "message",
+    "class_id": "rogue",
+    "type": "subclass_option",
+    "subclass_id": "arcane-trickster",
+    "note": "O Trapaceiro Arcano escolhe truques da lista de Mago: dois devem ser de Ilusão ou Encantamento; o terceiro pode ser de qualquer escola.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "mind-sliver",
+    "class_id": "rogue",
+    "type": "subclass_option",
+    "subclass_id": "arcane-trickster",
+    "note": "O Trapaceiro Arcano escolhe truques da lista de Mago: dois devem ser de Ilusão ou Encantamento; o terceiro pode ser de qualquer escola.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "minor-illusion",
+    "class_id": "rogue",
+    "type": "subclass_option",
+    "subclass_id": "arcane-trickster",
+    "note": "O Trapaceiro Arcano escolhe truques da lista de Mago: dois devem ser de Ilusão ou Encantamento; o terceiro pode ser de qualquer escola.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "mold-earth",
+    "class_id": "rogue",
+    "type": "subclass_option",
+    "subclass_id": "arcane-trickster",
+    "note": "O Trapaceiro Arcano escolhe truques da lista de Mago: dois devem ser de Ilusão ou Encantamento; o terceiro pode ser de qualquer escola.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "poison-spray",
+    "class_id": "rogue",
+    "type": "subclass_option",
+    "subclass_id": "arcane-trickster",
+    "note": "O Trapaceiro Arcano escolhe truques da lista de Mago: dois devem ser de Ilusão ou Encantamento; o terceiro pode ser de qualquer escola.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "prestidigitation",
+    "class_id": "rogue",
+    "type": "subclass_option",
+    "subclass_id": "arcane-trickster",
+    "note": "O Trapaceiro Arcano escolhe truques da lista de Mago: dois devem ser de Ilusão ou Encantamento; o terceiro pode ser de qualquer escola.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "ray-of-frost",
+    "class_id": "rogue",
+    "type": "subclass_option",
+    "subclass_id": "arcane-trickster",
+    "note": "O Trapaceiro Arcano escolhe truques da lista de Mago: dois devem ser de Ilusão ou Encantamento; o terceiro pode ser de qualquer escola.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "shape-water",
+    "class_id": "rogue",
+    "type": "subclass_option",
+    "subclass_id": "arcane-trickster",
+    "note": "O Trapaceiro Arcano escolhe truques da lista de Mago: dois devem ser de Ilusão ou Encantamento; o terceiro pode ser de qualquer escola.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "shocking-grasp",
+    "class_id": "rogue",
+    "type": "subclass_option",
+    "subclass_id": "arcane-trickster",
+    "note": "O Trapaceiro Arcano escolhe truques da lista de Mago: dois devem ser de Ilusão ou Encantamento; o terceiro pode ser de qualquer escola.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "sword-burst",
+    "class_id": "rogue",
+    "type": "subclass_option",
+    "subclass_id": "arcane-trickster",
+    "note": "O Trapaceiro Arcano escolhe truques da lista de Mago: dois devem ser de Ilusão ou Encantamento; o terceiro pode ser de qualquer escola.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "thunderclap",
+    "class_id": "rogue",
+    "type": "subclass_option",
+    "subclass_id": "arcane-trickster",
+    "note": "O Trapaceiro Arcano escolhe truques da lista de Mago: dois devem ser de Ilusão ou Encantamento; o terceiro pode ser de qualquer escola.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "toll-the-dead",
+    "class_id": "rogue",
+    "type": "subclass_option",
+    "subclass_id": "arcane-trickster",
+    "note": "O Trapaceiro Arcano escolhe truques da lista de Mago: dois devem ser de Ilusão ou Encantamento; o terceiro pode ser de qualquer escola.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "true-strike",
+    "class_id": "rogue",
+    "type": "subclass_option",
+    "subclass_id": "arcane-trickster",
+    "note": "O Trapaceiro Arcano escolhe truques da lista de Mago: dois devem ser de Ilusão ou Encantamento; o terceiro pode ser de qualquer escola.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "acid-splash",
+    "class_id": "bard",
     "type": "special_access",
-    "feature_id": "pact-of-the-tome",
-    "feature_name": "Dádiva do Pacto — Pacto do Tomo",
-    "note": "A lista de opções do Pacto do Tomo pode incluir este truque de Dunamancia, sujeito às restrições do livro e ao Mestre.",
-    "source_id": "wildemount-2020"
+    "subclass_id": "lore",
+    "note": "Magias Secretas: pode escolher truques de qualquer lista entre as magias adicionais aprendidas; sujeito ao limite de escolhas da característica.",
+    "minimum_level": 6
+  },
+  {
+    "spell_id": "blade-ward",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "note": "Magias Secretas: pode escolher truques de qualquer lista entre as magias adicionais aprendidas; sujeito ao limite de escolhas da característica.",
+    "minimum_level": 6
+  },
+  {
+    "spell_id": "booming-blade",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "note": "Magias Secretas: pode escolher truques de qualquer lista entre as magias adicionais aprendidas; sujeito ao limite de escolhas da característica.",
+    "minimum_level": 6
+  },
+  {
+    "spell_id": "chill-touch",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "note": "Magias Secretas: pode escolher truques de qualquer lista entre as magias adicionais aprendidas; sujeito ao limite de escolhas da característica.",
+    "minimum_level": 6
+  },
+  {
+    "spell_id": "control-flames",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "note": "Magias Secretas: pode escolher truques de qualquer lista entre as magias adicionais aprendidas; sujeito ao limite de escolhas da característica.",
+    "minimum_level": 6
+  },
+  {
+    "spell_id": "create-bonfire",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "note": "Magias Secretas: pode escolher truques de qualquer lista entre as magias adicionais aprendidas; sujeito ao limite de escolhas da característica.",
+    "minimum_level": 6
+  },
+  {
+    "spell_id": "dancing-lights",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "note": "Magias Secretas: pode escolher truques de qualquer lista entre as magias adicionais aprendidas; sujeito ao limite de escolhas da característica.",
+    "minimum_level": 6
+  },
+  {
+    "spell_id": "druidcraft",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "note": "Magias Secretas: pode escolher truques de qualquer lista entre as magias adicionais aprendidas; sujeito ao limite de escolhas da característica.",
+    "minimum_level": 6
+  },
+  {
+    "spell_id": "eldritch-blast",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "note": "Magias Secretas: pode escolher truques de qualquer lista entre as magias adicionais aprendidas; sujeito ao limite de escolhas da característica.",
+    "minimum_level": 6
   },
   {
     "spell_id": "encode-thoughts",
-    "class_id": null,
+    "class_id": "bard",
     "type": "special_access",
-    "feature_id": "dimir-guild",
-    "feature_name": "Acesso da Casa Dimir",
-    "note": "Truque de cenário de Guildmasters' Guide to Ravnica; não consta de uma lista normal de classe.",
-    "source_id": "ggr-2018"
+    "subclass_id": "lore",
+    "note": "Magias Secretas: pode escolher truques de qualquer lista entre as magias adicionais aprendidas; sujeito ao limite de escolhas da característica.",
+    "minimum_level": 6
   },
   {
-    "spell_id": "booming-blade",
-    "class_id": "sorcerer",
-    "type": "class_list",
-    "source_id": "scag-2015",
-    "note": "Regras e texto atualizados conforme a errata oficial do Sword Coast Adventurer's Guide e a reimpressão em Tasha."
+    "spell_id": "fire-bolt",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "note": "Magias Secretas: pode escolher truques de qualquer lista entre as magias adicionais aprendidas; sujeito ao limite de escolhas da característica.",
+    "minimum_level": 6
   },
   {
-    "spell_id": "booming-blade",
-    "class_id": "warlock",
-    "type": "class_list",
-    "source_id": "scag-2015",
-    "note": "Regras e texto atualizados conforme a errata oficial do Sword Coast Adventurer's Guide e a reimpressão em Tasha."
+    "spell_id": "friends",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "note": "Magias Secretas: pode escolher truques de qualquer lista entre as magias adicionais aprendidas; sujeito ao limite de escolhas da característica.",
+    "minimum_level": 6
   },
   {
-    "spell_id": "booming-blade",
-    "class_id": "wizard",
-    "type": "class_list",
-    "source_id": "scag-2015",
-    "note": "Regras e texto atualizados conforme a errata oficial do Sword Coast Adventurer's Guide e a reimpressão em Tasha."
-  },
-  {
-    "spell_id": "green-flame-blade",
-    "class_id": "sorcerer",
-    "type": "class_list",
-    "source_id": "scag-2015",
-    "note": "Regras e texto atualizados conforme a errata oficial do Sword Coast Adventurer's Guide e a reimpressão em Tasha."
+    "spell_id": "frostbite",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "note": "Magias Secretas: pode escolher truques de qualquer lista entre as magias adicionais aprendidas; sujeito ao limite de escolhas da característica.",
+    "minimum_level": 6
   },
   {
     "spell_id": "green-flame-blade",
-    "class_id": "warlock",
-    "type": "class_list",
-    "source_id": "scag-2015",
-    "note": "Regras e texto atualizados conforme a errata oficial do Sword Coast Adventurer's Guide e a reimpressão em Tasha."
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "note": "Magias Secretas: pode escolher truques de qualquer lista entre as magias adicionais aprendidas; sujeito ao limite de escolhas da característica.",
+    "minimum_level": 6
   },
   {
-    "spell_id": "green-flame-blade",
-    "class_id": "wizard",
-    "type": "class_list",
-    "source_id": "scag-2015",
-    "note": "Regras e texto atualizados conforme a errata oficial do Sword Coast Adventurer's Guide e a reimpressão em Tasha."
+    "spell_id": "guidance",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "note": "Magias Secretas: pode escolher truques de qualquer lista entre as magias adicionais aprendidas; sujeito ao limite de escolhas da característica.",
+    "minimum_level": 6
+  },
+  {
+    "spell_id": "gust",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "note": "Magias Secretas: pode escolher truques de qualquer lista entre as magias adicionais aprendidas; sujeito ao limite de escolhas da característica.",
+    "minimum_level": 6
+  },
+  {
+    "spell_id": "infestation",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "note": "Magias Secretas: pode escolher truques de qualquer lista entre as magias adicionais aprendidas; sujeito ao limite de escolhas da característica.",
+    "minimum_level": 6
+  },
+  {
+    "spell_id": "light",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "note": "Magias Secretas: pode escolher truques de qualquer lista entre as magias adicionais aprendidas; sujeito ao limite de escolhas da característica.",
+    "minimum_level": 6
   },
   {
     "spell_id": "lightning-lure",
-    "class_id": "sorcerer",
-    "type": "class_list",
-    "source_id": "scag-2015",
-    "note": "Regras e texto atualizados conforme a errata oficial do Sword Coast Adventurer's Guide e a reimpressão em Tasha."
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "note": "Magias Secretas: pode escolher truques de qualquer lista entre as magias adicionais aprendidas; sujeito ao limite de escolhas da característica.",
+    "minimum_level": 6
   },
   {
-    "spell_id": "lightning-lure",
-    "class_id": "warlock",
-    "type": "class_list",
-    "source_id": "scag-2015",
-    "note": "Regras e texto atualizados conforme a errata oficial do Sword Coast Adventurer's Guide e a reimpressão em Tasha."
+    "spell_id": "mage-hand",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "note": "Magias Secretas: pode escolher truques de qualquer lista entre as magias adicionais aprendidas; sujeito ao limite de escolhas da característica.",
+    "minimum_level": 6
   },
   {
-    "spell_id": "lightning-lure",
-    "class_id": "wizard",
-    "type": "class_list",
-    "source_id": "scag-2015",
-    "note": "Regras e texto atualizados conforme a errata oficial do Sword Coast Adventurer's Guide e a reimpressão em Tasha."
+    "spell_id": "magic-stone",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "note": "Magias Secretas: pode escolher truques de qualquer lista entre as magias adicionais aprendidas; sujeito ao limite de escolhas da característica.",
+    "minimum_level": 6
   },
   {
-    "spell_id": "sword-burst",
-    "class_id": "sorcerer",
-    "type": "class_list",
-    "source_id": "scag-2015",
-    "note": "Regras e texto atualizados conforme a errata oficial do Sword Coast Adventurer's Guide e a reimpressão em Tasha."
+    "spell_id": "mending",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "note": "Magias Secretas: pode escolher truques de qualquer lista entre as magias adicionais aprendidas; sujeito ao limite de escolhas da característica.",
+    "minimum_level": 6
   },
   {
-    "spell_id": "sword-burst",
-    "class_id": "warlock",
-    "type": "class_list",
-    "source_id": "scag-2015",
-    "note": "Regras e texto atualizados conforme a errata oficial do Sword Coast Adventurer's Guide e a reimpressão em Tasha."
-  },
-  {
-    "spell_id": "sword-burst",
-    "class_id": "wizard",
-    "type": "class_list",
-    "source_id": "scag-2015",
-    "note": "Regras e texto atualizados conforme a errata oficial do Sword Coast Adventurer's Guide e a reimpressão em Tasha."
-  },
-  {
-    "spell_id": "mind-sliver",
-    "class_id": "sorcerer",
-    "type": "expanded_list",
-    "source_id": "tasha-2020",
-    "note": "Magia adicionada à lista expandida desta classe em Tasha's Cauldron of Everything."
+    "spell_id": "message",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "note": "Magias Secretas: pode escolher truques de qualquer lista entre as magias adicionais aprendidas; sujeito ao limite de escolhas da característica.",
+    "minimum_level": 6
   },
   {
     "spell_id": "mind-sliver",
-    "class_id": "warlock",
-    "type": "expanded_list",
-    "source_id": "tasha-2020",
-    "note": "Magia adicionada à lista expandida desta classe em Tasha's Cauldron of Everything."
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "note": "Magias Secretas: pode escolher truques de qualquer lista entre as magias adicionais aprendidas; sujeito ao limite de escolhas da característica.",
+    "minimum_level": 6
   },
   {
-    "spell_id": "mind-sliver",
-    "class_id": "wizard",
-    "type": "expanded_list",
-    "source_id": "tasha-2020",
-    "note": "Magia adicionada à lista expandida desta classe em Tasha's Cauldron of Everything."
+    "spell_id": "minor-illusion",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "note": "Magias Secretas: pode escolher truques de qualquer lista entre as magias adicionais aprendidas; sujeito ao limite de escolhas da característica.",
+    "minimum_level": 6
+  },
+  {
+    "spell_id": "mold-earth",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "note": "Magias Secretas: pode escolher truques de qualquer lista entre as magias adicionais aprendidas; sujeito ao limite de escolhas da característica.",
+    "minimum_level": 6
+  },
+  {
+    "spell_id": "poison-spray",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "note": "Magias Secretas: pode escolher truques de qualquer lista entre as magias adicionais aprendidas; sujeito ao limite de escolhas da característica.",
+    "minimum_level": 6
+  },
+  {
+    "spell_id": "prestidigitation",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "note": "Magias Secretas: pode escolher truques de qualquer lista entre as magias adicionais aprendidas; sujeito ao limite de escolhas da característica.",
+    "minimum_level": 6
+  },
+  {
+    "spell_id": "primal-savagery",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "note": "Magias Secretas: pode escolher truques de qualquer lista entre as magias adicionais aprendidas; sujeito ao limite de escolhas da característica.",
+    "minimum_level": 6
+  },
+  {
+    "spell_id": "produce-flame",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "note": "Magias Secretas: pode escolher truques de qualquer lista entre as magias adicionais aprendidas; sujeito ao limite de escolhas da característica.",
+    "minimum_level": 6
+  },
+  {
+    "spell_id": "ray-of-frost",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "note": "Magias Secretas: pode escolher truques de qualquer lista entre as magias adicionais aprendidas; sujeito ao limite de escolhas da característica.",
+    "minimum_level": 6
+  },
+  {
+    "spell_id": "resistance",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "note": "Magias Secretas: pode escolher truques de qualquer lista entre as magias adicionais aprendidas; sujeito ao limite de escolhas da característica.",
+    "minimum_level": 6
+  },
+  {
+    "spell_id": "sacred-flame",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "note": "Magias Secretas: pode escolher truques de qualquer lista entre as magias adicionais aprendidas; sujeito ao limite de escolhas da característica.",
+    "minimum_level": 6
+  },
+  {
+    "spell_id": "sapping-sting",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "note": "Magias Secretas: pode escolher truques de qualquer lista entre as magias adicionais aprendidas; sujeito ao limite de escolhas da característica.",
+    "minimum_level": 6
+  },
+  {
+    "spell_id": "shape-water",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "note": "Magias Secretas: pode escolher truques de qualquer lista entre as magias adicionais aprendidas; sujeito ao limite de escolhas da característica.",
+    "minimum_level": 6
+  },
+  {
+    "spell_id": "shillelagh",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "note": "Magias Secretas: pode escolher truques de qualquer lista entre as magias adicionais aprendidas; sujeito ao limite de escolhas da característica.",
+    "minimum_level": 6
+  },
+  {
+    "spell_id": "shocking-grasp",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "note": "Magias Secretas: pode escolher truques de qualquer lista entre as magias adicionais aprendidas; sujeito ao limite de escolhas da característica.",
+    "minimum_level": 6
+  },
+  {
+    "spell_id": "spare-the-dying",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "note": "Magias Secretas: pode escolher truques de qualquer lista entre as magias adicionais aprendidas; sujeito ao limite de escolhas da característica.",
+    "minimum_level": 6
+  },
+  {
+    "spell_id": "sword-burst",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "note": "Magias Secretas: pode escolher truques de qualquer lista entre as magias adicionais aprendidas; sujeito ao limite de escolhas da característica.",
+    "minimum_level": 6
+  },
+  {
+    "spell_id": "thaumaturgy",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "note": "Magias Secretas: pode escolher truques de qualquer lista entre as magias adicionais aprendidas; sujeito ao limite de escolhas da característica.",
+    "minimum_level": 6
+  },
+  {
+    "spell_id": "thorn-whip",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "note": "Magias Secretas: pode escolher truques de qualquer lista entre as magias adicionais aprendidas; sujeito ao limite de escolhas da característica.",
+    "minimum_level": 6
+  },
+  {
+    "spell_id": "thunderclap",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "note": "Magias Secretas: pode escolher truques de qualquer lista entre as magias adicionais aprendidas; sujeito ao limite de escolhas da característica.",
+    "minimum_level": 6
+  },
+  {
+    "spell_id": "toll-the-dead",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "note": "Magias Secretas: pode escolher truques de qualquer lista entre as magias adicionais aprendidas; sujeito ao limite de escolhas da característica.",
+    "minimum_level": 6
+  },
+  {
+    "spell_id": "true-strike",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "note": "Magias Secretas: pode escolher truques de qualquer lista entre as magias adicionais aprendidas; sujeito ao limite de escolhas da característica.",
+    "minimum_level": 6
+  },
+  {
+    "spell_id": "vicious-mockery",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "note": "Magias Secretas: pode escolher truques de qualquer lista entre as magias adicionais aprendidas; sujeito ao limite de escolhas da característica.",
+    "minimum_level": 6
+  },
+  {
+    "spell_id": "word-of-radiance",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "note": "Magias Secretas: pode escolher truques de qualquer lista entre as magias adicionais aprendidas; sujeito ao limite de escolhas da característica.",
+    "minimum_level": 6
+  },
+  {
+    "spell_id": "acid-splash",
+    "class_id": "warlock",
+    "type": "special_access",
+    "subclass_id": "great-old-one",
+    "note": "Pacto do Tomo: escolha três truques de qualquer lista de classe; eles contam como truques de bruxo.",
+    "minimum_level": 3
   },
   {
     "spell_id": "blade-ward",
+    "class_id": "warlock",
+    "type": "special_access",
+    "subclass_id": "great-old-one",
+    "note": "Pacto do Tomo: escolha três truques de qualquer lista de classe; eles contam como truques de bruxo.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "booming-blade",
+    "class_id": "warlock",
+    "type": "special_access",
+    "subclass_id": "great-old-one",
+    "note": "Pacto do Tomo: escolha três truques de qualquer lista de classe; eles contam como truques de bruxo.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "chill-touch",
+    "class_id": "warlock",
+    "type": "special_access",
+    "subclass_id": "great-old-one",
+    "note": "Pacto do Tomo: escolha três truques de qualquer lista de classe; eles contam como truques de bruxo.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "control-flames",
+    "class_id": "warlock",
+    "type": "special_access",
+    "subclass_id": "great-old-one",
+    "note": "Pacto do Tomo: escolha três truques de qualquer lista de classe; eles contam como truques de bruxo.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "create-bonfire",
+    "class_id": "warlock",
+    "type": "special_access",
+    "subclass_id": "great-old-one",
+    "note": "Pacto do Tomo: escolha três truques de qualquer lista de classe; eles contam como truques de bruxo.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "dancing-lights",
+    "class_id": "warlock",
+    "type": "special_access",
+    "subclass_id": "great-old-one",
+    "note": "Pacto do Tomo: escolha três truques de qualquer lista de classe; eles contam como truques de bruxo.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "druidcraft",
+    "class_id": "warlock",
+    "type": "special_access",
+    "subclass_id": "great-old-one",
+    "note": "Pacto do Tomo: escolha três truques de qualquer lista de classe; eles contam como truques de bruxo.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "eldritch-blast",
+    "class_id": "warlock",
+    "type": "special_access",
+    "subclass_id": "great-old-one",
+    "note": "Pacto do Tomo: escolha três truques de qualquer lista de classe; eles contam como truques de bruxo.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "encode-thoughts",
+    "class_id": "warlock",
+    "type": "special_access",
+    "subclass_id": "great-old-one",
+    "note": "Pacto do Tomo: escolha três truques de qualquer lista de classe; eles contam como truques de bruxo.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "fire-bolt",
+    "class_id": "warlock",
+    "type": "special_access",
+    "subclass_id": "great-old-one",
+    "note": "Pacto do Tomo: escolha três truques de qualquer lista de classe; eles contam como truques de bruxo.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "friends",
+    "class_id": "warlock",
+    "type": "special_access",
+    "subclass_id": "great-old-one",
+    "note": "Pacto do Tomo: escolha três truques de qualquer lista de classe; eles contam como truques de bruxo.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "frostbite",
+    "class_id": "warlock",
+    "type": "special_access",
+    "subclass_id": "great-old-one",
+    "note": "Pacto do Tomo: escolha três truques de qualquer lista de classe; eles contam como truques de bruxo.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "green-flame-blade",
+    "class_id": "warlock",
+    "type": "special_access",
+    "subclass_id": "great-old-one",
+    "note": "Pacto do Tomo: escolha três truques de qualquer lista de classe; eles contam como truques de bruxo.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "guidance",
+    "class_id": "warlock",
+    "type": "special_access",
+    "subclass_id": "great-old-one",
+    "note": "Pacto do Tomo: escolha três truques de qualquer lista de classe; eles contam como truques de bruxo.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "gust",
+    "class_id": "warlock",
+    "type": "special_access",
+    "subclass_id": "great-old-one",
+    "note": "Pacto do Tomo: escolha três truques de qualquer lista de classe; eles contam como truques de bruxo.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "infestation",
+    "class_id": "warlock",
+    "type": "special_access",
+    "subclass_id": "great-old-one",
+    "note": "Pacto do Tomo: escolha três truques de qualquer lista de classe; eles contam como truques de bruxo.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "light",
+    "class_id": "warlock",
+    "type": "special_access",
+    "subclass_id": "great-old-one",
+    "note": "Pacto do Tomo: escolha três truques de qualquer lista de classe; eles contam como truques de bruxo.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "lightning-lure",
+    "class_id": "warlock",
+    "type": "special_access",
+    "subclass_id": "great-old-one",
+    "note": "Pacto do Tomo: escolha três truques de qualquer lista de classe; eles contam como truques de bruxo.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "mage-hand",
+    "class_id": "warlock",
+    "type": "special_access",
+    "subclass_id": "great-old-one",
+    "note": "Pacto do Tomo: escolha três truques de qualquer lista de classe; eles contam como truques de bruxo.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "magic-stone",
+    "class_id": "warlock",
+    "type": "special_access",
+    "subclass_id": "great-old-one",
+    "note": "Pacto do Tomo: escolha três truques de qualquer lista de classe; eles contam como truques de bruxo.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "mending",
+    "class_id": "warlock",
+    "type": "special_access",
+    "subclass_id": "great-old-one",
+    "note": "Pacto do Tomo: escolha três truques de qualquer lista de classe; eles contam como truques de bruxo.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "message",
+    "class_id": "warlock",
+    "type": "special_access",
+    "subclass_id": "great-old-one",
+    "note": "Pacto do Tomo: escolha três truques de qualquer lista de classe; eles contam como truques de bruxo.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "mind-sliver",
+    "class_id": "warlock",
+    "type": "special_access",
+    "subclass_id": "great-old-one",
+    "note": "Pacto do Tomo: escolha três truques de qualquer lista de classe; eles contam como truques de bruxo.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "minor-illusion",
+    "class_id": "warlock",
+    "type": "special_access",
+    "subclass_id": "great-old-one",
+    "note": "Pacto do Tomo: escolha três truques de qualquer lista de classe; eles contam como truques de bruxo.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "mold-earth",
+    "class_id": "warlock",
+    "type": "special_access",
+    "subclass_id": "great-old-one",
+    "note": "Pacto do Tomo: escolha três truques de qualquer lista de classe; eles contam como truques de bruxo.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "poison-spray",
+    "class_id": "warlock",
+    "type": "special_access",
+    "subclass_id": "great-old-one",
+    "note": "Pacto do Tomo: escolha três truques de qualquer lista de classe; eles contam como truques de bruxo.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "prestidigitation",
+    "class_id": "warlock",
+    "type": "special_access",
+    "subclass_id": "great-old-one",
+    "note": "Pacto do Tomo: escolha três truques de qualquer lista de classe; eles contam como truques de bruxo.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "primal-savagery",
+    "class_id": "warlock",
+    "type": "special_access",
+    "subclass_id": "great-old-one",
+    "note": "Pacto do Tomo: escolha três truques de qualquer lista de classe; eles contam como truques de bruxo.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "produce-flame",
+    "class_id": "warlock",
+    "type": "special_access",
+    "subclass_id": "great-old-one",
+    "note": "Pacto do Tomo: escolha três truques de qualquer lista de classe; eles contam como truques de bruxo.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "ray-of-frost",
+    "class_id": "warlock",
+    "type": "special_access",
+    "subclass_id": "great-old-one",
+    "note": "Pacto do Tomo: escolha três truques de qualquer lista de classe; eles contam como truques de bruxo.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "resistance",
+    "class_id": "warlock",
+    "type": "special_access",
+    "subclass_id": "great-old-one",
+    "note": "Pacto do Tomo: escolha três truques de qualquer lista de classe; eles contam como truques de bruxo.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "sacred-flame",
+    "class_id": "warlock",
+    "type": "special_access",
+    "subclass_id": "great-old-one",
+    "note": "Pacto do Tomo: escolha três truques de qualquer lista de classe; eles contam como truques de bruxo.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "sapping-sting",
+    "class_id": "warlock",
+    "type": "special_access",
+    "subclass_id": "great-old-one",
+    "note": "Pacto do Tomo: escolha três truques de qualquer lista de classe; eles contam como truques de bruxo.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "shape-water",
+    "class_id": "warlock",
+    "type": "special_access",
+    "subclass_id": "great-old-one",
+    "note": "Pacto do Tomo: escolha três truques de qualquer lista de classe; eles contam como truques de bruxo.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "shillelagh",
+    "class_id": "warlock",
+    "type": "special_access",
+    "subclass_id": "great-old-one",
+    "note": "Pacto do Tomo: escolha três truques de qualquer lista de classe; eles contam como truques de bruxo.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "shocking-grasp",
+    "class_id": "warlock",
+    "type": "special_access",
+    "subclass_id": "great-old-one",
+    "note": "Pacto do Tomo: escolha três truques de qualquer lista de classe; eles contam como truques de bruxo.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "spare-the-dying",
+    "class_id": "warlock",
+    "type": "special_access",
+    "subclass_id": "great-old-one",
+    "note": "Pacto do Tomo: escolha três truques de qualquer lista de classe; eles contam como truques de bruxo.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "sword-burst",
+    "class_id": "warlock",
+    "type": "special_access",
+    "subclass_id": "great-old-one",
+    "note": "Pacto do Tomo: escolha três truques de qualquer lista de classe; eles contam como truques de bruxo.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "thaumaturgy",
+    "class_id": "warlock",
+    "type": "special_access",
+    "subclass_id": "great-old-one",
+    "note": "Pacto do Tomo: escolha três truques de qualquer lista de classe; eles contam como truques de bruxo.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "thorn-whip",
+    "class_id": "warlock",
+    "type": "special_access",
+    "subclass_id": "great-old-one",
+    "note": "Pacto do Tomo: escolha três truques de qualquer lista de classe; eles contam como truques de bruxo.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "thunderclap",
+    "class_id": "warlock",
+    "type": "special_access",
+    "subclass_id": "great-old-one",
+    "note": "Pacto do Tomo: escolha três truques de qualquer lista de classe; eles contam como truques de bruxo.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "toll-the-dead",
+    "class_id": "warlock",
+    "type": "special_access",
+    "subclass_id": "great-old-one",
+    "note": "Pacto do Tomo: escolha três truques de qualquer lista de classe; eles contam como truques de bruxo.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "true-strike",
+    "class_id": "warlock",
+    "type": "special_access",
+    "subclass_id": "great-old-one",
+    "note": "Pacto do Tomo: escolha três truques de qualquer lista de classe; eles contam como truques de bruxo.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "vicious-mockery",
+    "class_id": "warlock",
+    "type": "special_access",
+    "subclass_id": "great-old-one",
+    "note": "Pacto do Tomo: escolha três truques de qualquer lista de classe; eles contam como truques de bruxo.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "word-of-radiance",
+    "class_id": "warlock",
+    "type": "special_access",
+    "subclass_id": "great-old-one",
+    "note": "Pacto do Tomo: escolha três truques de qualquer lista de classe; eles contam como truques de bruxo.",
+    "minimum_level": 3
+  },
+  {
+    "spell_id": "control-flames",
+    "class_id": "ranger",
+    "type": "special_access",
+    "subclass_id": "hunter",
+    "note": "Estilo de Luta Guerreiro Druídico (opcional): escolha dois truques da lista de Druida; contam como magias de patrulheiro.",
+    "minimum_level": 2
+  },
+  {
+    "spell_id": "create-bonfire",
+    "class_id": "ranger",
+    "type": "special_access",
+    "subclass_id": "hunter",
+    "note": "Estilo de Luta Guerreiro Druídico (opcional): escolha dois truques da lista de Druida; contam como magias de patrulheiro.",
+    "minimum_level": 2
+  },
+  {
+    "spell_id": "druidcraft",
+    "class_id": "ranger",
+    "type": "special_access",
+    "subclass_id": "hunter",
+    "note": "Estilo de Luta Guerreiro Druídico (opcional): escolha dois truques da lista de Druida; contam como magias de patrulheiro.",
+    "minimum_level": 2
+  },
+  {
+    "spell_id": "frostbite",
+    "class_id": "ranger",
+    "type": "special_access",
+    "subclass_id": "hunter",
+    "note": "Estilo de Luta Guerreiro Druídico (opcional): escolha dois truques da lista de Druida; contam como magias de patrulheiro.",
+    "minimum_level": 2
+  },
+  {
+    "spell_id": "guidance",
+    "class_id": "ranger",
+    "type": "special_access",
+    "subclass_id": "hunter",
+    "note": "Estilo de Luta Guerreiro Druídico (opcional): escolha dois truques da lista de Druida; contam como magias de patrulheiro.",
+    "minimum_level": 2
+  },
+  {
+    "spell_id": "gust",
+    "class_id": "ranger",
+    "type": "special_access",
+    "subclass_id": "hunter",
+    "note": "Estilo de Luta Guerreiro Druídico (opcional): escolha dois truques da lista de Druida; contam como magias de patrulheiro.",
+    "minimum_level": 2
+  },
+  {
+    "spell_id": "infestation",
+    "class_id": "ranger",
+    "type": "special_access",
+    "subclass_id": "hunter",
+    "note": "Estilo de Luta Guerreiro Druídico (opcional): escolha dois truques da lista de Druida; contam como magias de patrulheiro.",
+    "minimum_level": 2
+  },
+  {
+    "spell_id": "magic-stone",
+    "class_id": "ranger",
+    "type": "special_access",
+    "subclass_id": "hunter",
+    "note": "Estilo de Luta Guerreiro Druídico (opcional): escolha dois truques da lista de Druida; contam como magias de patrulheiro.",
+    "minimum_level": 2
+  },
+  {
+    "spell_id": "mending",
+    "class_id": "ranger",
+    "type": "special_access",
+    "subclass_id": "hunter",
+    "note": "Estilo de Luta Guerreiro Druídico (opcional): escolha dois truques da lista de Druida; contam como magias de patrulheiro.",
+    "minimum_level": 2
+  },
+  {
+    "spell_id": "message",
+    "class_id": "ranger",
+    "type": "special_access",
+    "subclass_id": "hunter",
+    "note": "Estilo de Luta Guerreiro Druídico (opcional): escolha dois truques da lista de Druida; contam como magias de patrulheiro.",
+    "minimum_level": 2
+  },
+  {
+    "spell_id": "mold-earth",
+    "class_id": "ranger",
+    "type": "special_access",
+    "subclass_id": "hunter",
+    "note": "Estilo de Luta Guerreiro Druídico (opcional): escolha dois truques da lista de Druida; contam como magias de patrulheiro.",
+    "minimum_level": 2
+  },
+  {
+    "spell_id": "poison-spray",
+    "class_id": "ranger",
+    "type": "special_access",
+    "subclass_id": "hunter",
+    "note": "Estilo de Luta Guerreiro Druídico (opcional): escolha dois truques da lista de Druida; contam como magias de patrulheiro.",
+    "minimum_level": 2
+  },
+  {
+    "spell_id": "primal-savagery",
+    "class_id": "ranger",
+    "type": "special_access",
+    "subclass_id": "hunter",
+    "note": "Estilo de Luta Guerreiro Druídico (opcional): escolha dois truques da lista de Druida; contam como magias de patrulheiro.",
+    "minimum_level": 2
+  },
+  {
+    "spell_id": "produce-flame",
+    "class_id": "ranger",
+    "type": "special_access",
+    "subclass_id": "hunter",
+    "note": "Estilo de Luta Guerreiro Druídico (opcional): escolha dois truques da lista de Druida; contam como magias de patrulheiro.",
+    "minimum_level": 2
+  },
+  {
+    "spell_id": "resistance",
+    "class_id": "ranger",
+    "type": "special_access",
+    "subclass_id": "hunter",
+    "note": "Estilo de Luta Guerreiro Druídico (opcional): escolha dois truques da lista de Druida; contam como magias de patrulheiro.",
+    "minimum_level": 2
+  },
+  {
+    "spell_id": "shape-water",
+    "class_id": "ranger",
+    "type": "special_access",
+    "subclass_id": "hunter",
+    "note": "Estilo de Luta Guerreiro Druídico (opcional): escolha dois truques da lista de Druida; contam como magias de patrulheiro.",
+    "minimum_level": 2
+  },
+  {
+    "spell_id": "shillelagh",
+    "class_id": "ranger",
+    "type": "special_access",
+    "subclass_id": "hunter",
+    "note": "Estilo de Luta Guerreiro Druídico (opcional): escolha dois truques da lista de Druida; contam como magias de patrulheiro.",
+    "minimum_level": 2
+  },
+  {
+    "spell_id": "thorn-whip",
+    "class_id": "ranger",
+    "type": "special_access",
+    "subclass_id": "hunter",
+    "note": "Estilo de Luta Guerreiro Druídico (opcional): escolha dois truques da lista de Druida; contam como magias de patrulheiro.",
+    "minimum_level": 2
+  },
+  {
+    "spell_id": "thunderclap",
+    "class_id": "ranger",
+    "type": "special_access",
+    "subclass_id": "hunter",
+    "note": "Estilo de Luta Guerreiro Druídico (opcional): escolha dois truques da lista de Druida; contam como magias de patrulheiro.",
+    "minimum_level": 2
+  },
+  {
+    "spell_id": "guidance",
+    "class_id": "paladin",
+    "type": "special_access",
+    "subclass_id": "devotion",
+    "note": "Estilo de Luta Guerreiro Abençoado (opcional): escolha dois truques da lista de Clérigo; contam como magias de paladino.",
+    "minimum_level": 2
+  },
+  {
+    "spell_id": "light",
+    "class_id": "paladin",
+    "type": "special_access",
+    "subclass_id": "devotion",
+    "note": "Estilo de Luta Guerreiro Abençoado (opcional): escolha dois truques da lista de Clérigo; contam como magias de paladino.",
+    "minimum_level": 2
+  },
+  {
+    "spell_id": "mending",
+    "class_id": "paladin",
+    "type": "special_access",
+    "subclass_id": "devotion",
+    "note": "Estilo de Luta Guerreiro Abençoado (opcional): escolha dois truques da lista de Clérigo; contam como magias de paladino.",
+    "minimum_level": 2
+  },
+  {
+    "spell_id": "resistance",
+    "class_id": "paladin",
+    "type": "special_access",
+    "subclass_id": "devotion",
+    "note": "Estilo de Luta Guerreiro Abençoado (opcional): escolha dois truques da lista de Clérigo; contam como magias de paladino.",
+    "minimum_level": 2
+  },
+  {
+    "spell_id": "sacred-flame",
+    "class_id": "paladin",
+    "type": "special_access",
+    "subclass_id": "devotion",
+    "note": "Estilo de Luta Guerreiro Abençoado (opcional): escolha dois truques da lista de Clérigo; contam como magias de paladino.",
+    "minimum_level": 2
+  },
+  {
+    "spell_id": "spare-the-dying",
+    "class_id": "paladin",
+    "type": "special_access",
+    "subclass_id": "devotion",
+    "note": "Estilo de Luta Guerreiro Abençoado (opcional): escolha dois truques da lista de Clérigo; contam como magias de paladino.",
+    "minimum_level": 2
+  },
+  {
+    "spell_id": "thaumaturgy",
+    "class_id": "paladin",
+    "type": "special_access",
+    "subclass_id": "devotion",
+    "note": "Estilo de Luta Guerreiro Abençoado (opcional): escolha dois truques da lista de Clérigo; contam como magias de paladino.",
+    "minimum_level": 2
+  },
+  {
+    "spell_id": "toll-the-dead",
+    "class_id": "paladin",
+    "type": "special_access",
+    "subclass_id": "devotion",
+    "note": "Estilo de Luta Guerreiro Abençoado (opcional): escolha dois truques da lista de Clérigo; contam como magias de paladino.",
+    "minimum_level": 2
+  },
+  {
+    "spell_id": "word-of-radiance",
+    "class_id": "paladin",
+    "type": "special_access",
+    "subclass_id": "devotion",
+    "note": "Estilo de Luta Guerreiro Abençoado (opcional): escolha dois truques da lista de Clérigo; contam como magias de paladino.",
+    "minimum_level": 2
+  },
+  {
+    "spell_id": "sapping-sting",
+    "class_id": "wizard",
+    "type": "special_access",
+    "subclass_id": "chronurgy-magic",
+    "note": "Truque de Dunamancia; o acesso está ligado à tradição e pode depender da aprovação do Mestre.",
+    "minimum_level": 2
+  },
+  {
+    "spell_id": "sapping-sting",
+    "class_id": "wizard",
+    "type": "special_access",
+    "subclass_id": "graviturgy-magic",
+    "note": "Truque de Dunamancia; o acesso está ligado à tradição e pode depender da aprovação do Mestre.",
+    "minimum_level": 2
+  },
+  {
+    "spell_id": "encode-thoughts",
+    "class_id": "artificer",
+    "type": "special_access",
+    "subclass_id": null,
+    "note": "Antecedente Dimir: a tabela de magias da guilda acrescenta esta magia à lista da classe se o personagem possuir Conjuração ou Magia de Pacto.",
+    "minimum_level": 1
+  },
+  {
+    "spell_id": "encode-thoughts",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": null,
+    "note": "Antecedente Dimir: a tabela de magias da guilda acrescenta esta magia à lista da classe se o personagem possuir Conjuração ou Magia de Pacto.",
+    "minimum_level": 1
+  },
+  {
+    "spell_id": "encode-thoughts",
     "class_id": "cleric",
-    "subclass_id": "arcana-domain",
-    "type": "subclass_choice",
-    "feature_id": "iniciado-arcano",
-    "feature_name": "Iniciado Arcano",
-    "note": "Escolha dois truques da lista de Mago; eles contam como truques de Clérigo para você.",
-    "source_id": "scag-2015"
+    "type": "special_access",
+    "subclass_id": null,
+    "note": "Antecedente Dimir: a tabela de magias da guilda acrescenta esta magia à lista da classe se o personagem possuir Conjuração ou Magia de Pacto.",
+    "minimum_level": 1
   },
   {
-    "spell_id": "friends",
-    "class_id": "cleric",
-    "subclass_id": "arcana-domain",
-    "type": "subclass_choice",
-    "feature_id": "iniciado-arcano",
-    "feature_name": "Iniciado Arcano",
-    "note": "Escolha dois truques da lista de Mago; eles contam como truques de Clérigo para você.",
-    "source_id": "scag-2015"
+    "spell_id": "encode-thoughts",
+    "class_id": "druid",
+    "type": "special_access",
+    "subclass_id": null,
+    "note": "Antecedente Dimir: a tabela de magias da guilda acrescenta esta magia à lista da classe se o personagem possuir Conjuração ou Magia de Pacto.",
+    "minimum_level": 1
   },
   {
-    "spell_id": "blade-ward",
+    "spell_id": "encode-thoughts",
     "class_id": "fighter",
-    "subclass_id": "eldritch-knight",
-    "type": "subclass_choice",
-    "feature_id": "conjuracao-cavaleiro-arcano",
-    "feature_name": "Conjuração — Cavaleiro Arcano",
-    "note": "Escolha dois truques da lista de Mago; disponíveis a partir do 3º nível de Guerreiro.",
-    "source_id": "phb-2014"
+    "type": "special_access",
+    "subclass_id": null,
+    "note": "Antecedente Dimir: a tabela de magias da guilda acrescenta esta magia à lista da classe se o personagem possuir Conjuração ou Magia de Pacto.",
+    "minimum_level": 1
   },
   {
-    "spell_id": "friends",
-    "class_id": "fighter",
-    "subclass_id": "eldritch-knight",
-    "type": "subclass_choice",
-    "feature_id": "conjuracao-cavaleiro-arcano",
-    "feature_name": "Conjuração — Cavaleiro Arcano",
-    "note": "Escolha dois truques da lista de Mago; disponíveis a partir do 3º nível de Guerreiro.",
-    "source_id": "phb-2014"
-  },
-  {
-    "spell_id": "blade-ward",
+    "spell_id": "encode-thoughts",
     "class_id": "rogue",
-    "subclass_id": "arcane-trickster",
-    "type": "subclass_choice",
-    "feature_id": "truques-mago-trapaceiro-arcano",
-    "feature_name": "Truques de Mago do Trapaceiro Arcano",
-    "note": "Escolha dois truques de Mago além de Mão Mágica, que é obrigatória.",
-    "source_id": "phb-2014"
+    "type": "special_access",
+    "subclass_id": null,
+    "note": "Antecedente Dimir: a tabela de magias da guilda acrescenta esta magia à lista da classe se o personagem possuir Conjuração ou Magia de Pacto.",
+    "minimum_level": 1
   },
   {
-    "spell_id": "friends",
-    "class_id": "rogue",
-    "subclass_id": "arcane-trickster",
-    "type": "subclass_choice",
-    "feature_id": "truques-mago-trapaceiro-arcano",
-    "feature_name": "Truques de Mago do Trapaceiro Arcano",
-    "note": "Escolha dois truques de Mago além de Mão Mágica, que é obrigatória.",
-    "source_id": "phb-2014"
+    "spell_id": "encode-thoughts",
+    "class_id": "paladin",
+    "type": "special_access",
+    "subclass_id": null,
+    "note": "Antecedente Dimir: a tabela de magias da guilda acrescenta esta magia à lista da classe se o personagem possuir Conjuração ou Magia de Pacto.",
+    "minimum_level": 1
+  },
+  {
+    "spell_id": "encode-thoughts",
+    "class_id": "ranger",
+    "type": "special_access",
+    "subclass_id": null,
+    "note": "Antecedente Dimir: a tabela de magias da guilda acrescenta esta magia à lista da classe se o personagem possuir Conjuração ou Magia de Pacto.",
+    "minimum_level": 1
+  },
+  {
+    "spell_id": "encode-thoughts",
+    "class_id": "sorcerer",
+    "type": "special_access",
+    "subclass_id": null,
+    "note": "Antecedente Dimir: a tabela de magias da guilda acrescenta esta magia à lista da classe se o personagem possuir Conjuração ou Magia de Pacto.",
+    "minimum_level": 1
+  },
+  {
+    "spell_id": "encode-thoughts",
+    "class_id": "warlock",
+    "type": "special_access",
+    "subclass_id": null,
+    "note": "Antecedente Dimir: a tabela de magias da guilda acrescenta esta magia à lista da classe se o personagem possuir Conjuração ou Magia de Pacto.",
+    "minimum_level": 1
+  },
+  {
+    "spell_id": "encode-thoughts",
+    "class_id": "wizard",
+    "type": "special_access",
+    "subclass_id": null,
+    "note": "Antecedente Dimir: a tabela de magias da guilda acrescenta esta magia à lista da classe se o personagem possuir Conjuração ou Magia de Pacto.",
+    "minimum_level": 1
   }
 ]
