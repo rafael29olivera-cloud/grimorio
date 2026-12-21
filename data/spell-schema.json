@@ -1,0 +1,134 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://rafael29olivera-cloud.github.io/grimorio/data/spell-schema.json",
+  "title": "Registro de magia do Grimório",
+  "description": "Estrutura de dados original para consulta de magias D&D 5e com referência de regras 2014.",
+  "type": "object",
+  "required": [
+    "id",
+    "name",
+    "level",
+    "school",
+    "casting_time",
+    "range",
+    "components",
+    "duration",
+    "concentration",
+    "ritual",
+    "source_id"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "level": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 9
+    },
+    "school": {
+      "type": "string",
+      "enum": [
+        "Abjuração",
+        "Adivinhação",
+        "Conjuração",
+        "Encantamento",
+        "Evocação",
+        "Ilusão",
+        "Necromancia",
+        "Transmutação"
+      ]
+    },
+    "casting_time": {
+      "type": "string",
+      "description": "Tempo de conjuração apresentado em linguagem natural; informar se é ação, ação bônus, reação ou tempo maior."
+    },
+    "range": {
+      "type": "string"
+    },
+    "components": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "V",
+          "S",
+          "M"
+        ]
+      },
+      "uniqueItems": true
+    },
+    "material_components": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "duration": {
+      "type": "string"
+    },
+    "concentration": {
+      "type": "boolean"
+    },
+    "ritual": {
+      "type": "boolean"
+    },
+    "summary": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "effect_summary": {
+      "type": "string"
+    },
+    "saving_throw": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "conditions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "upcast": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Efeito ao usar espaços de círculos superiores."
+    },
+    "scaling": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Escala por nível de personagem ou outro avanço, quando houver."
+    },
+    "source_id": {
+      "type": "string"
+    },
+    "source_page": {
+      "type": [
+        "integer",
+        "string",
+        "null"
+      ]
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "additionalProperties": false
+}
