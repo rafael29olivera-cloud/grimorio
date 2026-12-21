@@ -65,6 +65,7 @@
       expanded_list: "Lista expandida",
       always_prepared: "Sempre preparada",
       additional_known: "Magia adicional conhecida/preparada",
+      subclass_choice: "Opção de característica de subclasse",
       special_access: "Acesso especial"
     };
     return labels[type] || "Acesso";
@@ -131,11 +132,13 @@
   function matchesFilters(spell) {
     const query = normalize(el.search.value);
     const searchText = normalize([
-      spell.name, spell.school, spell.summary, spell.description, spell.effect_summary
+      spell.name, spell.school, spell.summary, spell.description, spell.effect_summary,
+      spell.damage, spell.attack_or_save, spell.scaling
     ].join(" "));
     if (query && !searchText.includes(query)) return false;
     if (el.levelFilter.value !== "" && Number(spell.level) !== Number(el.levelFilter.value)) return false;
-    if (el.sourceFilter.value && spell.source_id !== el.sourceFilter.value) return false;
+    const spellSources = Array.isArray(spell.source_ids) ? spell.source_ids : [spell.source_id];
+    if (el.sourceFilter.value && !spellSources.includes(el.sourceFilter.value)) return false;
     return isAccessibleForFilters(spell);
   }
 
@@ -227,9 +230,10 @@
     const rows = spellAccess(spell.id);
     if (!rows.length) return '<p>A disponibilidade por classe ainda será cadastrada.</p>';
     return '<ul class="access-list">' + rows.map(function (row) {
-      let label = className(row.class_id) + " — " + accessLabel(row.type);
+      let label = row.class_id ? className(row.class_id) + " — " + accessLabel(row.type) : "Acesso especial — " + (row.feature_name || accessLabel(row.type));
       if (row.subclass_id) label += " (" + subclassName(row.subclass_id) + ")";
       if (row.minimum_level) label += " · nível " + row.minimum_level + "+";
+      if (row.feature_name && row.class_id) label += " · " + row.feature_name;
       if (row.note) label += " · " + row.note;
       return "<li>" + escapeHtml(label) + "</li>";
     }).join("") + "</ul>";
@@ -293,8 +297,13 @@
     html += sectionMarkup("Condições aplicadas", renderConditions(spell));
     html += section("Progressão em círculos superiores", spell.upcast);
     html += '<section class="detail-section"><h2>Classes e formas de acesso</h2>' + renderAccessDetail(spell) + "</section>";
+    html += section("Dano", spell.damage);
+    html += section("Ataque ou teste de resistência", spell.attack_or_save);
+    html += section("Progressão por nível do personagem", spell.scaling);
+    const spellSourceIds = Array.isArray(spell.source_ids) ? spell.source_ids : [spell.source_id];
+    const spellSourceText = spellSourceIds.map(sourceName).filter(Boolean).join(" · ");
     html += '<section class="detail-section"><h2>Fonte</h2><p>' +
-      escapeHtml(sourceName(spell.source_id)) +
+      escapeHtml(spellSourceText || "Fonte não informada") +
       (spell.source_page ? " · página " + escapeHtml(spell.source_page) : "") + "</p></section>";
 
     el.detailContent.innerHTML = html;
