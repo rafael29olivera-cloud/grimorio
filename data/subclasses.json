@@ -1,1 +1,1055 @@
-[]
+[
+  {
+    "id": "alchemist",
+    "class_id": "artificer",
+    "class_name": "Artífice",
+    "name": "Alquimista",
+    "category": "Especialista",
+    "source_id": "tasha-2020",
+    "source_reference": "Tasha's Cauldron of Everything"
+  },
+  {
+    "id": "armorer",
+    "class_id": "artificer",
+    "class_name": "Artífice",
+    "name": "Armeiro",
+    "category": "Especialista",
+    "source_id": "tasha-2020",
+    "source_reference": "Tasha's Cauldron of Everything"
+  },
+  {
+    "id": "artillerist",
+    "class_id": "artificer",
+    "class_name": "Artífice",
+    "name": "Artilheiro",
+    "category": "Especialista",
+    "source_id": "eberron-2019",
+    "source_reference": "Eberron: Rising from the Last War"
+  },
+  {
+    "id": "battle-smith",
+    "class_id": "artificer",
+    "class_name": "Artífice",
+    "name": "Ferreiro de Batalha",
+    "category": "Especialista",
+    "source_id": "eberron-2019",
+    "source_reference": "Eberron: Rising from the Last War"
+  },
+  {
+    "id": "berserker",
+    "class_id": "barbarian",
+    "class_name": "Bárbaro",
+    "name": "Caminho do Furioso",
+    "category": "Caminho Primitivo",
+    "source_id": "phb-2014",
+    "source_reference": "Player's Handbook (2014)"
+  },
+  {
+    "id": "totem-warrior",
+    "class_id": "barbarian",
+    "class_name": "Bárbaro",
+    "name": "Caminho do Guerreiro Totêmico",
+    "category": "Caminho Primitivo",
+    "source_id": "phb-2014",
+    "source_reference": "Player's Handbook (2014)"
+  },
+  {
+    "id": "ancestral-guardian",
+    "class_id": "barbarian",
+    "class_name": "Bárbaro",
+    "name": "Caminho do Guardião Ancestral",
+    "category": "Caminho Primitivo",
+    "source_id": "xanathar-2017",
+    "source_reference": "Xanathar's Guide to Everything (2017)"
+  },
+  {
+    "id": "storm-herald",
+    "class_id": "barbarian",
+    "class_name": "Bárbaro",
+    "name": "Caminho do Arauto da Tempestade",
+    "category": "Caminho Primitivo",
+    "source_id": "xanathar-2017",
+    "source_reference": "Xanathar's Guide to Everything (2017)"
+  },
+  {
+    "id": "zealot",
+    "class_id": "barbarian",
+    "class_name": "Bárbaro",
+    "name": "Caminho do Zelote",
+    "category": "Caminho Primitivo",
+    "source_id": "xanathar-2017",
+    "source_reference": "Xanathar's Guide to Everything (2017)"
+  },
+  {
+    "id": "beast",
+    "class_id": "barbarian",
+    "class_name": "Bárbaro",
+    "name": "Caminho da Besta",
+    "category": "Caminho Primitivo",
+    "source_id": "tasha-2020",
+    "source_reference": "Tasha's Cauldron of Everything (2020)"
+  },
+  {
+    "id": "wild-magic-barbarian",
+    "class_id": "barbarian",
+    "class_name": "Bárbaro",
+    "name": "Caminho da Magia Selvagem",
+    "category": "Caminho Primitivo",
+    "source_id": "tasha-2020",
+    "source_reference": "Tasha's Cauldron of Everything (2020)"
+  },
+  {
+    "id": "battlerager",
+    "class_id": "barbarian",
+    "class_name": "Bárbaro",
+    "name": "Caminho do Combatente Espinhoso",
+    "category": "Caminho Primitivo",
+    "source_id": "scag-2015",
+    "source_reference": "Sword Coast Adventurer's Guide (2015)"
+  },
+  {
+    "id": "giant",
+    "class_id": "barbarian",
+    "class_name": "Bárbaro",
+    "name": "Caminho do Gigante",
+    "category": "Caminho Primitivo",
+    "source_id": "bigby-2023",
+    "source_reference": "Bigby's Glory of the Giants (2023)"
+  },
+  {
+    "id": "lore",
+    "class_id": "bard",
+    "class_name": "Bardo",
+    "name": "Colégio do Conhecimento",
+    "category": "Colégio de Bardo",
+    "source_id": "phb-2014",
+    "source_reference": "Player's Handbook (2014)"
+  },
+  {
+    "id": "valor",
+    "class_id": "bard",
+    "class_name": "Bardo",
+    "name": "Colégio da Bravura",
+    "category": "Colégio de Bardo",
+    "source_id": "phb-2014",
+    "source_reference": "Player's Handbook (2014)"
+  },
+  {
+    "id": "glamour",
+    "class_id": "bard",
+    "class_name": "Bardo",
+    "name": "Colégio do Glamour",
+    "category": "Colégio de Bardo",
+    "source_id": "xanathar-2017",
+    "source_reference": "Xanathar's Guide to Everything (2017)"
+  },
+  {
+    "id": "swords",
+    "class_id": "bard",
+    "class_name": "Bardo",
+    "name": "Colégio das Espadas",
+    "category": "Colégio de Bardo",
+    "source_id": "xanathar-2017",
+    "source_reference": "Xanathar's Guide to Everything (2017)"
+  },
+  {
+    "id": "whispers",
+    "class_id": "bard",
+    "class_name": "Bardo",
+    "name": "Colégio dos Sussurros",
+    "category": "Colégio de Bardo",
+    "source_id": "xanathar-2017",
+    "source_reference": "Xanathar's Guide to Everything (2017)"
+  },
+  {
+    "id": "creation",
+    "class_id": "bard",
+    "class_name": "Bardo",
+    "name": "Colégio da Criação",
+    "category": "Colégio de Bardo",
+    "source_id": "tasha-2020",
+    "source_reference": "Tasha's Cauldron of Everything (2020)"
+  },
+  {
+    "id": "eloquence",
+    "class_id": "bard",
+    "class_name": "Bardo",
+    "name": "Colégio da Eloquência",
+    "category": "Colégio de Bardo",
+    "source_id": "tasha-2020",
+    "source_reference": "Tasha's Cauldron of Everything (2020)"
+  },
+  {
+    "id": "spirits",
+    "class_id": "bard",
+    "class_name": "Bardo",
+    "name": "Colégio dos Espíritos",
+    "category": "Colégio de Bardo",
+    "source_id": "van-richten-2021",
+    "source_reference": "Van Richten's Guide to Ravenloft (2021)"
+  },
+  {
+    "id": "knowledge",
+    "class_id": "cleric",
+    "class_name": "Clérigo",
+    "name": "Domínio do Conhecimento",
+    "category": "Domínio Divino",
+    "source_id": "phb-2014",
+    "source_reference": "Player's Handbook (2014)"
+  },
+  {
+    "id": "life",
+    "class_id": "cleric",
+    "class_name": "Clérigo",
+    "name": "Domínio da Vida",
+    "category": "Domínio Divino",
+    "source_id": "phb-2014",
+    "source_reference": "Player's Handbook (2014)"
+  },
+  {
+    "id": "light",
+    "class_id": "cleric",
+    "class_name": "Clérigo",
+    "name": "Domínio da Luz",
+    "category": "Domínio Divino",
+    "source_id": "phb-2014",
+    "source_reference": "Player's Handbook (2014)"
+  },
+  {
+    "id": "nature",
+    "class_id": "cleric",
+    "class_name": "Clérigo",
+    "name": "Domínio da Natureza",
+    "category": "Domínio Divino",
+    "source_id": "phb-2014",
+    "source_reference": "Player's Handbook (2014)"
+  },
+  {
+    "id": "tempest",
+    "class_id": "cleric",
+    "class_name": "Clérigo",
+    "name": "Domínio da Tempestade",
+    "category": "Domínio Divino",
+    "source_id": "phb-2014",
+    "source_reference": "Player's Handbook (2014)"
+  },
+  {
+    "id": "trickery",
+    "class_id": "cleric",
+    "class_name": "Clérigo",
+    "name": "Domínio da Trapaça",
+    "category": "Domínio Divino",
+    "source_id": "phb-2014",
+    "source_reference": "Player's Handbook (2014)"
+  },
+  {
+    "id": "war",
+    "class_id": "cleric",
+    "class_name": "Clérigo",
+    "name": "Domínio da Guerra",
+    "category": "Domínio Divino",
+    "source_id": "phb-2014",
+    "source_reference": "Player's Handbook (2014)"
+  },
+  {
+    "id": "forge",
+    "class_id": "cleric",
+    "class_name": "Clérigo",
+    "name": "Domínio da Forja",
+    "category": "Domínio Divino",
+    "source_id": "xanathar-2017",
+    "source_reference": "Xanathar's Guide to Everything (2017)"
+  },
+  {
+    "id": "grave",
+    "class_id": "cleric",
+    "class_name": "Clérigo",
+    "name": "Domínio da Sepultura",
+    "category": "Domínio Divino",
+    "source_id": "xanathar-2017",
+    "source_reference": "Xanathar's Guide to Everything (2017)"
+  },
+  {
+    "id": "order-domain",
+    "class_id": "cleric",
+    "class_name": "Clérigo",
+    "name": "Domínio da Ordem",
+    "category": "Domínio Divino",
+    "source_id": "tasha-2020",
+    "source_reference": "Tasha's Cauldron of Everything (2020)"
+  },
+  {
+    "id": "peace-domain",
+    "class_id": "cleric",
+    "class_name": "Clérigo",
+    "name": "Domínio da Paz",
+    "category": "Domínio Divino",
+    "source_id": "tasha-2020",
+    "source_reference": "Tasha's Cauldron of Everything (2020)"
+  },
+  {
+    "id": "twilight-domain",
+    "class_id": "cleric",
+    "class_name": "Clérigo",
+    "name": "Domínio do Crepúsculo",
+    "category": "Domínio Divino",
+    "source_id": "tasha-2020",
+    "source_reference": "Tasha's Cauldron of Everything (2020)"
+  },
+  {
+    "id": "arcana-domain",
+    "class_id": "cleric",
+    "class_name": "Clérigo",
+    "name": "Domínio da Arcana",
+    "category": "Domínio Divino",
+    "source_id": "scag-2015",
+    "source_reference": "Sword Coast Adventurer's Guide"
+  },
+  {
+    "id": "death-domain",
+    "class_id": "cleric",
+    "class_name": "Clérigo",
+    "name": "Domínio da Morte",
+    "category": "Domínio Divino",
+    "source_id": "dmg-2014",
+    "source_reference": "Dungeon Master's Guide (2014)"
+  },
+  {
+    "id": "land",
+    "class_id": "druid",
+    "class_name": "Druida",
+    "name": "Círculo da Terra",
+    "category": "Círculo Druídico",
+    "source_id": "phb-2014",
+    "source_reference": "Player's Handbook (2014)"
+  },
+  {
+    "id": "moon",
+    "class_id": "druid",
+    "class_name": "Druida",
+    "name": "Círculo da Lua",
+    "category": "Círculo Druídico",
+    "source_id": "phb-2014",
+    "source_reference": "Player's Handbook (2014)"
+  },
+  {
+    "id": "dreams",
+    "class_id": "druid",
+    "class_name": "Druida",
+    "name": "Círculo dos Sonhos",
+    "category": "Círculo Druídico",
+    "source_id": "xanathar-2017",
+    "source_reference": "Xanathar's Guide to Everything (2017)"
+  },
+  {
+    "id": "shepherd",
+    "class_id": "druid",
+    "class_name": "Druida",
+    "name": "Círculo do Pastor",
+    "category": "Círculo Druídico",
+    "source_id": "xanathar-2017",
+    "source_reference": "Xanathar's Guide to Everything (2017)"
+  },
+  {
+    "id": "spores",
+    "class_id": "druid",
+    "class_name": "Druida",
+    "name": "Círculo dos Esporos",
+    "category": "Círculo Druídico",
+    "source_id": "tasha-2020",
+    "source_reference": "Tasha's Cauldron of Everything (2020)"
+  },
+  {
+    "id": "stars",
+    "class_id": "druid",
+    "class_name": "Druida",
+    "name": "Círculo das Estrelas",
+    "category": "Círculo Druídico",
+    "source_id": "tasha-2020",
+    "source_reference": "Tasha's Cauldron of Everything (2020)"
+  },
+  {
+    "id": "wildfire",
+    "class_id": "druid",
+    "class_name": "Druida",
+    "name": "Círculo do Fogo Selvagem",
+    "category": "Círculo Druídico",
+    "source_id": "tasha-2020",
+    "source_reference": "Tasha's Cauldron of Everything (2020)"
+  },
+  {
+    "id": "champion",
+    "class_id": "fighter",
+    "class_name": "Guerreiro",
+    "name": "Campeão",
+    "category": "Arquétipo Marcial",
+    "source_id": "phb-2014",
+    "source_reference": "Player's Handbook (2014)"
+  },
+  {
+    "id": "battle-master",
+    "class_id": "fighter",
+    "class_name": "Guerreiro",
+    "name": "Mestre de Batalha",
+    "category": "Arquétipo Marcial",
+    "source_id": "phb-2014",
+    "source_reference": "Player's Handbook (2014)"
+  },
+  {
+    "id": "eldritch-knight",
+    "class_id": "fighter",
+    "class_name": "Guerreiro",
+    "name": "Cavaleiro Arcano",
+    "category": "Arquétipo Marcial",
+    "source_id": "phb-2014",
+    "source_reference": "Player's Handbook (2014)"
+  },
+  {
+    "id": "arcane-archer",
+    "class_id": "fighter",
+    "class_name": "Guerreiro",
+    "name": "Arqueiro Arcano",
+    "category": "Arquétipo Marcial",
+    "source_id": "xanathar-2017",
+    "source_reference": "Xanathar's Guide to Everything (2017)"
+  },
+  {
+    "id": "cavalier",
+    "class_id": "fighter",
+    "class_name": "Guerreiro",
+    "name": "Cavaleiro",
+    "category": "Arquétipo Marcial",
+    "source_id": "xanathar-2017",
+    "source_reference": "Xanathar's Guide to Everything (2017)"
+  },
+  {
+    "id": "samurai",
+    "class_id": "fighter",
+    "class_name": "Guerreiro",
+    "name": "Samurai",
+    "category": "Arquétipo Marcial",
+    "source_id": "xanathar-2017",
+    "source_reference": "Xanathar's Guide to Everything (2017)"
+  },
+  {
+    "id": "psi-warrior",
+    "class_id": "fighter",
+    "class_name": "Guerreiro",
+    "name": "Guerreiro Psiônico",
+    "category": "Arquétipo Marcial",
+    "source_id": "tasha-2020",
+    "source_reference": "Tasha's Cauldron of Everything (2020)"
+  },
+  {
+    "id": "rune-knight",
+    "class_id": "fighter",
+    "class_name": "Guerreiro",
+    "name": "Cavaleiro Rúnico",
+    "category": "Arquétipo Marcial",
+    "source_id": "tasha-2020",
+    "source_reference": "Tasha's Cauldron of Everything (2020)"
+  },
+  {
+    "id": "purple-dragon-knight",
+    "class_id": "fighter",
+    "class_name": "Guerreiro",
+    "name": "Cavaleiro do Dragão Púrpura (Bannerete)",
+    "category": "Arquétipo Marcial",
+    "source_id": "scag-2015",
+    "source_reference": "Sword Coast Adventurer's Guide (2015)"
+  },
+  {
+    "id": "echo-knight",
+    "class_id": "fighter",
+    "class_name": "Guerreiro",
+    "name": "Cavaleiro do Eco",
+    "category": "Arquétipo Marcial",
+    "source_id": "wildemount-2020",
+    "source_reference": "Explorer's Guide to Wildemount (2020)"
+  },
+  {
+    "id": "open-hand",
+    "class_id": "monk",
+    "class_name": "Monge",
+    "name": "Caminho da Mão Aberta",
+    "category": "Tradição Monástica",
+    "source_id": "phb-2014",
+    "source_reference": "Player's Handbook (2014)"
+  },
+  {
+    "id": "shadow",
+    "class_id": "monk",
+    "class_name": "Monge",
+    "name": "Caminho da Sombra",
+    "category": "Tradição Monástica",
+    "source_id": "phb-2014",
+    "source_reference": "Player's Handbook (2014)"
+  },
+  {
+    "id": "four-elements",
+    "class_id": "monk",
+    "class_name": "Monge",
+    "name": "Caminho dos Quatro Elementos",
+    "category": "Tradição Monástica",
+    "source_id": "phb-2014",
+    "source_reference": "Player's Handbook (2014)"
+  },
+  {
+    "id": "drunken-master",
+    "class_id": "monk",
+    "class_name": "Monge",
+    "name": "Caminho do Mestre Bêbado",
+    "category": "Tradição Monástica",
+    "source_id": "xanathar-2017",
+    "source_reference": "Xanathar's Guide to Everything (2017)"
+  },
+  {
+    "id": "kensei",
+    "class_id": "monk",
+    "class_name": "Monge",
+    "name": "Caminho do Kensei",
+    "category": "Tradição Monástica",
+    "source_id": "xanathar-2017",
+    "source_reference": "Xanathar's Guide to Everything (2017)"
+  },
+  {
+    "id": "sun-soul",
+    "class_id": "monk",
+    "class_name": "Monge",
+    "name": "Caminho da Alma Solar",
+    "category": "Tradição Monástica",
+    "source_id": "xanathar-2017",
+    "source_reference": "Xanathar's Guide to Everything (2017)"
+  },
+  {
+    "id": "mercy",
+    "class_id": "monk",
+    "class_name": "Monge",
+    "name": "Caminho da Misericórdia",
+    "category": "Tradição Monástica",
+    "source_id": "tasha-2020",
+    "source_reference": "Tasha's Cauldron of Everything (2020)"
+  },
+  {
+    "id": "astral-self",
+    "class_id": "monk",
+    "class_name": "Monge",
+    "name": "Caminho do Eu Astral",
+    "category": "Tradição Monástica",
+    "source_id": "tasha-2020",
+    "source_reference": "Tasha's Cauldron of Everything (2020)"
+  },
+  {
+    "id": "long-death",
+    "class_id": "monk",
+    "class_name": "Monge",
+    "name": "Caminho da Longa Morte",
+    "category": "Tradição Monástica",
+    "source_id": "scag-2015",
+    "source_reference": "Sword Coast Adventurer's Guide (2015)"
+  },
+  {
+    "id": "ascendant-dragon",
+    "class_id": "monk",
+    "class_name": "Monge",
+    "name": "Caminho do Dragão Ascendente",
+    "category": "Tradição Monástica",
+    "source_id": "fizban-2021",
+    "source_reference": "Fizban's Treasury of Dragons (2021)"
+  },
+  {
+    "id": "devotion",
+    "class_id": "paladin",
+    "class_name": "Paladino",
+    "name": "Juramento de Devoção",
+    "category": "Juramento Sagrado",
+    "source_id": "phb-2014",
+    "source_reference": "Player's Handbook (2014)"
+  },
+  {
+    "id": "ancients",
+    "class_id": "paladin",
+    "class_name": "Paladino",
+    "name": "Juramento dos Anciões",
+    "category": "Juramento Sagrado",
+    "source_id": "phb-2014",
+    "source_reference": "Player's Handbook (2014)"
+  },
+  {
+    "id": "vengeance",
+    "class_id": "paladin",
+    "class_name": "Paladino",
+    "name": "Juramento de Vingança",
+    "category": "Juramento Sagrado",
+    "source_id": "phb-2014",
+    "source_reference": "Player's Handbook (2014)"
+  },
+  {
+    "id": "conquest",
+    "class_id": "paladin",
+    "class_name": "Paladino",
+    "name": "Juramento da Conquista",
+    "category": "Juramento Sagrado",
+    "source_id": "xanathar-2017",
+    "source_reference": "Xanathar's Guide to Everything (2017)"
+  },
+  {
+    "id": "redemption",
+    "class_id": "paladin",
+    "class_name": "Paladino",
+    "name": "Juramento da Redenção",
+    "category": "Juramento Sagrado",
+    "source_id": "xanathar-2017",
+    "source_reference": "Xanathar's Guide to Everything (2017)"
+  },
+  {
+    "id": "glory",
+    "class_id": "paladin",
+    "class_name": "Paladino",
+    "name": "Juramento da Glória",
+    "category": "Juramento Sagrado",
+    "source_id": "tasha-2020",
+    "source_reference": "Tasha's Cauldron of Everything (2020)"
+  },
+  {
+    "id": "watchers",
+    "class_id": "paladin",
+    "class_name": "Paladino",
+    "name": "Juramento dos Sentinelas",
+    "category": "Juramento Sagrado",
+    "source_id": "tasha-2020",
+    "source_reference": "Tasha's Cauldron of Everything (2020)"
+  },
+  {
+    "id": "crown",
+    "class_id": "paladin",
+    "class_name": "Paladino",
+    "name": "Juramento da Coroa",
+    "category": "Juramento Sagrado",
+    "source_id": "scag-2015",
+    "source_reference": "Sword Coast Adventurer's Guide (2015)"
+  },
+  {
+    "id": "oathbreaker",
+    "class_id": "paladin",
+    "class_name": "Paladino",
+    "name": "Quebrador de Juramento",
+    "category": "Juramento Sagrado",
+    "source_id": "dmg-2014",
+    "source_reference": "Dungeon Master's Guide (2014)"
+  },
+  {
+    "id": "hunter",
+    "class_id": "ranger",
+    "class_name": "Patrulheiro",
+    "name": "Caçador",
+    "category": "Arquétipo de Patrulheiro",
+    "source_id": "phb-2014",
+    "source_reference": "Player's Handbook (2014)"
+  },
+  {
+    "id": "beast-master",
+    "class_id": "ranger",
+    "class_name": "Patrulheiro",
+    "name": "Mestre das Feras",
+    "category": "Arquétipo de Patrulheiro",
+    "source_id": "phb-2014",
+    "source_reference": "Player's Handbook (2014)"
+  },
+  {
+    "id": "gloom-stalker",
+    "class_id": "ranger",
+    "class_name": "Patrulheiro",
+    "name": "Perseguidor Sombrio",
+    "category": "Arquétipo de Patrulheiro",
+    "source_id": "xanathar-2017",
+    "source_reference": "Xanathar's Guide to Everything (2017)"
+  },
+  {
+    "id": "horizon-walker",
+    "class_id": "ranger",
+    "class_name": "Patrulheiro",
+    "name": "Andarilho do Horizonte",
+    "category": "Arquétipo de Patrulheiro",
+    "source_id": "xanathar-2017",
+    "source_reference": "Xanathar's Guide to Everything (2017)"
+  },
+  {
+    "id": "monster-slayer",
+    "class_id": "ranger",
+    "class_name": "Patrulheiro",
+    "name": "Matador de Monstros",
+    "category": "Arquétipo de Patrulheiro",
+    "source_id": "xanathar-2017",
+    "source_reference": "Xanathar's Guide to Everything (2017)"
+  },
+  {
+    "id": "fey-wanderer",
+    "class_id": "ranger",
+    "class_name": "Patrulheiro",
+    "name": "Andarilho Feérico",
+    "category": "Arquétipo de Patrulheiro",
+    "source_id": "tasha-2020",
+    "source_reference": "Tasha's Cauldron of Everything (2020)"
+  },
+  {
+    "id": "swarmkeeper",
+    "class_id": "ranger",
+    "class_name": "Patrulheiro",
+    "name": "Guardião do Enxame",
+    "category": "Arquétipo de Patrulheiro",
+    "source_id": "tasha-2020",
+    "source_reference": "Tasha's Cauldron of Everything (2020)"
+  },
+  {
+    "id": "drakewarden",
+    "class_id": "ranger",
+    "class_name": "Patrulheiro",
+    "name": "Guardião dos Dracos",
+    "category": "Arquétipo de Patrulheiro",
+    "source_id": "fizban-2021",
+    "source_reference": "Fizban's Treasury of Dragons (2021)"
+  },
+  {
+    "id": "thief",
+    "class_id": "rogue",
+    "class_name": "Ladino",
+    "name": "Ladrão",
+    "category": "Arquétipo de Ladino",
+    "source_id": "phb-2014",
+    "source_reference": "Player's Handbook (2014)"
+  },
+  {
+    "id": "assassin",
+    "class_id": "rogue",
+    "class_name": "Ladino",
+    "name": "Assassino",
+    "category": "Arquétipo de Ladino",
+    "source_id": "phb-2014",
+    "source_reference": "Player's Handbook (2014)"
+  },
+  {
+    "id": "arcane-trickster",
+    "class_id": "rogue",
+    "class_name": "Ladino",
+    "name": "Trapaceiro Arcano",
+    "category": "Arquétipo de Ladino",
+    "source_id": "phb-2014",
+    "source_reference": "Player's Handbook (2014)"
+  },
+  {
+    "id": "inquisitive",
+    "class_id": "rogue",
+    "class_name": "Ladino",
+    "name": "Inquisitivo",
+    "category": "Arquétipo de Ladino",
+    "source_id": "xanathar-2017",
+    "source_reference": "Xanathar's Guide to Everything (2017)"
+  },
+  {
+    "id": "mastermind",
+    "class_id": "rogue",
+    "class_name": "Ladino",
+    "name": "Mestre da Intriga",
+    "category": "Arquétipo de Ladino",
+    "source_id": "xanathar-2017",
+    "source_reference": "Xanathar's Guide to Everything (2017)"
+  },
+  {
+    "id": "scout",
+    "class_id": "rogue",
+    "class_name": "Ladino",
+    "name": "Batedor",
+    "category": "Arquétipo de Ladino",
+    "source_id": "xanathar-2017",
+    "source_reference": "Xanathar's Guide to Everything (2017)"
+  },
+  {
+    "id": "swashbuckler",
+    "class_id": "rogue",
+    "class_name": "Ladino",
+    "name": "Espadachim",
+    "category": "Arquétipo de Ladino",
+    "source_id": "xanathar-2017",
+    "source_reference": "Xanathar's Guide to Everything (2017)"
+  },
+  {
+    "id": "phantom",
+    "class_id": "rogue",
+    "class_name": "Ladino",
+    "name": "Fantasma",
+    "category": "Arquétipo de Ladino",
+    "source_id": "tasha-2020",
+    "source_reference": "Tasha's Cauldron of Everything (2020)"
+  },
+  {
+    "id": "soulknife",
+    "class_id": "rogue",
+    "class_name": "Ladino",
+    "name": "Lâmina Psíquica",
+    "category": "Arquétipo de Ladino",
+    "source_id": "tasha-2020",
+    "source_reference": "Tasha's Cauldron of Everything (2020)"
+  },
+  {
+    "id": "draconic-bloodline",
+    "class_id": "sorcerer",
+    "class_name": "Feiticeiro",
+    "name": "Linhagem Dracônica",
+    "category": "Origem Feiticeira",
+    "source_id": "phb-2014",
+    "source_reference": "Player's Handbook (2014)"
+  },
+  {
+    "id": "wild-magic",
+    "class_id": "sorcerer",
+    "class_name": "Feiticeiro",
+    "name": "Magia Selvagem",
+    "category": "Origem Feiticeira",
+    "source_id": "phb-2014",
+    "source_reference": "Player's Handbook (2014)"
+  },
+  {
+    "id": "divine-soul",
+    "class_id": "sorcerer",
+    "class_name": "Feiticeiro",
+    "name": "Alma Divina",
+    "category": "Origem Feiticeira",
+    "source_id": "xanathar-2017",
+    "source_reference": "Xanathar's Guide to Everything (2017)"
+  },
+  {
+    "id": "shadow-magic",
+    "class_id": "sorcerer",
+    "class_name": "Feiticeiro",
+    "name": "Magia das Sombras",
+    "category": "Origem Feiticeira",
+    "source_id": "xanathar-2017",
+    "source_reference": "Xanathar's Guide to Everything (2017)"
+  },
+  {
+    "id": "storm-sorcery",
+    "class_id": "sorcerer",
+    "class_name": "Feiticeiro",
+    "name": "Feitiçaria da Tempestade",
+    "category": "Origem Feiticeira",
+    "source_id": "xanathar-2017",
+    "source_reference": "Xanathar's Guide to Everything (2017)"
+  },
+  {
+    "id": "aberrant-mind",
+    "class_id": "sorcerer",
+    "class_name": "Feiticeiro",
+    "name": "Mente Aberrante",
+    "category": "Origem Feiticeira",
+    "source_id": "tasha-2020",
+    "source_reference": "Tasha's Cauldron of Everything (2020)"
+  },
+  {
+    "id": "clockwork-soul",
+    "class_id": "sorcerer",
+    "class_name": "Feiticeiro",
+    "name": "Alma Mecânica",
+    "category": "Origem Feiticeira",
+    "source_id": "tasha-2020",
+    "source_reference": "Tasha's Cauldron of Everything (2020)"
+  },
+  {
+    "id": "archfey",
+    "class_id": "warlock",
+    "class_name": "Bruxo",
+    "name": "A Arquifada",
+    "category": "Patrono Sobrenatural",
+    "source_id": "phb-2014",
+    "source_reference": "Player's Handbook 2014"
+  },
+  {
+    "id": "fiend",
+    "class_id": "warlock",
+    "class_name": "Bruxo",
+    "name": "O Corruptor",
+    "category": "Patrono Sobrenatural",
+    "source_id": "phb-2014",
+    "source_reference": "Player's Handbook 2014"
+  },
+  {
+    "id": "great-old-one",
+    "class_id": "warlock",
+    "class_name": "Bruxo",
+    "name": "O Grande Antigo",
+    "category": "Patrono Sobrenatural",
+    "source_id": "phb-2014",
+    "source_reference": "Player's Handbook 2014"
+  },
+  {
+    "id": "celestial",
+    "class_id": "warlock",
+    "class_name": "Bruxo",
+    "name": "O Celestial",
+    "category": "Patrono Sobrenatural",
+    "source_id": "xanathar-2017",
+    "source_reference": "Xanathar's Guide to Everything"
+  },
+  {
+    "id": "hexblade",
+    "class_id": "warlock",
+    "class_name": "Bruxo",
+    "name": "A Lâmina Maldita",
+    "category": "Patrono Sobrenatural",
+    "source_id": "xanathar-2017",
+    "source_reference": "Xanathar's Guide to Everything"
+  },
+  {
+    "id": "genie",
+    "class_id": "warlock",
+    "class_name": "Bruxo",
+    "name": "O Gênio",
+    "category": "Patrono Sobrenatural",
+    "source_id": "tasha-2020",
+    "source_reference": "Tasha's Cauldron of Everything"
+  },
+  {
+    "id": "fathomless",
+    "class_id": "warlock",
+    "class_name": "Bruxo",
+    "name": "O Insondável",
+    "category": "Patrono Sobrenatural",
+    "source_id": "tasha-2020",
+    "source_reference": "Tasha's Cauldron of Everything"
+  },
+  {
+    "id": "undead",
+    "class_id": "warlock",
+    "class_name": "Bruxo",
+    "name": "O Morto-Vivo",
+    "category": "Patrono Sobrenatural",
+    "source_id": "van-richten-2021",
+    "source_reference": "Van Richten's Guide to Ravenloft"
+  },
+  {
+    "id": "undying",
+    "class_id": "warlock",
+    "class_name": "Bruxo",
+    "name": "O Imortal",
+    "category": "Patrono Sobrenatural",
+    "source_id": "scag-2015",
+    "source_reference": "Sword Coast Adventurer's Guide"
+  },
+  {
+    "id": "abjuration",
+    "class_id": "wizard",
+    "class_name": "Mago",
+    "name": "Escola de Abjuração",
+    "category": "Tradição Arcana",
+    "source_id": "phb-2014",
+    "source_reference": "Player's Handbook (2014)"
+  },
+  {
+    "id": "conjuration",
+    "class_id": "wizard",
+    "class_name": "Mago",
+    "name": "Escola de Conjuração",
+    "category": "Tradição Arcana",
+    "source_id": "phb-2014",
+    "source_reference": "Player's Handbook (2014)"
+  },
+  {
+    "id": "divination",
+    "class_id": "wizard",
+    "class_name": "Mago",
+    "name": "Escola de Adivinhação",
+    "category": "Tradição Arcana",
+    "source_id": "phb-2014",
+    "source_reference": "Player's Handbook (2014)"
+  },
+  {
+    "id": "enchantment",
+    "class_id": "wizard",
+    "class_name": "Mago",
+    "name": "Escola de Encantamento",
+    "category": "Tradição Arcana",
+    "source_id": "phb-2014",
+    "source_reference": "Player's Handbook (2014)"
+  },
+  {
+    "id": "evocation",
+    "class_id": "wizard",
+    "class_name": "Mago",
+    "name": "Escola de Evocação",
+    "category": "Tradição Arcana",
+    "source_id": "phb-2014",
+    "source_reference": "Player's Handbook (2014)"
+  },
+  {
+    "id": "illusion",
+    "class_id": "wizard",
+    "class_name": "Mago",
+    "name": "Escola de Ilusão",
+    "category": "Tradição Arcana",
+    "source_id": "phb-2014",
+    "source_reference": "Player's Handbook (2014)"
+  },
+  {
+    "id": "necromancy",
+    "class_id": "wizard",
+    "class_name": "Mago",
+    "name": "Escola de Necromancia",
+    "category": "Tradição Arcana",
+    "source_id": "phb-2014",
+    "source_reference": "Player's Handbook (2014)"
+  },
+  {
+    "id": "transmutation",
+    "class_id": "wizard",
+    "class_name": "Mago",
+    "name": "Escola de Transmutação",
+    "category": "Tradição Arcana",
+    "source_id": "phb-2014",
+    "source_reference": "Player's Handbook (2014)"
+  },
+  {
+    "id": "war-magic",
+    "class_id": "wizard",
+    "class_name": "Mago",
+    "name": "Magia Bélica",
+    "category": "Tradição Arcana",
+    "source_id": "xanathar-2017",
+    "source_reference": "Xanathar's Guide to Everything (2017)"
+  },
+  {
+    "id": "bladesinging",
+    "class_id": "wizard",
+    "class_name": "Mago",
+    "name": "Tradição do Canto das Lâminas",
+    "category": "Tradição Arcana",
+    "source_id": "tasha-2020",
+    "source_reference": "Tasha's Cauldron of Everything (2020)"
+  },
+  {
+    "id": "scribes",
+    "class_id": "wizard",
+    "class_name": "Mago",
+    "name": "Ordem dos Escribas",
+    "category": "Tradição Arcana",
+    "source_id": "tasha-2020",
+    "source_reference": "Tasha's Cauldron of Everything (2020)"
+  },
+  {
+    "id": "chronurgy-magic",
+    "class_id": "wizard",
+    "class_name": "Mago",
+    "name": "Magia da Cronurgia",
+    "category": "Tradição Arcana",
+    "source_id": "wildemount-2020",
+    "source_reference": "Explorer's Guide to Wildemount (2020)"
+  },
+  {
+    "id": "graviturgy-magic",
+    "class_id": "wizard",
+    "class_name": "Mago",
+    "name": "Magia da Gravituria",
+    "category": "Tradição Arcana",
+    "source_id": "wildemount-2020",
+    "source_reference": "Explorer's Guide to Wildemount (2020)"
+  }
+]
