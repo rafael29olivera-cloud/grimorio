@@ -21768,16 +21768,6 @@
     "note": "Fica sempre preparada e não conta no limite de magias preparadas do Paladino."
   },
   {
-    "spell_id": "stoneskin",
-    "class_id": "monk",
-    "type": "special_access",
-    "subclass_id": "four-elements",
-    "feature_name": "Defesa da Montanha Eterna",
-    "minimum_level": 17,
-    "source_id": "phb-2014",
-    "note": "Disciplina elemental do Caminho dos Quatro Elementos; custa 5 pontos de ki para conjurar Pele de Pedra."
-  },
-  {
     "spell_id": "storm-sphere",
     "class_id": "sorcerer",
     "type": "class_list"
@@ -22023,5 +22013,2372 @@
     "minimum_level": 10,
     "source_id": "phb-2014",
     "note": "O Bardo pode escolher esta magia de outra lista de classe quando puder conjurar magias de 4º círculo; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "animate-objects",
+    "class_id": "bard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "animate-objects",
+    "class_id": "sorcerer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "animate-objects",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "animate-objects",
+    "class_id": "artificer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "animate-objects",
+    "class_id": "cleric",
+    "type": "always_prepared",
+    "subclass_id": "forge",
+    "feature_name": "Magias de Domínio",
+    "minimum_level": 9,
+    "source_id": "xanathar-2017",
+    "note": "Fica sempre preparada e não conta no limite de magias preparadas do Clérigo."
+  },
+  {
+    "spell_id": "antilife-shell",
+    "class_id": "druid",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "antilife-shell",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher esta magia de outra lista ao receber Segredos Mágicos no 10º nível; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "antilife-shell",
+    "class_id": "cleric",
+    "type": "always_prepared",
+    "subclass_id": "death-domain",
+    "feature_name": "Magias de Domínio",
+    "minimum_level": 9,
+    "source_id": "phb-2014",
+    "note": "Fica sempre preparada e não conta no limite de magias preparadas do Clérigo."
+  },
+  {
+    "spell_id": "antilife-shell",
+    "class_id": "cleric",
+    "type": "always_prepared",
+    "subclass_id": "grave",
+    "feature_name": "Magias de Domínio",
+    "minimum_level": 9,
+    "source_id": "xanathar-2017",
+    "note": "Fica sempre preparada e não conta no limite de magias preparadas do Clérigo."
+  },
+  {
+    "spell_id": "antilife-shell",
+    "class_id": "warlock",
+    "type": "expanded_list",
+    "subclass_id": "undead",
+    "feature_name": "Lista Expandida do Patrono",
+    "minimum_level": 9,
+    "source_id": "phb-2014",
+    "note": "A magia entra nas opções da lista expandida do patrono, mas não é automaticamente conhecida."
+  },
+  {
+    "spell_id": "awaken",
+    "class_id": "bard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "awaken",
+    "class_id": "druid",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "banishing-smite",
+    "class_id": "paladin",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "banishing-smite",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher esta magia de outra lista ao receber Segredos Mágicos no 10º nível; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "banishing-smite",
+    "class_id": "artificer",
+    "type": "always_prepared",
+    "subclass_id": "battle-smith",
+    "feature_name": "Magias do Ferreiro de Batalha",
+    "minimum_level": 17,
+    "source_id": "tasha-2020",
+    "note": "Fica sempre preparada e não conta no limite de magias preparadas do Artífice."
+  },
+  {
+    "spell_id": "banishing-smite",
+    "class_id": "warlock",
+    "type": "expanded_list",
+    "subclass_id": "hexblade",
+    "feature_name": "Lista Expandida do Patrono",
+    "minimum_level": 9,
+    "source_id": "xanathar-2017",
+    "note": "A magia entra nas opções da lista expandida do patrono, mas não é automaticamente conhecida."
+  },
+  {
+    "spell_id": "bigbys-hand",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "bigbys-hand",
+    "class_id": "artificer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "bigbys-hand",
+    "class_id": "sorcerer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "bigbys-hand",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher esta magia de outra lista ao receber Segredos Mágicos no 10º nível; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "bigbys-hand",
+    "class_id": "warlock",
+    "type": "expanded_list",
+    "subclass_id": "fathomless",
+    "feature_name": "Lista Expandida do Patrono",
+    "minimum_level": 9,
+    "source_id": "tasha-2020",
+    "note": "A magia entra nas opções da lista expandida do patrono, mas não é automaticamente conhecida."
+  },
+  {
+    "spell_id": "circle-of-power",
+    "class_id": "paladin",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "circle-of-power",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher esta magia de outra lista ao receber Segredos Mágicos no 10º nível; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "circle-of-power",
+    "class_id": "cleric",
+    "type": "always_prepared",
+    "subclass_id": "twilight-domain",
+    "feature_name": "Magias de Domínio",
+    "minimum_level": 9,
+    "source_id": "tasha-2020",
+    "note": "Fica sempre preparada e não conta no limite de magias preparadas do Clérigo."
+  },
+  {
+    "spell_id": "circle-of-power",
+    "class_id": "paladin",
+    "type": "always_prepared",
+    "subclass_id": "crown",
+    "feature_name": "Magias de Juramento",
+    "minimum_level": 17,
+    "source_id": "phb-2014",
+    "note": "Fica sempre preparada e não conta no limite de magias preparadas do Paladino."
+  },
+  {
+    "spell_id": "cloudkill",
+    "class_id": "sorcerer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "cloudkill",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "cloudkill",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher esta magia de outra lista ao receber Segredos Mágicos no 10º nível; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "cloudkill",
+    "class_id": "artificer",
+    "type": "always_prepared",
+    "subclass_id": "alchemist",
+    "feature_name": "Magias do Alquimista",
+    "minimum_level": 17,
+    "source_id": "tasha-2020",
+    "note": "Fica sempre preparada e não conta no limite de magias preparadas do Artífice."
+  },
+  {
+    "spell_id": "cloudkill",
+    "class_id": "cleric",
+    "type": "always_prepared",
+    "subclass_id": "death-domain",
+    "feature_name": "Magias de Domínio",
+    "minimum_level": 9,
+    "source_id": "phb-2014",
+    "note": "Fica sempre preparada e não conta no limite de magias preparadas do Clérigo."
+  },
+  {
+    "spell_id": "cloudkill",
+    "class_id": "druid",
+    "type": "subclass_option",
+    "subclass_id": "land",
+    "feature_name": "Círculo da Terra — Subterrâneo",
+    "minimum_level": 9,
+    "source_id": "phb-2014",
+    "note": "Fica sempre preparada quando o terreno escolhido for Subterrâneo."
+  },
+  {
+    "spell_id": "cloudkill",
+    "class_id": "druid",
+    "type": "always_prepared",
+    "subclass_id": "spores",
+    "feature_name": "Magias do Círculo dos Esporos",
+    "minimum_level": 9,
+    "source_id": "tasha-2020",
+    "note": "Fica sempre preparada e não conta no limite de magias preparadas do Druida."
+  },
+  {
+    "spell_id": "cloudkill",
+    "class_id": "paladin",
+    "type": "always_prepared",
+    "subclass_id": "conquest",
+    "feature_name": "Magias de Juramento",
+    "minimum_level": 17,
+    "source_id": "xanathar-2017",
+    "note": "Fica sempre preparada e não conta no limite de magias preparadas do Paladino."
+  },
+  {
+    "spell_id": "cloudkill",
+    "class_id": "warlock",
+    "type": "expanded_list",
+    "subclass_id": "undead",
+    "feature_name": "Lista Expandida do Patrono",
+    "minimum_level": 9,
+    "source_id": "phb-2014",
+    "note": "A magia entra nas opções da lista expandida do patrono, mas não é automaticamente conhecida."
+  },
+  {
+    "spell_id": "commune",
+    "class_id": "cleric",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "commune",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher esta magia de outra lista ao receber Segredos Mágicos no 10º nível; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "commune",
+    "class_id": "cleric",
+    "type": "always_prepared",
+    "subclass_id": "order-domain",
+    "feature_name": "Magias de Domínio",
+    "minimum_level": 9,
+    "source_id": "tasha-2020",
+    "note": "Fica sempre preparada e não conta no limite de magias preparadas do Clérigo."
+  },
+  {
+    "spell_id": "commune",
+    "class_id": "paladin",
+    "type": "always_prepared",
+    "subclass_id": "devotion",
+    "feature_name": "Magias de Juramento",
+    "minimum_level": 17,
+    "source_id": "phb-2014",
+    "note": "Fica sempre preparada e não conta no limite de magias preparadas do Paladino."
+  },
+  {
+    "spell_id": "commune",
+    "class_id": "paladin",
+    "type": "always_prepared",
+    "subclass_id": "glory",
+    "feature_name": "Magias de Juramento",
+    "minimum_level": 17,
+    "source_id": "tasha-2020",
+    "note": "Fica sempre preparada e não conta no limite de magias preparadas do Paladino."
+  },
+  {
+    "spell_id": "commune",
+    "class_id": "sorcerer",
+    "type": "subclass_option",
+    "subclass_id": "divine-soul",
+    "feature_name": "Magia Divina",
+    "minimum_level": 9,
+    "source_id": "xanathar-2017",
+    "note": "Ao aprender ou substituir uma magia de Feiticeiro, a Alma Divina pode escolhê-la da lista de Clérigo; ela passa a contar como magia de Feiticeiro."
+  },
+  {
+    "spell_id": "commune-with-nature",
+    "class_id": "druid",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "commune-with-nature",
+    "class_id": "ranger",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "commune-with-nature",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher esta magia de outra lista ao receber Segredos Mágicos no 10º nível; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "commune-with-nature",
+    "class_id": "druid",
+    "type": "subclass_option",
+    "subclass_id": "land",
+    "feature_name": "Círculo da Terra — Floresta",
+    "minimum_level": 9,
+    "source_id": "phb-2014",
+    "note": "Fica sempre preparada quando o terreno escolhido for Floresta."
+  },
+  {
+    "spell_id": "commune-with-nature",
+    "class_id": "paladin",
+    "type": "always_prepared",
+    "subclass_id": "ancients",
+    "feature_name": "Magias de Juramento",
+    "minimum_level": 17,
+    "source_id": "phb-2014",
+    "note": "Fica sempre preparada e não conta no limite de magias preparadas do Paladino."
+  },
+  {
+    "spell_id": "cone-of-cold",
+    "class_id": "sorcerer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "cone-of-cold",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "cone-of-cold",
+    "class_id": "druid",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "cone-of-cold",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher esta magia de outra lista ao receber Segredos Mágicos no 10º nível; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "cone-of-cold",
+    "class_id": "artificer",
+    "type": "always_prepared",
+    "subclass_id": "artillerist",
+    "feature_name": "Magias do Artilheiro",
+    "minimum_level": 17,
+    "source_id": "tasha-2020",
+    "note": "Fica sempre preparada e não conta no limite de magias preparadas do Artífice."
+  },
+  {
+    "spell_id": "cone-of-cold",
+    "class_id": "druid",
+    "type": "subclass_option",
+    "subclass_id": "land",
+    "feature_name": "Círculo da Terra — Ártico",
+    "minimum_level": 9,
+    "source_id": "phb-2014",
+    "note": "Fica sempre preparada quando o terreno escolhido for Ártico."
+  },
+  {
+    "spell_id": "cone-of-cold",
+    "class_id": "warlock",
+    "type": "expanded_list",
+    "subclass_id": "hexblade",
+    "feature_name": "Lista Expandida do Patrono",
+    "minimum_level": 9,
+    "source_id": "xanathar-2017",
+    "note": "A magia entra nas opções da lista expandida do patrono, mas não é automaticamente conhecida."
+  },
+  {
+    "spell_id": "cone-of-cold",
+    "class_id": "warlock",
+    "type": "expanded_list",
+    "subclass_id": "fathomless",
+    "feature_name": "Lista Expandida do Patrono",
+    "minimum_level": 9,
+    "source_id": "tasha-2020",
+    "note": "A magia entra nas opções da lista expandida do patrono, mas não é automaticamente conhecida."
+  },
+  {
+    "spell_id": "cone-of-cold",
+    "class_id": "warlock",
+    "type": "expanded_list",
+    "subclass_id": "genie",
+    "feature_name": "Lista Expandida do Gênio",
+    "minimum_level": 9,
+    "source_id": "tasha-2020",
+    "note": "Disponível ao Bruxo do Gênio cujo patrono é do tipo Marid; não é automaticamente conhecida."
+  },
+  {
+    "spell_id": "conjure-elemental",
+    "class_id": "druid",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "conjure-elemental",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "conjure-elemental",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher esta magia de outra lista ao receber Segredos Mágicos no 10º nível; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "conjure-elemental",
+    "class_id": "druid",
+    "type": "subclass_option",
+    "subclass_id": "land",
+    "feature_name": "Círculo da Terra — Costa",
+    "minimum_level": 9,
+    "source_id": "phb-2014",
+    "note": "Fica sempre preparada quando o terreno escolhido for Costa."
+  },
+  {
+    "spell_id": "conjure-volley",
+    "class_id": "ranger",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "conjure-volley",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher esta magia de outra lista ao receber Segredos Mágicos no 10º nível; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "contact-other-plane",
+    "class_id": "warlock",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "contact-other-plane",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "contact-other-plane",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher esta magia de outra lista ao receber Segredos Mágicos no 10º nível; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "contagion",
+    "class_id": "cleric",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "contagion",
+    "class_id": "druid",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "contagion",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher esta magia de outra lista ao receber Segredos Mágicos no 10º nível; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "contagion",
+    "class_id": "druid",
+    "type": "always_prepared",
+    "subclass_id": "spores",
+    "feature_name": "Magias do Círculo dos Esporos",
+    "minimum_level": 9,
+    "source_id": "tasha-2020",
+    "note": "Fica sempre preparada e não conta no limite de magias preparadas do Druida."
+  },
+  {
+    "spell_id": "contagion",
+    "class_id": "paladin",
+    "type": "always_prepared",
+    "subclass_id": "oathbreaker",
+    "feature_name": "Magias de Juramento",
+    "minimum_level": 17,
+    "source_id": "phb-2014",
+    "note": "Fica sempre preparada e não conta no limite de magias preparadas do Paladino."
+  },
+  {
+    "spell_id": "contagion",
+    "class_id": "sorcerer",
+    "type": "subclass_option",
+    "subclass_id": "divine-soul",
+    "feature_name": "Magia Divina",
+    "minimum_level": 9,
+    "source_id": "xanathar-2017",
+    "note": "Ao aprender ou substituir uma magia de Feiticeiro, a Alma Divina pode escolhê-la da lista de Clérigo; ela passa a contar como magia de Feiticeiro."
+  },
+  {
+    "spell_id": "contagion",
+    "class_id": "warlock",
+    "type": "expanded_list",
+    "subclass_id": "undying",
+    "feature_name": "Lista Expandida do Patrono",
+    "minimum_level": 9,
+    "source_id": "phb-2014",
+    "note": "A magia entra nas opções da lista expandida do patrono, mas não é automaticamente conhecida."
+  },
+  {
+    "spell_id": "control-winds",
+    "class_id": "druid",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "control-winds",
+    "class_id": "sorcerer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "control-winds",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "control-winds",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher esta magia de outra lista ao receber Segredos Mágicos no 10º nível; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "create-spelljamming-helm",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "create-spelljamming-helm",
+    "class_id": "artificer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "create-spelljamming-helm",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher esta magia de outra lista ao receber Segredos Mágicos no 10º nível; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "creation",
+    "class_id": "sorcerer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "creation",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "creation",
+    "class_id": "artificer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "creation",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher esta magia de outra lista ao receber Segredos Mágicos no 10º nível; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "creation",
+    "class_id": "cleric",
+    "type": "always_prepared",
+    "subclass_id": "forge",
+    "feature_name": "Magias de Domínio",
+    "minimum_level": 9,
+    "source_id": "xanathar-2017",
+    "note": "Fica sempre preparada e não conta no limite de magias preparadas do Clérigo."
+  },
+  {
+    "spell_id": "creation",
+    "class_id": "warlock",
+    "type": "expanded_list",
+    "subclass_id": "genie",
+    "feature_name": "Lista Expandida do Gênio",
+    "minimum_level": 9,
+    "source_id": "tasha-2020",
+    "note": "Disponível nas opções da lista expandida do Gênio; não é automaticamente conhecida."
+  },
+  {
+    "spell_id": "danse-macabre",
+    "class_id": "warlock",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "danse-macabre",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "danse-macabre",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher esta magia de outra lista ao receber Segredos Mágicos no 10º nível; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "dawn",
+    "class_id": "cleric",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "dawn",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "dawn",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher esta magia de outra lista ao receber Segredos Mágicos no 10º nível; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "dawn",
+    "class_id": "sorcerer",
+    "type": "subclass_option",
+    "subclass_id": "divine-soul",
+    "feature_name": "Magia Divina",
+    "minimum_level": 9,
+    "source_id": "xanathar-2017",
+    "note": "Ao aprender ou substituir uma magia de Feiticeiro, a Alma Divina pode escolhê-la da lista de Clérigo; ela passa a contar como magia de Feiticeiro."
+  },
+  {
+    "spell_id": "destructive-wave",
+    "class_id": "paladin",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "destructive-wave",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher esta magia de outra lista ao receber Segredos Mágicos no 10º nível; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "destructive-wave",
+    "class_id": "cleric",
+    "type": "always_prepared",
+    "subclass_id": "tempest",
+    "feature_name": "Magias de Domínio",
+    "minimum_level": 9,
+    "source_id": "phb-2014",
+    "note": "Fica sempre preparada e não conta no limite de magias preparadas do Clérigo."
+  },
+  {
+    "spell_id": "dispel-evil-and-good",
+    "class_id": "cleric",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "dispel-evil-and-good",
+    "class_id": "paladin",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "dispel-evil-and-good",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher esta magia de outra lista ao receber Segredos Mágicos no 10º nível; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "dispel-evil-and-good",
+    "class_id": "sorcerer",
+    "type": "subclass_option",
+    "subclass_id": "divine-soul",
+    "feature_name": "Magia Divina",
+    "minimum_level": 9,
+    "source_id": "xanathar-2017",
+    "note": "Ao aprender ou substituir uma magia de Feiticeiro, a Alma Divina pode escolhê-la da lista de Clérigo; ela passa a contar como magia de Feiticeiro."
+  },
+  {
+    "spell_id": "dominate-person",
+    "class_id": "bard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "dominate-person",
+    "class_id": "sorcerer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "dominate-person",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "dominate-person",
+    "class_id": "cleric",
+    "type": "always_prepared",
+    "subclass_id": "trickery",
+    "feature_name": "Magias de Domínio",
+    "minimum_level": 9,
+    "source_id": "phb-2014",
+    "note": "Fica sempre preparada e não conta no limite de magias preparadas do Clérigo."
+  },
+  {
+    "spell_id": "dominate-person",
+    "class_id": "cleric",
+    "type": "always_prepared",
+    "subclass_id": "order-domain",
+    "feature_name": "Magias de Domínio",
+    "minimum_level": 9,
+    "source_id": "tasha-2020",
+    "note": "Fica sempre preparada e não conta no limite de magias preparadas do Clérigo."
+  },
+  {
+    "spell_id": "dominate-person",
+    "class_id": "paladin",
+    "type": "always_prepared",
+    "subclass_id": "oathbreaker",
+    "feature_name": "Magias de Juramento",
+    "minimum_level": 17,
+    "source_id": "phb-2014",
+    "note": "Fica sempre preparada e não conta no limite de magias preparadas do Paladino."
+  },
+  {
+    "spell_id": "dominate-person",
+    "class_id": "paladin",
+    "type": "always_prepared",
+    "subclass_id": "conquest",
+    "feature_name": "Magias de Juramento",
+    "minimum_level": 17,
+    "source_id": "xanathar-2017",
+    "note": "Fica sempre preparada e não conta no limite de magias preparadas do Paladino."
+  },
+  {
+    "spell_id": "dominate-person",
+    "class_id": "warlock",
+    "type": "expanded_list",
+    "subclass_id": "archfey",
+    "feature_name": "Lista Expandida do Patrono",
+    "minimum_level": 9,
+    "source_id": "phb-2014",
+    "note": "A magia entra nas opções da lista expandida do patrono, mas não é automaticamente conhecida."
+  },
+  {
+    "spell_id": "dominate-person",
+    "class_id": "warlock",
+    "type": "expanded_list",
+    "subclass_id": "great-old-one",
+    "feature_name": "Lista Expandida do Patrono",
+    "minimum_level": 9,
+    "source_id": "phb-2014",
+    "note": "A magia entra nas opções da lista expandida do patrono, mas não é automaticamente conhecida."
+  },
+  {
+    "spell_id": "dream",
+    "class_id": "bard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "dream",
+    "class_id": "warlock",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "dream",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "dream",
+    "class_id": "druid",
+    "type": "subclass_option",
+    "subclass_id": "land",
+    "feature_name": "Círculo da Terra — Pradaria",
+    "minimum_level": 9,
+    "source_id": "phb-2014",
+    "note": "Fica sempre preparada quando o terreno escolhido for Pradaria."
+  },
+  {
+    "spell_id": "enervation",
+    "class_id": "sorcerer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "enervation",
+    "class_id": "warlock",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "enervation",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "enervation",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher esta magia de outra lista ao receber Segredos Mágicos no 10º nível; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "far-step",
+    "class_id": "sorcerer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "far-step",
+    "class_id": "warlock",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "far-step",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "far-step",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher esta magia de outra lista ao receber Segredos Mágicos no 10º nível; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "flame-strike",
+    "class_id": "cleric",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "flame-strike",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher esta magia de outra lista ao receber Segredos Mágicos no 10º nível; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "flame-strike",
+    "class_id": "cleric",
+    "type": "always_prepared",
+    "subclass_id": "light",
+    "feature_name": "Magias de Domínio",
+    "minimum_level": 9,
+    "source_id": "phb-2014",
+    "note": "Fica sempre preparada e não conta no limite de magias preparadas do Clérigo."
+  },
+  {
+    "spell_id": "flame-strike",
+    "class_id": "cleric",
+    "type": "always_prepared",
+    "subclass_id": "war",
+    "feature_name": "Magias de Domínio",
+    "minimum_level": 9,
+    "source_id": "phb-2014",
+    "note": "Fica sempre preparada e não conta no limite de magias preparadas do Clérigo."
+  },
+  {
+    "spell_id": "flame-strike",
+    "class_id": "druid",
+    "type": "always_prepared",
+    "subclass_id": "wildfire",
+    "feature_name": "Magias do Círculo do Fogo Selvagem",
+    "minimum_level": 9,
+    "source_id": "tasha-2020",
+    "note": "Fica sempre preparada e não conta no limite de magias preparadas do Druida."
+  },
+  {
+    "spell_id": "flame-strike",
+    "class_id": "paladin",
+    "type": "always_prepared",
+    "subclass_id": "devotion",
+    "feature_name": "Magias de Juramento",
+    "minimum_level": 17,
+    "source_id": "phb-2014",
+    "note": "Fica sempre preparada e não conta no limite de magias preparadas do Paladino."
+  },
+  {
+    "spell_id": "flame-strike",
+    "class_id": "paladin",
+    "type": "always_prepared",
+    "subclass_id": "glory",
+    "feature_name": "Magias de Juramento",
+    "minimum_level": 17,
+    "source_id": "tasha-2020",
+    "note": "Fica sempre preparada e não conta no limite de magias preparadas do Paladino."
+  },
+  {
+    "spell_id": "flame-strike",
+    "class_id": "sorcerer",
+    "type": "subclass_option",
+    "subclass_id": "divine-soul",
+    "feature_name": "Magia Divina",
+    "minimum_level": 9,
+    "source_id": "xanathar-2017",
+    "note": "Ao aprender ou substituir uma magia de Feiticeiro, a Alma Divina pode escolhê-la da lista de Clérigo; ela passa a contar como magia de Feiticeiro."
+  },
+  {
+    "spell_id": "flame-strike",
+    "class_id": "warlock",
+    "type": "expanded_list",
+    "subclass_id": "fiend",
+    "feature_name": "Lista Expandida do Patrono",
+    "minimum_level": 9,
+    "source_id": "phb-2014",
+    "note": "A magia entra nas opções da lista expandida do patrono, mas não é automaticamente conhecida."
+  },
+  {
+    "spell_id": "flame-strike",
+    "class_id": "warlock",
+    "type": "expanded_list",
+    "subclass_id": "celestial",
+    "feature_name": "Lista Expandida do Patrono",
+    "minimum_level": 9,
+    "source_id": "xanathar-2017",
+    "note": "A magia entra nas opções da lista expandida do patrono, mas não é automaticamente conhecida."
+  },
+  {
+    "spell_id": "flame-strike",
+    "class_id": "warlock",
+    "type": "expanded_list",
+    "subclass_id": "genie",
+    "feature_name": "Lista Expandida do Gênio",
+    "minimum_level": 9,
+    "source_id": "tasha-2020",
+    "note": "Disponível ao Bruxo do Gênio cujo patrono é do tipo Efreeti; não é automaticamente conhecida."
+  },
+  {
+    "spell_id": "geas",
+    "class_id": "bard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "geas",
+    "class_id": "cleric",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "geas",
+    "class_id": "druid",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "geas",
+    "class_id": "paladin",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "geas",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "geas",
+    "class_id": "paladin",
+    "type": "always_prepared",
+    "subclass_id": "crown",
+    "feature_name": "Magias de Juramento",
+    "minimum_level": 17,
+    "source_id": "phb-2014",
+    "note": "Fica sempre preparada e não conta no limite de magias preparadas do Paladino."
+  },
+  {
+    "spell_id": "geas",
+    "class_id": "sorcerer",
+    "type": "subclass_option",
+    "subclass_id": "divine-soul",
+    "feature_name": "Magia Divina",
+    "minimum_level": 9,
+    "source_id": "xanathar-2017",
+    "note": "Ao aprender ou substituir uma magia de Feiticeiro, a Alma Divina pode escolhê-la da lista de Clérigo; ela passa a contar como magia de Feiticeiro."
+  },
+  {
+    "spell_id": "greater-restoration",
+    "class_id": "bard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "greater-restoration",
+    "class_id": "cleric",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "greater-restoration",
+    "class_id": "druid",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "greater-restoration",
+    "class_id": "artificer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "greater-restoration",
+    "class_id": "ranger",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "greater-restoration",
+    "class_id": "cleric",
+    "type": "always_prepared",
+    "subclass_id": "peace-domain",
+    "feature_name": "Magias de Domínio",
+    "minimum_level": 9,
+    "source_id": "tasha-2020",
+    "note": "Fica sempre preparada e não conta no limite de magias preparadas do Clérigo."
+  },
+  {
+    "spell_id": "greater-restoration",
+    "class_id": "sorcerer",
+    "type": "subclass_option",
+    "subclass_id": "divine-soul",
+    "feature_name": "Magia Divina",
+    "minimum_level": 9,
+    "source_id": "xanathar-2017",
+    "note": "Ao aprender ou substituir uma magia de Feiticeiro, a Alma Divina pode escolhê-la da lista de Clérigo; ela passa a contar como magia de Feiticeiro."
+  },
+  {
+    "spell_id": "greater-restoration",
+    "class_id": "sorcerer",
+    "type": "additional_known",
+    "subclass_id": "clockwork-soul",
+    "feature_name": "Magias da Alma Mecânica",
+    "minimum_level": 9,
+    "source_id": "tasha-2020",
+    "note": "Magia adicional conhecida; não consome uma escolha normal da lista de magias conhecidas do Feiticeiro."
+  },
+  {
+    "spell_id": "greater-restoration",
+    "class_id": "warlock",
+    "type": "expanded_list",
+    "subclass_id": "celestial",
+    "feature_name": "Lista Expandida do Patrono",
+    "minimum_level": 9,
+    "source_id": "xanathar-2017",
+    "note": "A magia entra nas opções da lista expandida do patrono, mas não é automaticamente conhecida."
+  },
+  {
+    "spell_id": "hallow",
+    "class_id": "cleric",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "hallow",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher esta magia de outra lista ao receber Segredos Mágicos no 10º nível; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "hallow",
+    "class_id": "sorcerer",
+    "type": "subclass_option",
+    "subclass_id": "divine-soul",
+    "feature_name": "Magia Divina",
+    "minimum_level": 9,
+    "source_id": "xanathar-2017",
+    "note": "Ao aprender ou substituir uma magia de Feiticeiro, a Alma Divina pode escolhê-la da lista de Clérigo; ela passa a contar como magia de Feiticeiro."
+  },
+  {
+    "spell_id": "hallow",
+    "class_id": "warlock",
+    "type": "expanded_list",
+    "subclass_id": "fiend",
+    "feature_name": "Lista Expandida do Patrono",
+    "minimum_level": 9,
+    "source_id": "phb-2014",
+    "note": "A magia entra nas opções da lista expandida do patrono, mas não é automaticamente conhecida."
+  },
+  {
+    "spell_id": "hold-monster",
+    "class_id": "bard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "hold-monster",
+    "class_id": "sorcerer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "hold-monster",
+    "class_id": "warlock",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "hold-monster",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "hold-monster",
+    "class_id": "cleric",
+    "type": "always_prepared",
+    "subclass_id": "war",
+    "feature_name": "Magias de Domínio",
+    "minimum_level": 9,
+    "source_id": "phb-2014",
+    "note": "Fica sempre preparada e não conta no limite de magias preparadas do Clérigo."
+  },
+  {
+    "spell_id": "hold-monster",
+    "class_id": "paladin",
+    "type": "always_prepared",
+    "subclass_id": "vengeance",
+    "feature_name": "Magias de Juramento",
+    "minimum_level": 17,
+    "source_id": "phb-2014",
+    "note": "Fica sempre preparada e não conta no limite de magias preparadas do Paladino."
+  },
+  {
+    "spell_id": "hold-monster",
+    "class_id": "paladin",
+    "type": "always_prepared",
+    "subclass_id": "redemption",
+    "feature_name": "Magias de Juramento",
+    "minimum_level": 17,
+    "source_id": "xanathar-2017",
+    "note": "Fica sempre preparada e não conta no limite de magias preparadas do Paladino."
+  },
+  {
+    "spell_id": "hold-monster",
+    "class_id": "paladin",
+    "type": "always_prepared",
+    "subclass_id": "watchers",
+    "feature_name": "Magias de Juramento",
+    "minimum_level": 17,
+    "source_id": "tasha-2020",
+    "note": "Fica sempre preparada e não conta no limite de magias preparadas do Paladino."
+  },
+  {
+    "spell_id": "hold-monster",
+    "class_id": "ranger",
+    "type": "additional_known",
+    "subclass_id": "monster-slayer",
+    "feature_name": "Magias do Matador de Monstros",
+    "minimum_level": 17,
+    "source_id": "xanathar-2017",
+    "note": "Magia adicional conhecida; não consome uma escolha normal de magia do Patrulheiro."
+  },
+  {
+    "spell_id": "holy-weapon",
+    "class_id": "cleric",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "holy-weapon",
+    "class_id": "paladin",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "holy-weapon",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher esta magia de outra lista ao receber Segredos Mágicos no 10º nível; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "holy-weapon",
+    "class_id": "sorcerer",
+    "type": "subclass_option",
+    "subclass_id": "divine-soul",
+    "feature_name": "Magia Divina",
+    "minimum_level": 9,
+    "source_id": "xanathar-2017",
+    "note": "Ao aprender ou substituir uma magia de Feiticeiro, a Alma Divina pode escolhê-la da lista de Clérigo; ela passa a contar como magia de Feiticeiro."
+  },
+  {
+    "spell_id": "immolation",
+    "class_id": "sorcerer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "immolation",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "immolation",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher esta magia de outra lista ao receber Segredos Mágicos no 10º nível; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "infernal-calling",
+    "class_id": "warlock",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "infernal-calling",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "infernal-calling",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher esta magia de outra lista ao receber Segredos Mágicos no 10º nível; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "insect-plague",
+    "class_id": "cleric",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "insect-plague",
+    "class_id": "druid",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "insect-plague",
+    "class_id": "sorcerer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "insect-plague",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher esta magia de outra lista ao receber Segredos Mágicos no 10º nível; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "insect-plague",
+    "class_id": "cleric",
+    "type": "always_prepared",
+    "subclass_id": "nature",
+    "feature_name": "Magias de Domínio",
+    "minimum_level": 9,
+    "source_id": "phb-2014",
+    "note": "Fica sempre preparada e não conta no limite de magias preparadas do Clérigo."
+  },
+  {
+    "spell_id": "insect-plague",
+    "class_id": "cleric",
+    "type": "always_prepared",
+    "subclass_id": "tempest",
+    "feature_name": "Magias de Domínio",
+    "minimum_level": 9,
+    "source_id": "phb-2014",
+    "note": "Fica sempre preparada e não conta no limite de magias preparadas do Clérigo."
+  },
+  {
+    "spell_id": "insect-plague",
+    "class_id": "druid",
+    "type": "subclass_option",
+    "subclass_id": "land",
+    "feature_name": "Círculo da Terra — Deserto",
+    "minimum_level": 9,
+    "source_id": "phb-2014",
+    "note": "Fica sempre preparada quando o terreno escolhido for Deserto."
+  },
+  {
+    "spell_id": "insect-plague",
+    "class_id": "druid",
+    "type": "subclass_option",
+    "subclass_id": "land",
+    "feature_name": "Círculo da Terra — Pradaria",
+    "minimum_level": 9,
+    "source_id": "phb-2014",
+    "note": "Fica sempre preparada quando o terreno escolhido for Pradaria."
+  },
+  {
+    "spell_id": "insect-plague",
+    "class_id": "druid",
+    "type": "subclass_option",
+    "subclass_id": "land",
+    "feature_name": "Círculo da Terra — Pântano",
+    "minimum_level": 9,
+    "source_id": "phb-2014",
+    "note": "Fica sempre preparada quando o terreno escolhido for Pântano."
+  },
+  {
+    "spell_id": "insect-plague",
+    "class_id": "druid",
+    "type": "subclass_option",
+    "subclass_id": "land",
+    "feature_name": "Círculo da Terra — Subterrâneo",
+    "minimum_level": 9,
+    "source_id": "phb-2014",
+    "note": "Fica sempre preparada quando o terreno escolhido for Subterrâneo."
+  },
+  {
+    "spell_id": "insect-plague",
+    "class_id": "ranger",
+    "type": "additional_known",
+    "subclass_id": "swarmkeeper",
+    "feature_name": "Magias do Guardião do Enxame",
+    "minimum_level": 17,
+    "source_id": "tasha-2020",
+    "note": "Magia adicional conhecida; não consome uma escolha normal de magia do Patrulheiro."
+  },
+  {
+    "spell_id": "insect-plague",
+    "class_id": "sorcerer",
+    "type": "subclass_option",
+    "subclass_id": "divine-soul",
+    "feature_name": "Magia Divina",
+    "minimum_level": 9,
+    "source_id": "xanathar-2017",
+    "note": "Ao aprender ou substituir uma magia de Feiticeiro, a Alma Divina pode escolhê-la da lista de Clérigo; ela passa a contar como magia de Feiticeiro."
+  },
+  {
+    "spell_id": "legend-lore",
+    "class_id": "bard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "legend-lore",
+    "class_id": "cleric",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "legend-lore",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "legend-lore",
+    "class_id": "cleric",
+    "type": "always_prepared",
+    "subclass_id": "knowledge",
+    "feature_name": "Magias de Domínio",
+    "minimum_level": 9,
+    "source_id": "phb-2014",
+    "note": "Fica sempre preparada e não conta no limite de magias preparadas do Clérigo."
+  },
+  {
+    "spell_id": "legend-lore",
+    "class_id": "sorcerer",
+    "type": "subclass_option",
+    "subclass_id": "divine-soul",
+    "feature_name": "Magia Divina",
+    "minimum_level": 9,
+    "source_id": "xanathar-2017",
+    "note": "Ao aprender ou substituir uma magia de Feiticeiro, a Alma Divina pode escolhê-la da lista de Clérigo; ela passa a contar como magia de Feiticeiro."
+  },
+  {
+    "spell_id": "legend-lore",
+    "class_id": "warlock",
+    "type": "expanded_list",
+    "subclass_id": "undying",
+    "feature_name": "Lista Expandida do Patrono",
+    "minimum_level": 9,
+    "source_id": "phb-2014",
+    "note": "A magia entra nas opções da lista expandida do patrono, mas não é automaticamente conhecida."
+  },
+  {
+    "spell_id": "maelstrom",
+    "class_id": "druid",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "maelstrom",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher esta magia de outra lista ao receber Segredos Mágicos no 10º nível; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "mass-cure-wounds",
+    "class_id": "bard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "mass-cure-wounds",
+    "class_id": "cleric",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "mass-cure-wounds",
+    "class_id": "druid",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "mass-cure-wounds",
+    "class_id": "artificer",
+    "type": "always_prepared",
+    "subclass_id": "battle-smith",
+    "feature_name": "Magias do Ferreiro de Batalha",
+    "minimum_level": 17,
+    "source_id": "tasha-2020",
+    "note": "Fica sempre preparada e não conta no limite de magias preparadas do Artífice."
+  },
+  {
+    "spell_id": "mass-cure-wounds",
+    "class_id": "cleric",
+    "type": "always_prepared",
+    "subclass_id": "life",
+    "feature_name": "Magias de Domínio",
+    "minimum_level": 9,
+    "source_id": "phb-2014",
+    "note": "Fica sempre preparada e não conta no limite de magias preparadas do Clérigo."
+  },
+  {
+    "spell_id": "mass-cure-wounds",
+    "class_id": "druid",
+    "type": "always_prepared",
+    "subclass_id": "wildfire",
+    "feature_name": "Magias do Círculo do Fogo Selvagem",
+    "minimum_level": 9,
+    "source_id": "tasha-2020",
+    "note": "Fica sempre preparada e não conta no limite de magias preparadas do Druida."
+  },
+  {
+    "spell_id": "mass-cure-wounds",
+    "class_id": "sorcerer",
+    "type": "subclass_option",
+    "subclass_id": "divine-soul",
+    "feature_name": "Magia Divina",
+    "minimum_level": 9,
+    "source_id": "xanathar-2017",
+    "note": "Ao aprender ou substituir uma magia de Feiticeiro, a Alma Divina pode escolhê-la da lista de Clérigo; ela passa a contar como magia de Feiticeiro."
+  },
+  {
+    "spell_id": "mislead",
+    "class_id": "bard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "mislead",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "mislead",
+    "class_id": "warlock",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "mislead",
+    "class_id": "cleric",
+    "type": "always_prepared",
+    "subclass_id": "twilight-domain",
+    "feature_name": "Magias de Domínio",
+    "minimum_level": 9,
+    "source_id": "tasha-2020",
+    "note": "Fica sempre preparada e não conta no limite de magias preparadas do Clérigo."
+  },
+  {
+    "spell_id": "mislead",
+    "class_id": "ranger",
+    "type": "additional_known",
+    "subclass_id": "fey-wanderer",
+    "feature_name": "Magias do Andarilho Feérico",
+    "minimum_level": 17,
+    "source_id": "tasha-2020",
+    "note": "Magia adicional conhecida; não consome uma escolha normal de magia do Patrulheiro."
+  },
+  {
+    "spell_id": "modify-memory",
+    "class_id": "bard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "modify-memory",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "modify-memory",
+    "class_id": "cleric",
+    "type": "always_prepared",
+    "subclass_id": "trickery",
+    "feature_name": "Magias de Domínio",
+    "minimum_level": 9,
+    "source_id": "phb-2014",
+    "note": "Fica sempre preparada e não conta no limite de magias preparadas do Clérigo."
+  },
+  {
+    "spell_id": "negative-energy-flood",
+    "class_id": "warlock",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "negative-energy-flood",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "negative-energy-flood",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher esta magia de outra lista ao receber Segredos Mágicos no 10º nível; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "passwall",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "passwall",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher esta magia de outra lista ao receber Segredos Mágicos no 10º nível; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "passwall",
+    "class_id": "artificer",
+    "type": "always_prepared",
+    "subclass_id": "armorer",
+    "feature_name": "Magias do Armeiro",
+    "minimum_level": 17,
+    "source_id": "tasha-2020",
+    "note": "Fica sempre preparada e não conta no limite de magias preparadas do Artífice."
+  },
+  {
+    "spell_id": "planar-binding",
+    "class_id": "bard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "planar-binding",
+    "class_id": "cleric",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "planar-binding",
+    "class_id": "druid",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "planar-binding",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "planar-binding",
+    "class_id": "warlock",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "planar-binding",
+    "class_id": "cleric",
+    "type": "always_prepared",
+    "subclass_id": "arcana-domain",
+    "feature_name": "Magias de Domínio",
+    "minimum_level": 9,
+    "source_id": "phb-2014",
+    "note": "Fica sempre preparada e não conta no limite de magias preparadas do Clérigo."
+  },
+  {
+    "spell_id": "planar-binding",
+    "class_id": "sorcerer",
+    "type": "subclass_option",
+    "subclass_id": "divine-soul",
+    "feature_name": "Magia Divina",
+    "minimum_level": 9,
+    "source_id": "xanathar-2017",
+    "note": "Ao aprender ou substituir uma magia de Feiticeiro, a Alma Divina pode escolhê-la da lista de Clérigo; ela passa a contar como magia de Feiticeiro."
+  },
+  {
+    "spell_id": "raise-dead",
+    "class_id": "bard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "raise-dead",
+    "class_id": "cleric",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "raise-dead",
+    "class_id": "paladin",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "raise-dead",
+    "class_id": "artificer",
+    "type": "always_prepared",
+    "subclass_id": "alchemist",
+    "feature_name": "Magias do Alquimista",
+    "minimum_level": 17,
+    "source_id": "tasha-2020",
+    "note": "Fica sempre preparada e não conta no limite de magias preparadas do Artífice."
+  },
+  {
+    "spell_id": "raise-dead",
+    "class_id": "cleric",
+    "type": "always_prepared",
+    "subclass_id": "life",
+    "feature_name": "Magias de Domínio",
+    "minimum_level": 9,
+    "source_id": "phb-2014",
+    "note": "Fica sempre preparada e não conta no limite de magias preparadas do Clérigo."
+  },
+  {
+    "spell_id": "raise-dead",
+    "class_id": "cleric",
+    "type": "always_prepared",
+    "subclass_id": "grave",
+    "feature_name": "Magias de Domínio",
+    "minimum_level": 9,
+    "source_id": "xanathar-2017",
+    "note": "Fica sempre preparada e não conta no limite de magias preparadas do Clérigo."
+  },
+  {
+    "spell_id": "raise-dead",
+    "class_id": "sorcerer",
+    "type": "subclass_option",
+    "subclass_id": "divine-soul",
+    "feature_name": "Magia Divina",
+    "minimum_level": 9,
+    "source_id": "xanathar-2017",
+    "note": "Ao aprender ou substituir uma magia de Feiticeiro, a Alma Divina pode escolhê-la da lista de Clérigo; ela passa a contar como magia de Feiticeiro."
+  },
+  {
+    "spell_id": "rarys-telepathic-bond",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "rarys-telepathic-bond",
+    "class_id": "bard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "rarys-telepathic-bond",
+    "class_id": "cleric",
+    "type": "always_prepared",
+    "subclass_id": "peace-domain",
+    "feature_name": "Magias de Domínio",
+    "minimum_level": 9,
+    "source_id": "tasha-2020",
+    "note": "Fica sempre preparada e não conta no limite de magias preparadas do Clérigo."
+  },
+  {
+    "spell_id": "rarys-telepathic-bond",
+    "class_id": "sorcerer",
+    "type": "additional_known",
+    "subclass_id": "aberrant-mind",
+    "feature_name": "Magias Psíquicas",
+    "minimum_level": 9,
+    "source_id": "tasha-2020",
+    "note": "Magia adicional conhecida; não consome uma escolha normal da lista de magias conhecidas do Feiticeiro."
+  },
+  {
+    "spell_id": "reincarnate",
+    "class_id": "druid",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "reincarnate",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher esta magia de outra lista ao receber Segredos Mágicos no 10º nível; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "scrying",
+    "class_id": "bard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "scrying",
+    "class_id": "cleric",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "scrying",
+    "class_id": "druid",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "scrying",
+    "class_id": "warlock",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "scrying",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "scrying",
+    "class_id": "cleric",
+    "type": "always_prepared",
+    "subclass_id": "knowledge",
+    "feature_name": "Magias de Domínio",
+    "minimum_level": 9,
+    "source_id": "phb-2014",
+    "note": "Fica sempre preparada e não conta no limite de magias preparadas do Clérigo."
+  },
+  {
+    "spell_id": "scrying",
+    "class_id": "cleric",
+    "type": "always_prepared",
+    "subclass_id": "light",
+    "feature_name": "Magias de Domínio",
+    "minimum_level": 9,
+    "source_id": "phb-2014",
+    "note": "Fica sempre preparada e não conta no limite de magias preparadas do Clérigo."
+  },
+  {
+    "spell_id": "scrying",
+    "class_id": "druid",
+    "type": "subclass_option",
+    "subclass_id": "land",
+    "feature_name": "Círculo da Terra — Costa",
+    "minimum_level": 9,
+    "source_id": "phb-2014",
+    "note": "Fica sempre preparada quando o terreno escolhido for Costa."
+  },
+  {
+    "spell_id": "scrying",
+    "class_id": "druid",
+    "type": "subclass_option",
+    "subclass_id": "land",
+    "feature_name": "Círculo da Terra — Pântano",
+    "minimum_level": 9,
+    "source_id": "phb-2014",
+    "note": "Fica sempre preparada quando o terreno escolhido for Pântano."
+  },
+  {
+    "spell_id": "scrying",
+    "class_id": "paladin",
+    "type": "always_prepared",
+    "subclass_id": "vengeance",
+    "feature_name": "Magias de Juramento",
+    "minimum_level": 17,
+    "source_id": "phb-2014",
+    "note": "Fica sempre preparada e não conta no limite de magias preparadas do Paladino."
+  },
+  {
+    "spell_id": "scrying",
+    "class_id": "paladin",
+    "type": "always_prepared",
+    "subclass_id": "watchers",
+    "feature_name": "Magias de Juramento",
+    "minimum_level": 17,
+    "source_id": "tasha-2020",
+    "note": "Fica sempre preparada e não conta no limite de magias preparadas do Paladino."
+  },
+  {
+    "spell_id": "scrying",
+    "class_id": "sorcerer",
+    "type": "subclass_option",
+    "subclass_id": "divine-soul",
+    "feature_name": "Magia Divina",
+    "minimum_level": 9,
+    "source_id": "xanathar-2017",
+    "note": "Ao aprender ou substituir uma magia de Feiticeiro, a Alma Divina pode escolhê-la da lista de Clérigo; ela passa a contar como magia de Feiticeiro."
+  },
+  {
+    "spell_id": "seeming",
+    "class_id": "bard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "seeming",
+    "class_id": "sorcerer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "seeming",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "seeming",
+    "class_id": "ranger",
+    "type": "additional_known",
+    "subclass_id": "gloom-stalker",
+    "feature_name": "Magias do Perseguidor Sombrio",
+    "minimum_level": 17,
+    "source_id": "xanathar-2017",
+    "note": "Magia adicional conhecida; não consome uma escolha normal de magia do Patrulheiro."
+  },
+  {
+    "spell_id": "seeming",
+    "class_id": "warlock",
+    "type": "expanded_list",
+    "subclass_id": "archfey",
+    "feature_name": "Lista Expandida do Patrono",
+    "minimum_level": 9,
+    "source_id": "phb-2014",
+    "note": "A magia entra nas opções da lista expandida do patrono, mas não é automaticamente conhecida."
+  },
+  {
+    "spell_id": "seeming",
+    "class_id": "warlock",
+    "type": "expanded_list",
+    "subclass_id": "genie",
+    "feature_name": "Lista Expandida do Gênio",
+    "minimum_level": 9,
+    "source_id": "tasha-2020",
+    "note": "Disponível ao Bruxo do Gênio cujo patrono é do tipo Djinni; não é automaticamente conhecida."
+  },
+  {
+    "spell_id": "skill-empowerment",
+    "class_id": "bard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "skill-empowerment",
+    "class_id": "sorcerer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "skill-empowerment",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "skill-empowerment",
+    "class_id": "artificer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "steel-wind-strike",
+    "class_id": "ranger",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "steel-wind-strike",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "steel-wind-strike",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher esta magia de outra lista ao receber Segredos Mágicos no 10º nível; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "summon-celestial",
+    "class_id": "cleric",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "summon-celestial",
+    "class_id": "paladin",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "summon-celestial",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher esta magia de outra lista ao receber Segredos Mágicos no 10º nível; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "summon-celestial",
+    "class_id": "sorcerer",
+    "type": "subclass_option",
+    "subclass_id": "divine-soul",
+    "feature_name": "Magia Divina",
+    "minimum_level": 9,
+    "source_id": "xanathar-2017",
+    "note": "Ao aprender ou substituir uma magia de Feiticeiro, a Alma Divina pode escolhê-la da lista de Clérigo; ela passa a contar como magia de Feiticeiro."
+  },
+  {
+    "spell_id": "summon-draconic-spirit",
+    "class_id": "druid",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "summon-draconic-spirit",
+    "class_id": "sorcerer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "summon-draconic-spirit",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "summon-draconic-spirit",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher esta magia de outra lista ao receber Segredos Mágicos no 10º nível; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "swift-quiver",
+    "class_id": "ranger",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "swift-quiver",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher esta magia de outra lista ao receber Segredos Mágicos no 10º nível; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "synaptic-static",
+    "class_id": "bard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "synaptic-static",
+    "class_id": "sorcerer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "synaptic-static",
+    "class_id": "warlock",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "synaptic-static",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "telekinesis",
+    "class_id": "sorcerer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "telekinesis",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "telekinesis",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher esta magia de outra lista ao receber Segredos Mágicos no 10º nível; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "telekinesis",
+    "class_id": "sorcerer",
+    "type": "additional_known",
+    "subclass_id": "aberrant-mind",
+    "feature_name": "Magias Psíquicas",
+    "minimum_level": 9,
+    "source_id": "tasha-2020",
+    "note": "Magia adicional conhecida; não consome uma escolha normal da lista de magias conhecidas do Feiticeiro."
+  },
+  {
+    "spell_id": "telekinesis",
+    "class_id": "warlock",
+    "type": "expanded_list",
+    "subclass_id": "great-old-one",
+    "feature_name": "Lista Expandida do Patrono",
+    "minimum_level": 9,
+    "source_id": "phb-2014",
+    "note": "A magia entra nas opções da lista expandida do patrono, mas não é automaticamente conhecida."
+  },
+  {
+    "spell_id": "teleportation-circle",
+    "class_id": "bard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "teleportation-circle",
+    "class_id": "sorcerer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "teleportation-circle",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "teleportation-circle",
+    "class_id": "warlock",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "teleportation-circle",
+    "class_id": "cleric",
+    "type": "always_prepared",
+    "subclass_id": "arcana-domain",
+    "feature_name": "Magias de Domínio",
+    "minimum_level": 9,
+    "source_id": "phb-2014",
+    "note": "Fica sempre preparada e não conta no limite de magias preparadas do Clérigo."
+  },
+  {
+    "spell_id": "teleportation-circle",
+    "class_id": "ranger",
+    "type": "additional_known",
+    "subclass_id": "horizon-walker",
+    "feature_name": "Magias do Andarilho do Horizonte",
+    "minimum_level": 17,
+    "source_id": "xanathar-2017",
+    "note": "Magia adicional conhecida; não consome uma escolha normal de magia do Patrulheiro."
+  },
+  {
+    "spell_id": "temporal-shunt",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher esta magia de outra lista ao receber Segredos Mágicos no 10º nível; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "temporal-shunt",
+    "class_id": "wizard",
+    "type": "special_access",
+    "subclass_id": "chronurgy-magic",
+    "feature_name": "Magias de Dunamancia",
+    "minimum_level": 9,
+    "source_id": "wildemount-2020",
+    "note": "Magia de Dunamancia; disponibilidade para Cronurgista ou Graviturgo depende da permissão do Mestre."
+  },
+  {
+    "spell_id": "temporal-shunt",
+    "class_id": "wizard",
+    "type": "special_access",
+    "subclass_id": "graviturgy-magic",
+    "feature_name": "Magias de Dunamancia",
+    "minimum_level": 9,
+    "source_id": "wildemount-2020",
+    "note": "Magia de Dunamancia; disponibilidade para Cronurgista ou Graviturgo depende da permissão do Mestre."
+  },
+  {
+    "spell_id": "transmute-rock",
+    "class_id": "druid",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "transmute-rock",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "transmute-rock",
+    "class_id": "artificer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "transmute-rock",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher esta magia de outra lista ao receber Segredos Mágicos no 10º nível; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "tree-stride",
+    "class_id": "druid",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "tree-stride",
+    "class_id": "ranger",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "tree-stride",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher esta magia de outra lista ao receber Segredos Mágicos no 10º nível; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "tree-stride",
+    "class_id": "cleric",
+    "type": "always_prepared",
+    "subclass_id": "nature",
+    "feature_name": "Magias de Domínio",
+    "minimum_level": 9,
+    "source_id": "phb-2014",
+    "note": "Fica sempre preparada e não conta no limite de magias preparadas do Clérigo."
+  },
+  {
+    "spell_id": "tree-stride",
+    "class_id": "druid",
+    "type": "subclass_option",
+    "subclass_id": "land",
+    "feature_name": "Círculo da Terra — Floresta",
+    "minimum_level": 9,
+    "source_id": "phb-2014",
+    "note": "Fica sempre preparada quando o terreno escolhido for Floresta."
+  },
+  {
+    "spell_id": "tree-stride",
+    "class_id": "paladin",
+    "type": "always_prepared",
+    "subclass_id": "ancients",
+    "feature_name": "Magias de Juramento",
+    "minimum_level": 17,
+    "source_id": "phb-2014",
+    "note": "Fica sempre preparada e não conta no limite de magias preparadas do Paladino."
+  },
+  {
+    "spell_id": "wall-of-force",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "wall-of-force",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher esta magia de outra lista ao receber Segredos Mágicos no 10º nível; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "wall-of-force",
+    "class_id": "artificer",
+    "type": "always_prepared",
+    "subclass_id": "armorer",
+    "feature_name": "Magias do Armeiro",
+    "minimum_level": 17,
+    "source_id": "tasha-2020",
+    "note": "Fica sempre preparada e não conta no limite de magias preparadas do Artífice."
+  },
+  {
+    "spell_id": "wall-of-force",
+    "class_id": "artificer",
+    "type": "always_prepared",
+    "subclass_id": "artillerist",
+    "feature_name": "Magias do Artilheiro",
+    "minimum_level": 17,
+    "source_id": "tasha-2020",
+    "note": "Fica sempre preparada e não conta no limite de magias preparadas do Artífice."
+  },
+  {
+    "spell_id": "wall-of-force",
+    "class_id": "paladin",
+    "type": "always_prepared",
+    "subclass_id": "redemption",
+    "feature_name": "Magias de Juramento",
+    "minimum_level": 17,
+    "source_id": "xanathar-2017",
+    "note": "Fica sempre preparada e não conta no limite de magias preparadas do Paladino."
+  },
+  {
+    "spell_id": "wall-of-force",
+    "class_id": "sorcerer",
+    "type": "additional_known",
+    "subclass_id": "clockwork-soul",
+    "feature_name": "Magias da Alma Mecânica",
+    "minimum_level": 9,
+    "source_id": "tasha-2020",
+    "note": "Magia adicional conhecida; não consome uma escolha normal da lista de magias conhecidas do Feiticeiro."
+  },
+  {
+    "spell_id": "wall-of-light",
+    "class_id": "sorcerer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "wall-of-light",
+    "class_id": "warlock",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "wall-of-light",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "wall-of-light",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher esta magia de outra lista ao receber Segredos Mágicos no 10º nível; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "wall-of-stone",
+    "class_id": "druid",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "wall-of-stone",
+    "class_id": "sorcerer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "wall-of-stone",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "wall-of-stone",
+    "class_id": "artificer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "wall-of-stone",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher esta magia de outra lista ao receber Segredos Mágicos no 10º nível; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "wall-of-stone",
+    "class_id": "druid",
+    "type": "subclass_option",
+    "subclass_id": "land",
+    "feature_name": "Círculo da Terra — Deserto",
+    "minimum_level": 9,
+    "source_id": "phb-2014",
+    "note": "Fica sempre preparada quando o terreno escolhido for Deserto."
+  },
+  {
+    "spell_id": "wall-of-stone",
+    "class_id": "druid",
+    "type": "subclass_option",
+    "subclass_id": "land",
+    "feature_name": "Círculo da Terra — Montanha",
+    "minimum_level": 9,
+    "source_id": "phb-2014",
+    "note": "Fica sempre preparada quando o terreno escolhido for Montanha."
+  },
+  {
+    "spell_id": "wall-of-stone",
+    "class_id": "warlock",
+    "type": "expanded_list",
+    "subclass_id": "genie",
+    "feature_name": "Lista Expandida do Gênio",
+    "minimum_level": 9,
+    "source_id": "tasha-2020",
+    "note": "Disponível ao Bruxo do Gênio cujo patrono é do tipo Dao; não é automaticamente conhecida."
+  },
+  {
+    "spell_id": "wrath-of-nature",
+    "class_id": "druid",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "wrath-of-nature",
+    "class_id": "ranger",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "wrath-of-nature",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher esta magia de outra lista ao receber Segredos Mágicos no 10º nível; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "cone-of-cold",
+    "class_id": "monk",
+    "type": "special_access",
+    "subclass_id": "four-elements",
+    "feature_name": "Sopro do Inverno",
+    "minimum_level": 11,
+    "source_id": "phb-2014",
+    "note": "Disciplina do Caminho dos Quatro Elementos. Custa 6 pontos de ki para conjurar Cone de Frio."
+  },
+  {
+    "spell_id": "wall-of-stone",
+    "class_id": "monk",
+    "type": "special_access",
+    "subclass_id": "four-elements",
+    "feature_name": "Defesa da Montanha Eterna",
+    "minimum_level": 11,
+    "source_id": "phb-2014",
+    "note": "Disciplina do Caminho dos Quatro Elementos. Custa 6 pontos de ki para conjurar Muralha de Pedra."
+  },
+  {
+    "spell_id": "wall-of-fire",
+    "class_id": "monk",
+    "type": "special_access",
+    "subclass_id": "four-elements",
+    "feature_name": "Rio de Chamas Famintas",
+    "minimum_level": 11,
+    "source_id": "phb-2014",
+    "note": "Disciplina do Caminho dos Quatro Elementos; custa 5 pontos de ki para conjurar Muralha de Fogo."
   }
 ]
