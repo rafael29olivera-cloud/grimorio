@@ -396,11 +396,6 @@
   },
   {
     "spell_id": "message",
-    "class_id": "druid",
-    "type": "class_list"
-  },
-  {
-    "spell_id": "message",
     "class_id": "sorcerer",
     "type": "class_list"
   },
@@ -3094,5 +3089,325 @@
     "feature_name": "Magias da Guilda Dimir",
     "source_id": "guildmasters-ravnica-2018",
     "note": "O antecedente da Guilda Dimir adiciona Mãos Mágicas e Codificar Pensamentos à lista da classe de conjuração do personagem, caso ele possua a característica Conjuração ou Magia de Pacto."
+  },
+  {
+    "spell_id": "acid-splash",
+    "class_id": "bard",
+    "subclass_id": "lore",
+    "type": "special_access",
+    "feature_name": "Segredos Adicionais",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "No 6º nível, o Colégio do Conhecimento permite escolher duas magias de qualquer classe, incluindo truques. Elas contam como magias de Bardo e não contam contra o número de magias conhecidas."
+  },
+  {
+    "spell_id": "booming-blade",
+    "class_id": "bard",
+    "subclass_id": "lore",
+    "type": "special_access",
+    "feature_name": "Segredos Adicionais",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "No 6º nível, o Colégio do Conhecimento permite escolher duas magias de qualquer classe, incluindo truques. Elas contam como magias de Bardo e não contam contra o número de magias conhecidas."
+  },
+  {
+    "spell_id": "chill-touch",
+    "class_id": "bard",
+    "subclass_id": "lore",
+    "type": "special_access",
+    "feature_name": "Segredos Adicionais",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "No 6º nível, o Colégio do Conhecimento permite escolher duas magias de qualquer classe, incluindo truques. Elas contam como magias de Bardo e não contam contra o número de magias conhecidas."
+  },
+  {
+    "spell_id": "control-flames",
+    "class_id": "bard",
+    "subclass_id": "lore",
+    "type": "special_access",
+    "feature_name": "Segredos Adicionais",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "No 6º nível, o Colégio do Conhecimento permite escolher duas magias de qualquer classe, incluindo truques. Elas contam como magias de Bardo e não contam contra o número de magias conhecidas."
+  },
+  {
+    "spell_id": "create-bonfire",
+    "class_id": "bard",
+    "subclass_id": "lore",
+    "type": "special_access",
+    "feature_name": "Segredos Adicionais",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "No 6º nível, o Colégio do Conhecimento permite escolher duas magias de qualquer classe, incluindo truques. Elas contam como magias de Bardo e não contam contra o número de magias conhecidas."
+  },
+  {
+    "spell_id": "druidcraft",
+    "class_id": "bard",
+    "subclass_id": "lore",
+    "type": "special_access",
+    "feature_name": "Segredos Adicionais",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "No 6º nível, o Colégio do Conhecimento permite escolher duas magias de qualquer classe, incluindo truques. Elas contam como magias de Bardo e não contam contra o número de magias conhecidas."
+  },
+  {
+    "spell_id": "eldritch-blast",
+    "class_id": "bard",
+    "subclass_id": "lore",
+    "type": "special_access",
+    "feature_name": "Segredos Adicionais",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "No 6º nível, o Colégio do Conhecimento permite escolher duas magias de qualquer classe, incluindo truques. Elas contam como magias de Bardo e não contam contra o número de magias conhecidas."
+  },
+  {
+    "spell_id": "fire-bolt",
+    "class_id": "bard",
+    "subclass_id": "lore",
+    "type": "special_access",
+    "feature_name": "Segredos Adicionais",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "No 6º nível, o Colégio do Conhecimento permite escolher duas magias de qualquer classe, incluindo truques. Elas contam como magias de Bardo e não contam contra o número de magias conhecidas."
+  },
+  {
+    "spell_id": "frostbite",
+    "class_id": "bard",
+    "subclass_id": "lore",
+    "type": "special_access",
+    "feature_name": "Segredos Adicionais",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "No 6º nível, o Colégio do Conhecimento permite escolher duas magias de qualquer classe, incluindo truques. Elas contam como magias de Bardo e não contam contra o número de magias conhecidas."
+  },
+  {
+    "spell_id": "green-flame-blade",
+    "class_id": "bard",
+    "subclass_id": "lore",
+    "type": "special_access",
+    "feature_name": "Segredos Adicionais",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "No 6º nível, o Colégio do Conhecimento permite escolher duas magias de qualquer classe, incluindo truques. Elas contam como magias de Bardo e não contam contra o número de magias conhecidas."
+  },
+  {
+    "spell_id": "guidance",
+    "class_id": "bard",
+    "subclass_id": "lore",
+    "type": "special_access",
+    "feature_name": "Segredos Adicionais",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "No 6º nível, o Colégio do Conhecimento permite escolher duas magias de qualquer classe, incluindo truques. Elas contam como magias de Bardo e não contam contra o número de magias conhecidas."
+  },
+  {
+    "spell_id": "gust",
+    "class_id": "bard",
+    "subclass_id": "lore",
+    "type": "special_access",
+    "feature_name": "Segredos Adicionais",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "No 6º nível, o Colégio do Conhecimento permite escolher duas magias de qualquer classe, incluindo truques. Elas contam como magias de Bardo e não contam contra o número de magias conhecidas."
+  },
+  {
+    "spell_id": "infestation",
+    "class_id": "bard",
+    "subclass_id": "lore",
+    "type": "special_access",
+    "feature_name": "Segredos Adicionais",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "No 6º nível, o Colégio do Conhecimento permite escolher duas magias de qualquer classe, incluindo truques. Elas contam como magias de Bardo e não contam contra o número de magias conhecidas."
+  },
+  {
+    "spell_id": "lightning-lure",
+    "class_id": "bard",
+    "subclass_id": "lore",
+    "type": "special_access",
+    "feature_name": "Segredos Adicionais",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "No 6º nível, o Colégio do Conhecimento permite escolher duas magias de qualquer classe, incluindo truques. Elas contam como magias de Bardo e não contam contra o número de magias conhecidas."
+  },
+  {
+    "spell_id": "magic-stone",
+    "class_id": "bard",
+    "subclass_id": "lore",
+    "type": "special_access",
+    "feature_name": "Segredos Adicionais",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "No 6º nível, o Colégio do Conhecimento permite escolher duas magias de qualquer classe, incluindo truques. Elas contam como magias de Bardo e não contam contra o número de magias conhecidas."
+  },
+  {
+    "spell_id": "mind-sliver",
+    "class_id": "bard",
+    "subclass_id": "lore",
+    "type": "special_access",
+    "feature_name": "Segredos Adicionais",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "No 6º nível, o Colégio do Conhecimento permite escolher duas magias de qualquer classe, incluindo truques. Elas contam como magias de Bardo e não contam contra o número de magias conhecidas."
+  },
+  {
+    "spell_id": "mold-earth",
+    "class_id": "bard",
+    "subclass_id": "lore",
+    "type": "special_access",
+    "feature_name": "Segredos Adicionais",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "No 6º nível, o Colégio do Conhecimento permite escolher duas magias de qualquer classe, incluindo truques. Elas contam como magias de Bardo e não contam contra o número de magias conhecidas."
+  },
+  {
+    "spell_id": "poison-spray",
+    "class_id": "bard",
+    "subclass_id": "lore",
+    "type": "special_access",
+    "feature_name": "Segredos Adicionais",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "No 6º nível, o Colégio do Conhecimento permite escolher duas magias de qualquer classe, incluindo truques. Elas contam como magias de Bardo e não contam contra o número de magias conhecidas."
+  },
+  {
+    "spell_id": "primal-savagery",
+    "class_id": "bard",
+    "subclass_id": "lore",
+    "type": "special_access",
+    "feature_name": "Segredos Adicionais",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "No 6º nível, o Colégio do Conhecimento permite escolher duas magias de qualquer classe, incluindo truques. Elas contam como magias de Bardo e não contam contra o número de magias conhecidas."
+  },
+  {
+    "spell_id": "produce-flame",
+    "class_id": "bard",
+    "subclass_id": "lore",
+    "type": "special_access",
+    "feature_name": "Segredos Adicionais",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "No 6º nível, o Colégio do Conhecimento permite escolher duas magias de qualquer classe, incluindo truques. Elas contam como magias de Bardo e não contam contra o número de magias conhecidas."
+  },
+  {
+    "spell_id": "ray-of-frost",
+    "class_id": "bard",
+    "subclass_id": "lore",
+    "type": "special_access",
+    "feature_name": "Segredos Adicionais",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "No 6º nível, o Colégio do Conhecimento permite escolher duas magias de qualquer classe, incluindo truques. Elas contam como magias de Bardo e não contam contra o número de magias conhecidas."
+  },
+  {
+    "spell_id": "resistance",
+    "class_id": "bard",
+    "subclass_id": "lore",
+    "type": "special_access",
+    "feature_name": "Segredos Adicionais",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "No 6º nível, o Colégio do Conhecimento permite escolher duas magias de qualquer classe, incluindo truques. Elas contam como magias de Bardo e não contam contra o número de magias conhecidas."
+  },
+  {
+    "spell_id": "sacred-flame",
+    "class_id": "bard",
+    "subclass_id": "lore",
+    "type": "special_access",
+    "feature_name": "Segredos Adicionais",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "No 6º nível, o Colégio do Conhecimento permite escolher duas magias de qualquer classe, incluindo truques. Elas contam como magias de Bardo e não contam contra o número de magias conhecidas."
+  },
+  {
+    "spell_id": "shape-water",
+    "class_id": "bard",
+    "subclass_id": "lore",
+    "type": "special_access",
+    "feature_name": "Segredos Adicionais",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "No 6º nível, o Colégio do Conhecimento permite escolher duas magias de qualquer classe, incluindo truques. Elas contam como magias de Bardo e não contam contra o número de magias conhecidas."
+  },
+  {
+    "spell_id": "shillelagh",
+    "class_id": "bard",
+    "subclass_id": "lore",
+    "type": "special_access",
+    "feature_name": "Segredos Adicionais",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "No 6º nível, o Colégio do Conhecimento permite escolher duas magias de qualquer classe, incluindo truques. Elas contam como magias de Bardo e não contam contra o número de magias conhecidas."
+  },
+  {
+    "spell_id": "shocking-grasp",
+    "class_id": "bard",
+    "subclass_id": "lore",
+    "type": "special_access",
+    "feature_name": "Segredos Adicionais",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "No 6º nível, o Colégio do Conhecimento permite escolher duas magias de qualquer classe, incluindo truques. Elas contam como magias de Bardo e não contam contra o número de magias conhecidas."
+  },
+  {
+    "spell_id": "spare-the-dying",
+    "class_id": "bard",
+    "subclass_id": "lore",
+    "type": "special_access",
+    "feature_name": "Segredos Adicionais",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "No 6º nível, o Colégio do Conhecimento permite escolher duas magias de qualquer classe, incluindo truques. Elas contam como magias de Bardo e não contam contra o número de magias conhecidas."
+  },
+  {
+    "spell_id": "sword-burst",
+    "class_id": "bard",
+    "subclass_id": "lore",
+    "type": "special_access",
+    "feature_name": "Segredos Adicionais",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "No 6º nível, o Colégio do Conhecimento permite escolher duas magias de qualquer classe, incluindo truques. Elas contam como magias de Bardo e não contam contra o número de magias conhecidas."
+  },
+  {
+    "spell_id": "thaumaturgy",
+    "class_id": "bard",
+    "subclass_id": "lore",
+    "type": "special_access",
+    "feature_name": "Segredos Adicionais",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "No 6º nível, o Colégio do Conhecimento permite escolher duas magias de qualquer classe, incluindo truques. Elas contam como magias de Bardo e não contam contra o número de magias conhecidas."
+  },
+  {
+    "spell_id": "thorn-whip",
+    "class_id": "bard",
+    "subclass_id": "lore",
+    "type": "special_access",
+    "feature_name": "Segredos Adicionais",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "No 6º nível, o Colégio do Conhecimento permite escolher duas magias de qualquer classe, incluindo truques. Elas contam como magias de Bardo e não contam contra o número de magias conhecidas."
+  },
+  {
+    "spell_id": "toll-the-dead",
+    "class_id": "bard",
+    "subclass_id": "lore",
+    "type": "special_access",
+    "feature_name": "Segredos Adicionais",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "No 6º nível, o Colégio do Conhecimento permite escolher duas magias de qualquer classe, incluindo truques. Elas contam como magias de Bardo e não contam contra o número de magias conhecidas."
+  },
+  {
+    "spell_id": "word-of-radiance",
+    "class_id": "bard",
+    "subclass_id": "lore",
+    "type": "special_access",
+    "feature_name": "Segredos Adicionais",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "No 6º nível, o Colégio do Conhecimento permite escolher duas magias de qualquer classe, incluindo truques. Elas contam como magias de Bardo e não contam contra o número de magias conhecidas."
   }
 ]
