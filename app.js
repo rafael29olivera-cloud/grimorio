@@ -153,9 +153,12 @@
     });
     const labels = [];
     visible.forEach(function (row) {
-      const label = row.subclass_id
+      let label = row.subclass_id
         ? className(row.class_id) + " · " + subclassName(row.subclass_id)
-        : className(row.class_id);
+        : (row.class_id ? className(row.class_id) : (row.feature_name || "Acesso especial"));
+      if (row.class_id && row.feature_name && row.type !== "class_list") {
+        label += " · " + row.feature_name;
+      }
       if (labels.indexOf(label) === -1) labels.push(label);
     });
     return labels.slice(0, 3);
