@@ -14899,5 +14899,4920 @@
     "minimum_level": 7,
     "source_id": "phb-2014",
     "note": "Da lista de Mago; a maioria das escolhas deve ser de Encantamento ou Ilusão, conforme a subclasse."
+  },
+  {
+    "spell_id": "animate-dead",
+    "class_id": "cleric",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "animate-dead",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "aura-of-vitality",
+    "class_id": "paladin",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "beacon-of-hope",
+    "class_id": "cleric",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "bestow-curse",
+    "class_id": "bard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "bestow-curse",
+    "class_id": "cleric",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "bestow-curse",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "blinding-smite",
+    "class_id": "paladin",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "blink",
+    "class_id": "sorcerer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "blink",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "blink",
+    "class_id": "artificer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "call-lightning",
+    "class_id": "druid",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "clairvoyance",
+    "class_id": "bard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "clairvoyance",
+    "class_id": "cleric",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "clairvoyance",
+    "class_id": "sorcerer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "clairvoyance",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "conjure-animals",
+    "class_id": "druid",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "conjure-animals",
+    "class_id": "ranger",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "conjure-barrage",
+    "class_id": "ranger",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "counterspell",
+    "class_id": "sorcerer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "counterspell",
+    "class_id": "warlock",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "counterspell",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "create-food-and-water",
+    "class_id": "cleric",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "create-food-and-water",
+    "class_id": "paladin",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "create-food-and-water",
+    "class_id": "artificer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "crusader-s-mantle",
+    "class_id": "paladin",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "daylight",
+    "class_id": "cleric",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "daylight",
+    "class_id": "druid",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "daylight",
+    "class_id": "paladin",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "daylight",
+    "class_id": "ranger",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "daylight",
+    "class_id": "sorcerer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "dispel-magic",
+    "class_id": "bard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "dispel-magic",
+    "class_id": "cleric",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "dispel-magic",
+    "class_id": "druid",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "dispel-magic",
+    "class_id": "paladin",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "dispel-magic",
+    "class_id": "sorcerer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "dispel-magic",
+    "class_id": "warlock",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "dispel-magic",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "dispel-magic",
+    "class_id": "artificer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "elemental-weapon",
+    "class_id": "paladin",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "elemental-weapon",
+    "class_id": "artificer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "fear",
+    "class_id": "bard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "fear",
+    "class_id": "sorcerer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "fear",
+    "class_id": "warlock",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "fear",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "feign-death",
+    "class_id": "bard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "feign-death",
+    "class_id": "cleric",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "feign-death",
+    "class_id": "druid",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "feign-death",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "fireball",
+    "class_id": "sorcerer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "fireball",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "fly",
+    "class_id": "sorcerer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "fly",
+    "class_id": "warlock",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "fly",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "fly",
+    "class_id": "artificer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "gaseous-form",
+    "class_id": "sorcerer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "gaseous-form",
+    "class_id": "warlock",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "gaseous-form",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "glyph-of-warding",
+    "class_id": "bard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "glyph-of-warding",
+    "class_id": "cleric",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "glyph-of-warding",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "glyph-of-warding",
+    "class_id": "artificer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "haste",
+    "class_id": "sorcerer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "haste",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "haste",
+    "class_id": "artificer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "hunger-of-hadar",
+    "class_id": "warlock",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "hypnotic-pattern",
+    "class_id": "bard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "hypnotic-pattern",
+    "class_id": "sorcerer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "hypnotic-pattern",
+    "class_id": "warlock",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "hypnotic-pattern",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "leomund-s-tiny-hut",
+    "class_id": "bard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "leomund-s-tiny-hut",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "lightning-arrow",
+    "class_id": "ranger",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "lightning-bolt",
+    "class_id": "sorcerer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "lightning-bolt",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "magic-circle",
+    "class_id": "cleric",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "magic-circle",
+    "class_id": "paladin",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "magic-circle",
+    "class_id": "warlock",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "magic-circle",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "major-image",
+    "class_id": "bard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "major-image",
+    "class_id": "sorcerer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "major-image",
+    "class_id": "warlock",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "major-image",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "mass-healing-word",
+    "class_id": "cleric",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "meld-into-stone",
+    "class_id": "cleric",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "meld-into-stone",
+    "class_id": "druid",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "nondetection",
+    "class_id": "bard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "nondetection",
+    "class_id": "ranger",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "nondetection",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "phantom-steed",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "plant-growth",
+    "class_id": "bard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "plant-growth",
+    "class_id": "druid",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "plant-growth",
+    "class_id": "ranger",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "protection-from-energy",
+    "class_id": "cleric",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "protection-from-energy",
+    "class_id": "druid",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "protection-from-energy",
+    "class_id": "ranger",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "protection-from-energy",
+    "class_id": "sorcerer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "protection-from-energy",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "protection-from-energy",
+    "class_id": "artificer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "remove-curse",
+    "class_id": "cleric",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "remove-curse",
+    "class_id": "paladin",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "remove-curse",
+    "class_id": "warlock",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "remove-curse",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "revivify",
+    "class_id": "cleric",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "revivify",
+    "class_id": "paladin",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "revivify",
+    "class_id": "artificer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "sending",
+    "class_id": "bard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "sending",
+    "class_id": "cleric",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "sending",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "sleet-storm",
+    "class_id": "druid",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "sleet-storm",
+    "class_id": "sorcerer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "sleet-storm",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "slow",
+    "class_id": "sorcerer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "slow",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "speak-with-dead",
+    "class_id": "bard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "speak-with-dead",
+    "class_id": "cleric",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "speak-with-plants",
+    "class_id": "bard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "speak-with-plants",
+    "class_id": "druid",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "speak-with-plants",
+    "class_id": "ranger",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "spirit-guardians",
+    "class_id": "cleric",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "stinking-cloud",
+    "class_id": "bard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "stinking-cloud",
+    "class_id": "sorcerer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "stinking-cloud",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "tongues",
+    "class_id": "bard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "tongues",
+    "class_id": "cleric",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "tongues",
+    "class_id": "sorcerer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "tongues",
+    "class_id": "warlock",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "tongues",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "vampiric-touch",
+    "class_id": "warlock",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "vampiric-touch",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "water-breathing",
+    "class_id": "druid",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "water-breathing",
+    "class_id": "ranger",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "water-breathing",
+    "class_id": "sorcerer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "water-breathing",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "water-breathing",
+    "class_id": "artificer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "water-walk",
+    "class_id": "cleric",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "water-walk",
+    "class_id": "druid",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "water-walk",
+    "class_id": "ranger",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "water-walk",
+    "class_id": "sorcerer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "water-walk",
+    "class_id": "artificer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "wind-wall",
+    "class_id": "druid",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "wind-wall",
+    "class_id": "ranger",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "catnap",
+    "class_id": "bard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "catnap",
+    "class_id": "sorcerer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "catnap",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "catnap",
+    "class_id": "artificer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "enemies-abound",
+    "class_id": "bard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "enemies-abound",
+    "class_id": "sorcerer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "enemies-abound",
+    "class_id": "warlock",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "enemies-abound",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "erupting-earth",
+    "class_id": "druid",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "erupting-earth",
+    "class_id": "sorcerer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "erupting-earth",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "flame-arrows",
+    "class_id": "druid",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "flame-arrows",
+    "class_id": "ranger",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "flame-arrows",
+    "class_id": "sorcerer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "flame-arrows",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "flame-arrows",
+    "class_id": "artificer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "life-transference",
+    "class_id": "cleric",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "life-transference",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "melf-s-minute-meteors",
+    "class_id": "sorcerer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "melf-s-minute-meteors",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "summon-lesser-demons",
+    "class_id": "warlock",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "summon-lesser-demons",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "thunder-step",
+    "class_id": "sorcerer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "thunder-step",
+    "class_id": "warlock",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "thunder-step",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "tidal-wave",
+    "class_id": "druid",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "tidal-wave",
+    "class_id": "sorcerer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "tidal-wave",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "tiny-servant",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "tiny-servant",
+    "class_id": "artificer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "wall-of-sand",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "wall-of-water",
+    "class_id": "druid",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "wall-of-water",
+    "class_id": "sorcerer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "wall-of-water",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "intellect-fortress",
+    "class_id": "artificer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "intellect-fortress",
+    "class_id": "bard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "intellect-fortress",
+    "class_id": "sorcerer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "intellect-fortress",
+    "class_id": "warlock",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "intellect-fortress",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "spirit-shroud",
+    "class_id": "cleric",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "spirit-shroud",
+    "class_id": "paladin",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "spirit-shroud",
+    "class_id": "warlock",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "spirit-shroud",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "summon-fey",
+    "class_id": "druid",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "summon-fey",
+    "class_id": "ranger",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "summon-fey",
+    "class_id": "warlock",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "summon-fey",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "summon-shadowspawn",
+    "class_id": "warlock",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "summon-shadowspawn",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "summon-undead",
+    "class_id": "warlock",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "summon-undead",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "fast-friends",
+    "class_id": "bard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "fast-friends",
+    "class_id": "cleric",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "fast-friends",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "incite-greed",
+    "class_id": "cleric",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "incite-greed",
+    "class_id": "sorcerer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "incite-greed",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "incite-greed",
+    "class_id": "warlock",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "motivational-speech",
+    "class_id": "bard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "motivational-speech",
+    "class_id": "cleric",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "linked-glyphs",
+    "class_id": "bard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "linked-glyphs",
+    "class_id": "cleric",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "linked-glyphs",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "linked-glyphs",
+    "class_id": "artificer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "antagonize",
+    "class_id": "bard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "antagonize",
+    "class_id": "sorcerer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "antagonize",
+    "class_id": "warlock",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "antagonize",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "ashardalon-s-stride",
+    "class_id": "artificer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "ashardalon-s-stride",
+    "class_id": "ranger",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "ashardalon-s-stride",
+    "class_id": "sorcerer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "ashardalon-s-stride",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "galder-s-tower",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "gaseous-form",
+    "class_id": "artificer",
+    "type": "always_prepared",
+    "subclass_id": "alchemist",
+    "feature_name": "Magias do Alquimista",
+    "minimum_level": 9,
+    "source_id": "tasha-2020",
+    "note": "Sempre preparadas; não contam no limite de magias preparadas."
+  },
+  {
+    "spell_id": "mass-healing-word",
+    "class_id": "artificer",
+    "type": "always_prepared",
+    "subclass_id": "alchemist",
+    "feature_name": "Magias do Alquimista",
+    "minimum_level": 9,
+    "source_id": "tasha-2020",
+    "note": "Sempre preparadas; não contam no limite de magias preparadas."
+  },
+  {
+    "spell_id": "hypnotic-pattern",
+    "class_id": "artificer",
+    "type": "always_prepared",
+    "subclass_id": "armorer",
+    "feature_name": "Magias do Armeiro",
+    "minimum_level": 9,
+    "source_id": "tasha-2020",
+    "note": "Sempre preparadas; não contam no limite de magias preparadas."
+  },
+  {
+    "spell_id": "lightning-bolt",
+    "class_id": "artificer",
+    "type": "always_prepared",
+    "subclass_id": "armorer",
+    "feature_name": "Magias do Armeiro",
+    "minimum_level": 9,
+    "source_id": "tasha-2020",
+    "note": "Sempre preparadas; não contam no limite de magias preparadas."
+  },
+  {
+    "spell_id": "fireball",
+    "class_id": "artificer",
+    "type": "always_prepared",
+    "subclass_id": "artillerist",
+    "feature_name": "Magias do Artilheiro",
+    "minimum_level": 9,
+    "source_id": "eberron-2019",
+    "note": "Sempre preparadas; não contam no limite de magias preparadas."
+  },
+  {
+    "spell_id": "wind-wall",
+    "class_id": "artificer",
+    "type": "always_prepared",
+    "subclass_id": "artillerist",
+    "feature_name": "Magias do Artilheiro",
+    "minimum_level": 9,
+    "source_id": "eberron-2019",
+    "note": "Sempre preparadas; não contam no limite de magias preparadas."
+  },
+  {
+    "spell_id": "aura-of-vitality",
+    "class_id": "artificer",
+    "type": "always_prepared",
+    "subclass_id": "battle-smith",
+    "feature_name": "Magias do Ferreiro de Batalha",
+    "minimum_level": 9,
+    "source_id": "eberron-2019",
+    "note": "Sempre preparadas; não contam no limite de magias preparadas."
+  },
+  {
+    "spell_id": "conjure-barrage",
+    "class_id": "artificer",
+    "type": "always_prepared",
+    "subclass_id": "battle-smith",
+    "feature_name": "Magias do Ferreiro de Batalha",
+    "minimum_level": 9,
+    "source_id": "eberron-2019",
+    "note": "Sempre preparadas; não contam no limite de magias preparadas."
+  },
+  {
+    "spell_id": "nondetection",
+    "class_id": "cleric",
+    "type": "always_prepared",
+    "subclass_id": "knowledge",
+    "feature_name": "Magias de Domínio",
+    "minimum_level": 5,
+    "source_id": "phb-2014",
+    "note": "Sempre preparadas; não contam no limite de magias preparadas."
+  },
+  {
+    "spell_id": "speak-with-dead",
+    "class_id": "cleric",
+    "type": "always_prepared",
+    "subclass_id": "knowledge",
+    "feature_name": "Magias de Domínio",
+    "minimum_level": 5,
+    "source_id": "phb-2014",
+    "note": "Sempre preparadas; não contam no limite de magias preparadas."
+  },
+  {
+    "spell_id": "beacon-of-hope",
+    "class_id": "cleric",
+    "type": "always_prepared",
+    "subclass_id": "life",
+    "feature_name": "Magias de Domínio",
+    "minimum_level": 5,
+    "source_id": "phb-2014",
+    "note": "Sempre preparadas; não contam no limite de magias preparadas."
+  },
+  {
+    "spell_id": "revivify",
+    "class_id": "cleric",
+    "type": "always_prepared",
+    "subclass_id": "life",
+    "feature_name": "Magias de Domínio",
+    "minimum_level": 5,
+    "source_id": "phb-2014",
+    "note": "Sempre preparadas; não contam no limite de magias preparadas."
+  },
+  {
+    "spell_id": "daylight",
+    "class_id": "cleric",
+    "type": "always_prepared",
+    "subclass_id": "light",
+    "feature_name": "Magias de Domínio",
+    "minimum_level": 5,
+    "source_id": "phb-2014",
+    "note": "Sempre preparadas; não contam no limite de magias preparadas."
+  },
+  {
+    "spell_id": "fireball",
+    "class_id": "cleric",
+    "type": "always_prepared",
+    "subclass_id": "light",
+    "feature_name": "Magias de Domínio",
+    "minimum_level": 5,
+    "source_id": "phb-2014",
+    "note": "Sempre preparadas; não contam no limite de magias preparadas."
+  },
+  {
+    "spell_id": "plant-growth",
+    "class_id": "cleric",
+    "type": "always_prepared",
+    "subclass_id": "nature",
+    "feature_name": "Magias de Domínio",
+    "minimum_level": 5,
+    "source_id": "phb-2014",
+    "note": "Sempre preparadas; não contam no limite de magias preparadas."
+  },
+  {
+    "spell_id": "wind-wall",
+    "class_id": "cleric",
+    "type": "always_prepared",
+    "subclass_id": "nature",
+    "feature_name": "Magias de Domínio",
+    "minimum_level": 5,
+    "source_id": "phb-2014",
+    "note": "Sempre preparadas; não contam no limite de magias preparadas."
+  },
+  {
+    "spell_id": "call-lightning",
+    "class_id": "cleric",
+    "type": "always_prepared",
+    "subclass_id": "tempest",
+    "feature_name": "Magias de Domínio",
+    "minimum_level": 5,
+    "source_id": "phb-2014",
+    "note": "Sempre preparadas; não contam no limite de magias preparadas."
+  },
+  {
+    "spell_id": "sleet-storm",
+    "class_id": "cleric",
+    "type": "always_prepared",
+    "subclass_id": "tempest",
+    "feature_name": "Magias de Domínio",
+    "minimum_level": 5,
+    "source_id": "phb-2014",
+    "note": "Sempre preparadas; não contam no limite de magias preparadas."
+  },
+  {
+    "spell_id": "blink",
+    "class_id": "cleric",
+    "type": "always_prepared",
+    "subclass_id": "trickery",
+    "feature_name": "Magias de Domínio",
+    "minimum_level": 5,
+    "source_id": "phb-2014",
+    "note": "Sempre preparadas; não contam no limite de magias preparadas."
+  },
+  {
+    "spell_id": "dispel-magic",
+    "class_id": "cleric",
+    "type": "always_prepared",
+    "subclass_id": "trickery",
+    "feature_name": "Magias de Domínio",
+    "minimum_level": 5,
+    "source_id": "phb-2014",
+    "note": "Sempre preparadas; não contam no limite de magias preparadas."
+  },
+  {
+    "spell_id": "crusader-s-mantle",
+    "class_id": "cleric",
+    "type": "always_prepared",
+    "subclass_id": "war",
+    "feature_name": "Magias de Domínio",
+    "minimum_level": 5,
+    "source_id": "phb-2014",
+    "note": "Sempre preparadas; não contam no limite de magias preparadas."
+  },
+  {
+    "spell_id": "spirit-guardians",
+    "class_id": "cleric",
+    "type": "always_prepared",
+    "subclass_id": "war",
+    "feature_name": "Magias de Domínio",
+    "minimum_level": 5,
+    "source_id": "phb-2014",
+    "note": "Sempre preparadas; não contam no limite de magias preparadas."
+  },
+  {
+    "spell_id": "elemental-weapon",
+    "class_id": "cleric",
+    "type": "always_prepared",
+    "subclass_id": "forge",
+    "feature_name": "Magias de Domínio",
+    "minimum_level": 5,
+    "source_id": "xanathar-2017",
+    "note": "Sempre preparadas; não contam no limite de magias preparadas."
+  },
+  {
+    "spell_id": "protection-from-energy",
+    "class_id": "cleric",
+    "type": "always_prepared",
+    "subclass_id": "forge",
+    "feature_name": "Magias de Domínio",
+    "minimum_level": 5,
+    "source_id": "xanathar-2017",
+    "note": "Sempre preparadas; não contam no limite de magias preparadas."
+  },
+  {
+    "spell_id": "revivify",
+    "class_id": "cleric",
+    "type": "always_prepared",
+    "subclass_id": "grave",
+    "feature_name": "Magias de Domínio",
+    "minimum_level": 5,
+    "source_id": "xanathar-2017",
+    "note": "Sempre preparadas; não contam no limite de magias preparadas."
+  },
+  {
+    "spell_id": "vampiric-touch",
+    "class_id": "cleric",
+    "type": "always_prepared",
+    "subclass_id": "grave",
+    "feature_name": "Magias de Domínio",
+    "minimum_level": 5,
+    "source_id": "xanathar-2017",
+    "note": "Sempre preparadas; não contam no limite de magias preparadas."
+  },
+  {
+    "spell_id": "mass-healing-word",
+    "class_id": "cleric",
+    "type": "always_prepared",
+    "subclass_id": "order-domain",
+    "feature_name": "Magias de Domínio",
+    "minimum_level": 5,
+    "source_id": "tasha-2020",
+    "note": "Sempre preparadas; não contam no limite de magias preparadas."
+  },
+  {
+    "spell_id": "slow",
+    "class_id": "cleric",
+    "type": "always_prepared",
+    "subclass_id": "order-domain",
+    "feature_name": "Magias de Domínio",
+    "minimum_level": 5,
+    "source_id": "tasha-2020",
+    "note": "Sempre preparadas; não contam no limite de magias preparadas."
+  },
+  {
+    "spell_id": "beacon-of-hope",
+    "class_id": "cleric",
+    "type": "always_prepared",
+    "subclass_id": "peace-domain",
+    "feature_name": "Magias de Domínio",
+    "minimum_level": 5,
+    "source_id": "tasha-2020",
+    "note": "Sempre preparadas; não contam no limite de magias preparadas."
+  },
+  {
+    "spell_id": "sending",
+    "class_id": "cleric",
+    "type": "always_prepared",
+    "subclass_id": "peace-domain",
+    "feature_name": "Magias de Domínio",
+    "minimum_level": 5,
+    "source_id": "tasha-2020",
+    "note": "Sempre preparadas; não contam no limite de magias preparadas."
+  },
+  {
+    "spell_id": "aura-of-vitality",
+    "class_id": "cleric",
+    "type": "always_prepared",
+    "subclass_id": "twilight-domain",
+    "feature_name": "Magias de Domínio",
+    "minimum_level": 5,
+    "source_id": "tasha-2020",
+    "note": "Sempre preparadas; não contam no limite de magias preparadas."
+  },
+  {
+    "spell_id": "leomund-s-tiny-hut",
+    "class_id": "cleric",
+    "type": "always_prepared",
+    "subclass_id": "twilight-domain",
+    "feature_name": "Magias de Domínio",
+    "minimum_level": 5,
+    "source_id": "tasha-2020",
+    "note": "Sempre preparadas; não contam no limite de magias preparadas."
+  },
+  {
+    "spell_id": "dispel-magic",
+    "class_id": "cleric",
+    "type": "always_prepared",
+    "subclass_id": "arcana-domain",
+    "feature_name": "Magias de Domínio",
+    "minimum_level": 5,
+    "source_id": "scag-2015",
+    "note": "Sempre preparadas; não contam no limite de magias preparadas."
+  },
+  {
+    "spell_id": "magic-circle",
+    "class_id": "cleric",
+    "type": "always_prepared",
+    "subclass_id": "arcana-domain",
+    "feature_name": "Magias de Domínio",
+    "minimum_level": 5,
+    "source_id": "scag-2015",
+    "note": "Sempre preparadas; não contam no limite de magias preparadas."
+  },
+  {
+    "spell_id": "animate-dead",
+    "class_id": "cleric",
+    "type": "always_prepared",
+    "subclass_id": "death-domain",
+    "feature_name": "Magias de Domínio",
+    "minimum_level": 5,
+    "source_id": "dmg-2014",
+    "note": "Sempre preparadas; não contam no limite de magias preparadas."
+  },
+  {
+    "spell_id": "vampiric-touch",
+    "class_id": "cleric",
+    "type": "always_prepared",
+    "subclass_id": "death-domain",
+    "feature_name": "Magias de Domínio",
+    "minimum_level": 5,
+    "source_id": "dmg-2014",
+    "note": "Sempre preparadas; não contam no limite de magias preparadas."
+  },
+  {
+    "spell_id": "animate-dead",
+    "class_id": "druid",
+    "type": "always_prepared",
+    "subclass_id": "spores",
+    "feature_name": "Magias do Círculo dos Esporos",
+    "minimum_level": 5,
+    "source_id": "tasha-2020",
+    "note": "Sempre preparadas; não contam no limite de magias preparadas."
+  },
+  {
+    "spell_id": "gaseous-form",
+    "class_id": "druid",
+    "type": "always_prepared",
+    "subclass_id": "spores",
+    "feature_name": "Magias do Círculo dos Esporos",
+    "minimum_level": 5,
+    "source_id": "tasha-2020",
+    "note": "Sempre preparadas; não contam no limite de magias preparadas."
+  },
+  {
+    "spell_id": "plant-growth",
+    "class_id": "druid",
+    "type": "always_prepared",
+    "subclass_id": "wildfire",
+    "feature_name": "Magias do Círculo do Fogo Selvagem",
+    "minimum_level": 5,
+    "source_id": "tasha-2020",
+    "note": "Sempre preparadas; não contam no limite de magias preparadas."
+  },
+  {
+    "spell_id": "revivify",
+    "class_id": "druid",
+    "type": "always_prepared",
+    "subclass_id": "wildfire",
+    "feature_name": "Magias do Círculo do Fogo Selvagem",
+    "minimum_level": 5,
+    "source_id": "tasha-2020",
+    "note": "Sempre preparadas; não contam no limite de magias preparadas."
+  },
+  {
+    "spell_id": "sleet-storm",
+    "class_id": "druid",
+    "type": "subclass_option",
+    "subclass_id": "land",
+    "feature_name": "Círculo da Terra — Ártico",
+    "minimum_level": 5,
+    "source_id": "phb-2014",
+    "note": "As duas magias do terreno escolhido ficam sempre preparadas."
+  },
+  {
+    "spell_id": "slow",
+    "class_id": "druid",
+    "type": "subclass_option",
+    "subclass_id": "land",
+    "feature_name": "Círculo da Terra — Ártico",
+    "minimum_level": 5,
+    "source_id": "phb-2014",
+    "note": "As duas magias do terreno escolhido ficam sempre preparadas."
+  },
+  {
+    "spell_id": "water-breathing",
+    "class_id": "druid",
+    "type": "subclass_option",
+    "subclass_id": "land",
+    "feature_name": "Círculo da Terra — Litoral",
+    "minimum_level": 5,
+    "source_id": "phb-2014",
+    "note": "As duas magias do terreno escolhido ficam sempre preparadas."
+  },
+  {
+    "spell_id": "water-walk",
+    "class_id": "druid",
+    "type": "subclass_option",
+    "subclass_id": "land",
+    "feature_name": "Círculo da Terra — Litoral",
+    "minimum_level": 5,
+    "source_id": "phb-2014",
+    "note": "As duas magias do terreno escolhido ficam sempre preparadas."
+  },
+  {
+    "spell_id": "protection-from-energy",
+    "class_id": "druid",
+    "type": "subclass_option",
+    "subclass_id": "land",
+    "feature_name": "Círculo da Terra — Deserto",
+    "minimum_level": 5,
+    "source_id": "phb-2014",
+    "note": "As duas magias do terreno escolhido ficam sempre preparadas."
+  },
+  {
+    "spell_id": "wind-wall",
+    "class_id": "druid",
+    "type": "subclass_option",
+    "subclass_id": "land",
+    "feature_name": "Círculo da Terra — Deserto",
+    "minimum_level": 5,
+    "source_id": "phb-2014",
+    "note": "As duas magias do terreno escolhido ficam sempre preparadas."
+  },
+  {
+    "spell_id": "call-lightning",
+    "class_id": "druid",
+    "type": "subclass_option",
+    "subclass_id": "land",
+    "feature_name": "Círculo da Terra — Floresta",
+    "minimum_level": 5,
+    "source_id": "phb-2014",
+    "note": "As duas magias do terreno escolhido ficam sempre preparadas."
+  },
+  {
+    "spell_id": "plant-growth",
+    "class_id": "druid",
+    "type": "subclass_option",
+    "subclass_id": "land",
+    "feature_name": "Círculo da Terra — Floresta",
+    "minimum_level": 5,
+    "source_id": "phb-2014",
+    "note": "As duas magias do terreno escolhido ficam sempre preparadas."
+  },
+  {
+    "spell_id": "daylight",
+    "class_id": "druid",
+    "type": "subclass_option",
+    "subclass_id": "land",
+    "feature_name": "Círculo da Terra — Pradaria",
+    "minimum_level": 5,
+    "source_id": "phb-2014",
+    "note": "As duas magias do terreno escolhido ficam sempre preparadas."
+  },
+  {
+    "spell_id": "haste",
+    "class_id": "druid",
+    "type": "subclass_option",
+    "subclass_id": "land",
+    "feature_name": "Círculo da Terra — Pradaria",
+    "minimum_level": 5,
+    "source_id": "phb-2014",
+    "note": "As duas magias do terreno escolhido ficam sempre preparadas."
+  },
+  {
+    "spell_id": "lightning-bolt",
+    "class_id": "druid",
+    "type": "subclass_option",
+    "subclass_id": "land",
+    "feature_name": "Círculo da Terra — Montanha",
+    "minimum_level": 5,
+    "source_id": "phb-2014",
+    "note": "As duas magias do terreno escolhido ficam sempre preparadas."
+  },
+  {
+    "spell_id": "meld-into-stone",
+    "class_id": "druid",
+    "type": "subclass_option",
+    "subclass_id": "land",
+    "feature_name": "Círculo da Terra — Montanha",
+    "minimum_level": 5,
+    "source_id": "phb-2014",
+    "note": "As duas magias do terreno escolhido ficam sempre preparadas."
+  },
+  {
+    "spell_id": "stinking-cloud",
+    "class_id": "druid",
+    "type": "subclass_option",
+    "subclass_id": "land",
+    "feature_name": "Círculo da Terra — Pântano",
+    "minimum_level": 5,
+    "source_id": "phb-2014",
+    "note": "As duas magias do terreno escolhido ficam sempre preparadas."
+  },
+  {
+    "spell_id": "water-walk",
+    "class_id": "druid",
+    "type": "subclass_option",
+    "subclass_id": "land",
+    "feature_name": "Círculo da Terra — Pântano",
+    "minimum_level": 5,
+    "source_id": "phb-2014",
+    "note": "As duas magias do terreno escolhido ficam sempre preparadas."
+  },
+  {
+    "spell_id": "gaseous-form",
+    "class_id": "druid",
+    "type": "subclass_option",
+    "subclass_id": "land",
+    "feature_name": "Círculo da Terra — Subterrâneo",
+    "minimum_level": 5,
+    "source_id": "phb-2014",
+    "note": "As duas magias do terreno escolhido ficam sempre preparadas."
+  },
+  {
+    "spell_id": "stinking-cloud",
+    "class_id": "druid",
+    "type": "subclass_option",
+    "subclass_id": "land",
+    "feature_name": "Círculo da Terra — Subterrâneo",
+    "minimum_level": 5,
+    "source_id": "phb-2014",
+    "note": "As duas magias do terreno escolhido ficam sempre preparadas."
+  },
+  {
+    "spell_id": "beacon-of-hope",
+    "class_id": "paladin",
+    "type": "always_prepared",
+    "subclass_id": "devotion",
+    "feature_name": "Magias de Juramento",
+    "minimum_level": 9,
+    "source_id": "phb-2014",
+    "note": "Sempre preparadas; não contam no limite de magias preparadas."
+  },
+  {
+    "spell_id": "dispel-magic",
+    "class_id": "paladin",
+    "type": "always_prepared",
+    "subclass_id": "devotion",
+    "feature_name": "Magias de Juramento",
+    "minimum_level": 9,
+    "source_id": "phb-2014",
+    "note": "Sempre preparadas; não contam no limite de magias preparadas."
+  },
+  {
+    "spell_id": "plant-growth",
+    "class_id": "paladin",
+    "type": "always_prepared",
+    "subclass_id": "ancients",
+    "feature_name": "Magias de Juramento",
+    "minimum_level": 9,
+    "source_id": "phb-2014",
+    "note": "Sempre preparadas; não contam no limite de magias preparadas."
+  },
+  {
+    "spell_id": "protection-from-energy",
+    "class_id": "paladin",
+    "type": "always_prepared",
+    "subclass_id": "ancients",
+    "feature_name": "Magias de Juramento",
+    "minimum_level": 9,
+    "source_id": "phb-2014",
+    "note": "Sempre preparadas; não contam no limite de magias preparadas."
+  },
+  {
+    "spell_id": "haste",
+    "class_id": "paladin",
+    "type": "always_prepared",
+    "subclass_id": "vengeance",
+    "feature_name": "Magias de Juramento",
+    "minimum_level": 9,
+    "source_id": "phb-2014",
+    "note": "Sempre preparadas; não contam no limite de magias preparadas."
+  },
+  {
+    "spell_id": "protection-from-energy",
+    "class_id": "paladin",
+    "type": "always_prepared",
+    "subclass_id": "vengeance",
+    "feature_name": "Magias de Juramento",
+    "minimum_level": 9,
+    "source_id": "phb-2014",
+    "note": "Sempre preparadas; não contam no limite de magias preparadas."
+  },
+  {
+    "spell_id": "bestow-curse",
+    "class_id": "paladin",
+    "type": "always_prepared",
+    "subclass_id": "conquest",
+    "feature_name": "Magias de Juramento",
+    "minimum_level": 9,
+    "source_id": "xanathar-2017",
+    "note": "Sempre preparadas; não contam no limite de magias preparadas."
+  },
+  {
+    "spell_id": "fear",
+    "class_id": "paladin",
+    "type": "always_prepared",
+    "subclass_id": "conquest",
+    "feature_name": "Magias de Juramento",
+    "minimum_level": 9,
+    "source_id": "xanathar-2017",
+    "note": "Sempre preparadas; não contam no limite de magias preparadas."
+  },
+  {
+    "spell_id": "counterspell",
+    "class_id": "paladin",
+    "type": "always_prepared",
+    "subclass_id": "redemption",
+    "feature_name": "Magias de Juramento",
+    "minimum_level": 9,
+    "source_id": "tasha-2020",
+    "note": "Sempre preparadas; não contam no limite de magias preparadas."
+  },
+  {
+    "spell_id": "hypnotic-pattern",
+    "class_id": "paladin",
+    "type": "always_prepared",
+    "subclass_id": "redemption",
+    "feature_name": "Magias de Juramento",
+    "minimum_level": 9,
+    "source_id": "tasha-2020",
+    "note": "Sempre preparadas; não contam no limite de magias preparadas."
+  },
+  {
+    "spell_id": "haste",
+    "class_id": "paladin",
+    "type": "always_prepared",
+    "subclass_id": "glory",
+    "feature_name": "Magias de Juramento",
+    "minimum_level": 9,
+    "source_id": "tasha-2020",
+    "note": "Sempre preparadas; não contam no limite de magias preparadas."
+  },
+  {
+    "spell_id": "protection-from-energy",
+    "class_id": "paladin",
+    "type": "always_prepared",
+    "subclass_id": "glory",
+    "feature_name": "Magias de Juramento",
+    "minimum_level": 9,
+    "source_id": "tasha-2020",
+    "note": "Sempre preparadas; não contam no limite de magias preparadas."
+  },
+  {
+    "spell_id": "counterspell",
+    "class_id": "paladin",
+    "type": "always_prepared",
+    "subclass_id": "watchers",
+    "feature_name": "Magias de Juramento",
+    "minimum_level": 9,
+    "source_id": "tasha-2020",
+    "note": "Sempre preparadas; não contam no limite de magias preparadas."
+  },
+  {
+    "spell_id": "nondetection",
+    "class_id": "paladin",
+    "type": "always_prepared",
+    "subclass_id": "watchers",
+    "feature_name": "Magias de Juramento",
+    "minimum_level": 9,
+    "source_id": "tasha-2020",
+    "note": "Sempre preparadas; não contam no limite de magias preparadas."
+  },
+  {
+    "spell_id": "aura-of-vitality",
+    "class_id": "paladin",
+    "type": "always_prepared",
+    "subclass_id": "crown",
+    "feature_name": "Magias de Juramento",
+    "minimum_level": 9,
+    "source_id": "scag-2015",
+    "note": "Sempre preparadas; não contam no limite de magias preparadas."
+  },
+  {
+    "spell_id": "spirit-guardians",
+    "class_id": "paladin",
+    "type": "always_prepared",
+    "subclass_id": "crown",
+    "feature_name": "Magias de Juramento",
+    "minimum_level": 9,
+    "source_id": "scag-2015",
+    "note": "Sempre preparadas; não contam no limite de magias preparadas."
+  },
+  {
+    "spell_id": "animate-dead",
+    "class_id": "paladin",
+    "type": "always_prepared",
+    "subclass_id": "oathbreaker",
+    "feature_name": "Magias de Juramento",
+    "minimum_level": 9,
+    "source_id": "dmg-2014",
+    "note": "Sempre preparadas; não contam no limite de magias preparadas."
+  },
+  {
+    "spell_id": "bestow-curse",
+    "class_id": "paladin",
+    "type": "always_prepared",
+    "subclass_id": "oathbreaker",
+    "feature_name": "Magias de Juramento",
+    "minimum_level": 9,
+    "source_id": "dmg-2014",
+    "note": "Sempre preparadas; não contam no limite de magias preparadas."
+  },
+  {
+    "spell_id": "fear",
+    "class_id": "ranger",
+    "type": "additional_known",
+    "subclass_id": "gloom-stalker",
+    "feature_name": "Magias do Perseguidor Sombrio",
+    "minimum_level": 9,
+    "source_id": "xanathar-2017",
+    "note": "Magia adicional conhecida; não consome escolha normal da classe."
+  },
+  {
+    "spell_id": "haste",
+    "class_id": "ranger",
+    "type": "additional_known",
+    "subclass_id": "horizon-walker",
+    "feature_name": "Magias do Andarilho do Horizonte",
+    "minimum_level": 9,
+    "source_id": "xanathar-2017",
+    "note": "Magia adicional conhecida; não consome escolha normal da classe."
+  },
+  {
+    "spell_id": "magic-circle",
+    "class_id": "ranger",
+    "type": "additional_known",
+    "subclass_id": "monster-slayer",
+    "feature_name": "Magias do Matador de Monstros",
+    "minimum_level": 9,
+    "source_id": "xanathar-2017",
+    "note": "Magia adicional conhecida; não consome escolha normal da classe."
+  },
+  {
+    "spell_id": "dispel-magic",
+    "class_id": "ranger",
+    "type": "additional_known",
+    "subclass_id": "fey-wanderer",
+    "feature_name": "Magias do Andarilho Feérico",
+    "minimum_level": 9,
+    "source_id": "tasha-2020",
+    "note": "Magia adicional conhecida; não consome escolha normal da classe."
+  },
+  {
+    "spell_id": "gaseous-form",
+    "class_id": "ranger",
+    "type": "additional_known",
+    "subclass_id": "swarmkeeper",
+    "feature_name": "Magias do Guardião do Enxame",
+    "minimum_level": 9,
+    "source_id": "tasha-2020",
+    "note": "Magia adicional conhecida; não consome escolha normal da classe."
+  },
+  {
+    "spell_id": "blink",
+    "class_id": "warlock",
+    "type": "expanded_list",
+    "subclass_id": "archfey",
+    "feature_name": "Magias Expandidas do Patrono",
+    "minimum_level": 5,
+    "source_id": "phb-2014",
+    "note": "Entram na lista expandida do patrono; não são automaticamente conhecidas."
+  },
+  {
+    "spell_id": "plant-growth",
+    "class_id": "warlock",
+    "type": "expanded_list",
+    "subclass_id": "archfey",
+    "feature_name": "Magias Expandidas do Patrono",
+    "minimum_level": 5,
+    "source_id": "phb-2014",
+    "note": "Entram na lista expandida do patrono; não são automaticamente conhecidas."
+  },
+  {
+    "spell_id": "stinking-cloud",
+    "class_id": "warlock",
+    "type": "expanded_list",
+    "subclass_id": "fiend",
+    "feature_name": "Magias Expandidas do Patrono",
+    "minimum_level": 5,
+    "source_id": "phb-2014",
+    "note": "Entram na lista expandida do patrono; não são automaticamente conhecidas."
+  },
+  {
+    "spell_id": "fireball",
+    "class_id": "warlock",
+    "type": "expanded_list",
+    "subclass_id": "fiend",
+    "feature_name": "Magias Expandidas do Patrono",
+    "minimum_level": 5,
+    "source_id": "phb-2014",
+    "note": "Entram na lista expandida do patrono; não são automaticamente conhecidas."
+  },
+  {
+    "spell_id": "clairvoyance",
+    "class_id": "warlock",
+    "type": "expanded_list",
+    "subclass_id": "great-old-one",
+    "feature_name": "Magias Expandidas do Patrono",
+    "minimum_level": 5,
+    "source_id": "phb-2014",
+    "note": "Entram na lista expandida do patrono; não são automaticamente conhecidas."
+  },
+  {
+    "spell_id": "sending",
+    "class_id": "warlock",
+    "type": "expanded_list",
+    "subclass_id": "great-old-one",
+    "feature_name": "Magias Expandidas do Patrono",
+    "minimum_level": 5,
+    "source_id": "phb-2014",
+    "note": "Entram na lista expandida do patrono; não são automaticamente conhecidas."
+  },
+  {
+    "spell_id": "daylight",
+    "class_id": "warlock",
+    "type": "expanded_list",
+    "subclass_id": "celestial",
+    "feature_name": "Magias Expandidas do Patrono",
+    "minimum_level": 5,
+    "source_id": "xanathar-2017",
+    "note": "Entram na lista expandida do patrono; não são automaticamente conhecidas."
+  },
+  {
+    "spell_id": "revivify",
+    "class_id": "warlock",
+    "type": "expanded_list",
+    "subclass_id": "celestial",
+    "feature_name": "Magias Expandidas do Patrono",
+    "minimum_level": 5,
+    "source_id": "xanathar-2017",
+    "note": "Entram na lista expandida do patrono; não são automaticamente conhecidas."
+  },
+  {
+    "spell_id": "blink",
+    "class_id": "warlock",
+    "type": "expanded_list",
+    "subclass_id": "hexblade",
+    "feature_name": "Magias Expandidas do Patrono",
+    "minimum_level": 5,
+    "source_id": "xanathar-2017",
+    "note": "Entram na lista expandida do patrono; não são automaticamente conhecidas."
+  },
+  {
+    "spell_id": "elemental-weapon",
+    "class_id": "warlock",
+    "type": "expanded_list",
+    "subclass_id": "hexblade",
+    "feature_name": "Magias Expandidas do Patrono",
+    "minimum_level": 5,
+    "source_id": "xanathar-2017",
+    "note": "Entram na lista expandida do patrono; não são automaticamente conhecidas."
+  },
+  {
+    "spell_id": "lightning-bolt",
+    "class_id": "warlock",
+    "type": "expanded_list",
+    "subclass_id": "fathomless",
+    "feature_name": "Magias Expandidas do Patrono",
+    "minimum_level": 5,
+    "source_id": "tasha-2020",
+    "note": "Entram na lista expandida do patrono; não são automaticamente conhecidas."
+  },
+  {
+    "spell_id": "sleet-storm",
+    "class_id": "warlock",
+    "type": "expanded_list",
+    "subclass_id": "fathomless",
+    "feature_name": "Magias Expandidas do Patrono",
+    "minimum_level": 5,
+    "source_id": "tasha-2020",
+    "note": "Entram na lista expandida do patrono; não são automaticamente conhecidas."
+  },
+  {
+    "spell_id": "bestow-curse",
+    "class_id": "warlock",
+    "type": "expanded_list",
+    "subclass_id": "undead",
+    "feature_name": "Magias Expandidas do Patrono",
+    "minimum_level": 5,
+    "source_id": "van-richten-2021",
+    "note": "Entram na lista expandida do patrono; não são automaticamente conhecidas."
+  },
+  {
+    "spell_id": "phantom-steed",
+    "class_id": "warlock",
+    "type": "expanded_list",
+    "subclass_id": "undead",
+    "feature_name": "Magias Expandidas do Patrono",
+    "minimum_level": 5,
+    "source_id": "van-richten-2021",
+    "note": "Entram na lista expandida do patrono; não são automaticamente conhecidas."
+  },
+  {
+    "spell_id": "feign-death",
+    "class_id": "warlock",
+    "type": "expanded_list",
+    "subclass_id": "undying",
+    "feature_name": "Magias Expandidas do Patrono",
+    "minimum_level": 5,
+    "source_id": "scag-2015",
+    "note": "Entram na lista expandida do patrono; não são automaticamente conhecidas."
+  },
+  {
+    "spell_id": "speak-with-dead",
+    "class_id": "warlock",
+    "type": "expanded_list",
+    "subclass_id": "undying",
+    "feature_name": "Magias Expandidas do Patrono",
+    "minimum_level": 5,
+    "source_id": "scag-2015",
+    "note": "Entram na lista expandida do patrono; não são automaticamente conhecidas."
+  },
+  {
+    "spell_id": "meld-into-stone",
+    "class_id": "warlock",
+    "type": "expanded_list",
+    "subclass_id": "genie",
+    "feature_name": "Magias Expandidas do Gênio — Dao",
+    "minimum_level": 5,
+    "source_id": "tasha-2020",
+    "note": "Opções da lista expandida do Gênio Dao; não são automaticamente conhecidas."
+  },
+  {
+    "spell_id": "gaseous-form",
+    "class_id": "warlock",
+    "type": "expanded_list",
+    "subclass_id": "genie",
+    "feature_name": "Magias Expandidas do Gênio — Djinni",
+    "minimum_level": 5,
+    "source_id": "tasha-2020",
+    "note": "Opções da lista expandida do Gênio Djinni; não são automaticamente conhecidas."
+  },
+  {
+    "spell_id": "wind-wall",
+    "class_id": "warlock",
+    "type": "expanded_list",
+    "subclass_id": "genie",
+    "feature_name": "Magias Expandidas do Gênio — Djinni",
+    "minimum_level": 5,
+    "source_id": "tasha-2020",
+    "note": "Opções da lista expandida do Gênio Djinni; não são automaticamente conhecidas."
+  },
+  {
+    "spell_id": "fireball",
+    "class_id": "warlock",
+    "type": "expanded_list",
+    "subclass_id": "genie",
+    "feature_name": "Magias Expandidas do Gênio — Efreeti",
+    "minimum_level": 5,
+    "source_id": "tasha-2020",
+    "note": "Opções da lista expandida do Gênio Efreeti; não são automaticamente conhecidas."
+  },
+  {
+    "spell_id": "stinking-cloud",
+    "class_id": "warlock",
+    "type": "expanded_list",
+    "subclass_id": "genie",
+    "feature_name": "Magias Expandidas do Gênio — Efreeti",
+    "minimum_level": 5,
+    "source_id": "tasha-2020",
+    "note": "Opções da lista expandida do Gênio Efreeti; não são automaticamente conhecidas."
+  },
+  {
+    "spell_id": "sleet-storm",
+    "class_id": "warlock",
+    "type": "expanded_list",
+    "subclass_id": "genie",
+    "feature_name": "Magias Expandidas do Gênio — Marid",
+    "minimum_level": 5,
+    "source_id": "tasha-2020",
+    "note": "Opções da lista expandida do Gênio Marid; não são automaticamente conhecidas."
+  },
+  {
+    "spell_id": "water-breathing",
+    "class_id": "warlock",
+    "type": "expanded_list",
+    "subclass_id": "genie",
+    "feature_name": "Magias Expandidas do Gênio — Marid",
+    "minimum_level": 5,
+    "source_id": "tasha-2020",
+    "note": "Opções da lista expandida do Gênio Marid; não são automaticamente conhecidas."
+  },
+  {
+    "spell_id": "hunger-of-hadar",
+    "class_id": "sorcerer",
+    "type": "additional_known",
+    "subclass_id": "aberrant-mind",
+    "feature_name": "Magias Psônicas",
+    "minimum_level": 9,
+    "source_id": "tasha-2020",
+    "note": "Magia adicional conhecida; não consome escolha normal da classe."
+  },
+  {
+    "spell_id": "sending",
+    "class_id": "sorcerer",
+    "type": "additional_known",
+    "subclass_id": "aberrant-mind",
+    "feature_name": "Magias Psônicas",
+    "minimum_level": 9,
+    "source_id": "tasha-2020",
+    "note": "Magia adicional conhecida; não consome escolha normal da classe."
+  },
+  {
+    "spell_id": "dispel-magic",
+    "class_id": "sorcerer",
+    "type": "additional_known",
+    "subclass_id": "clockwork-soul",
+    "feature_name": "Magias da Alma Mecânica",
+    "minimum_level": 9,
+    "source_id": "tasha-2020",
+    "note": "Magia adicional conhecida; não consome escolha normal da classe."
+  },
+  {
+    "spell_id": "protection-from-energy",
+    "class_id": "sorcerer",
+    "type": "additional_known",
+    "subclass_id": "clockwork-soul",
+    "feature_name": "Magias da Alma Mecânica",
+    "minimum_level": 9,
+    "source_id": "tasha-2020",
+    "note": "Magia adicional conhecida; não consome escolha normal da classe."
+  },
+  {
+    "spell_id": "animate-dead",
+    "class_id": "sorcerer",
+    "type": "subclass_option",
+    "subclass_id": "divine-soul",
+    "feature_name": "Magias da Alma Divina",
+    "minimum_level": 5,
+    "source_id": "xanathar-2017",
+    "note": "Ao aprender/substituir magia de Feiticeiro, a Alma Divina pode escolhê-la da lista de Clérigo; conta como magia de Feiticeiro."
+  },
+  {
+    "spell_id": "beacon-of-hope",
+    "class_id": "sorcerer",
+    "type": "subclass_option",
+    "subclass_id": "divine-soul",
+    "feature_name": "Magias da Alma Divina",
+    "minimum_level": 5,
+    "source_id": "xanathar-2017",
+    "note": "Ao aprender/substituir magia de Feiticeiro, a Alma Divina pode escolhê-la da lista de Clérigo; conta como magia de Feiticeiro."
+  },
+  {
+    "spell_id": "bestow-curse",
+    "class_id": "sorcerer",
+    "type": "subclass_option",
+    "subclass_id": "divine-soul",
+    "feature_name": "Magias da Alma Divina",
+    "minimum_level": 5,
+    "source_id": "xanathar-2017",
+    "note": "Ao aprender/substituir magia de Feiticeiro, a Alma Divina pode escolhê-la da lista de Clérigo; conta como magia de Feiticeiro."
+  },
+  {
+    "spell_id": "clairvoyance",
+    "class_id": "sorcerer",
+    "type": "subclass_option",
+    "subclass_id": "divine-soul",
+    "feature_name": "Magias da Alma Divina",
+    "minimum_level": 5,
+    "source_id": "xanathar-2017",
+    "note": "Ao aprender/substituir magia de Feiticeiro, a Alma Divina pode escolhê-la da lista de Clérigo; conta como magia de Feiticeiro."
+  },
+  {
+    "spell_id": "create-food-and-water",
+    "class_id": "sorcerer",
+    "type": "subclass_option",
+    "subclass_id": "divine-soul",
+    "feature_name": "Magias da Alma Divina",
+    "minimum_level": 5,
+    "source_id": "xanathar-2017",
+    "note": "Ao aprender/substituir magia de Feiticeiro, a Alma Divina pode escolhê-la da lista de Clérigo; conta como magia de Feiticeiro."
+  },
+  {
+    "spell_id": "daylight",
+    "class_id": "sorcerer",
+    "type": "subclass_option",
+    "subclass_id": "divine-soul",
+    "feature_name": "Magias da Alma Divina",
+    "minimum_level": 5,
+    "source_id": "xanathar-2017",
+    "note": "Ao aprender/substituir magia de Feiticeiro, a Alma Divina pode escolhê-la da lista de Clérigo; conta como magia de Feiticeiro."
+  },
+  {
+    "spell_id": "dispel-magic",
+    "class_id": "sorcerer",
+    "type": "subclass_option",
+    "subclass_id": "divine-soul",
+    "feature_name": "Magias da Alma Divina",
+    "minimum_level": 5,
+    "source_id": "xanathar-2017",
+    "note": "Ao aprender/substituir magia de Feiticeiro, a Alma Divina pode escolhê-la da lista de Clérigo; conta como magia de Feiticeiro."
+  },
+  {
+    "spell_id": "feign-death",
+    "class_id": "sorcerer",
+    "type": "subclass_option",
+    "subclass_id": "divine-soul",
+    "feature_name": "Magias da Alma Divina",
+    "minimum_level": 5,
+    "source_id": "xanathar-2017",
+    "note": "Ao aprender/substituir magia de Feiticeiro, a Alma Divina pode escolhê-la da lista de Clérigo; conta como magia de Feiticeiro."
+  },
+  {
+    "spell_id": "glyph-of-warding",
+    "class_id": "sorcerer",
+    "type": "subclass_option",
+    "subclass_id": "divine-soul",
+    "feature_name": "Magias da Alma Divina",
+    "minimum_level": 5,
+    "source_id": "xanathar-2017",
+    "note": "Ao aprender/substituir magia de Feiticeiro, a Alma Divina pode escolhê-la da lista de Clérigo; conta como magia de Feiticeiro."
+  },
+  {
+    "spell_id": "magic-circle",
+    "class_id": "sorcerer",
+    "type": "subclass_option",
+    "subclass_id": "divine-soul",
+    "feature_name": "Magias da Alma Divina",
+    "minimum_level": 5,
+    "source_id": "xanathar-2017",
+    "note": "Ao aprender/substituir magia de Feiticeiro, a Alma Divina pode escolhê-la da lista de Clérigo; conta como magia de Feiticeiro."
+  },
+  {
+    "spell_id": "mass-healing-word",
+    "class_id": "sorcerer",
+    "type": "subclass_option",
+    "subclass_id": "divine-soul",
+    "feature_name": "Magias da Alma Divina",
+    "minimum_level": 5,
+    "source_id": "xanathar-2017",
+    "note": "Ao aprender/substituir magia de Feiticeiro, a Alma Divina pode escolhê-la da lista de Clérigo; conta como magia de Feiticeiro."
+  },
+  {
+    "spell_id": "meld-into-stone",
+    "class_id": "sorcerer",
+    "type": "subclass_option",
+    "subclass_id": "divine-soul",
+    "feature_name": "Magias da Alma Divina",
+    "minimum_level": 5,
+    "source_id": "xanathar-2017",
+    "note": "Ao aprender/substituir magia de Feiticeiro, a Alma Divina pode escolhê-la da lista de Clérigo; conta como magia de Feiticeiro."
+  },
+  {
+    "spell_id": "protection-from-energy",
+    "class_id": "sorcerer",
+    "type": "subclass_option",
+    "subclass_id": "divine-soul",
+    "feature_name": "Magias da Alma Divina",
+    "minimum_level": 5,
+    "source_id": "xanathar-2017",
+    "note": "Ao aprender/substituir magia de Feiticeiro, a Alma Divina pode escolhê-la da lista de Clérigo; conta como magia de Feiticeiro."
+  },
+  {
+    "spell_id": "remove-curse",
+    "class_id": "sorcerer",
+    "type": "subclass_option",
+    "subclass_id": "divine-soul",
+    "feature_name": "Magias da Alma Divina",
+    "minimum_level": 5,
+    "source_id": "xanathar-2017",
+    "note": "Ao aprender/substituir magia de Feiticeiro, a Alma Divina pode escolhê-la da lista de Clérigo; conta como magia de Feiticeiro."
+  },
+  {
+    "spell_id": "revivify",
+    "class_id": "sorcerer",
+    "type": "subclass_option",
+    "subclass_id": "divine-soul",
+    "feature_name": "Magias da Alma Divina",
+    "minimum_level": 5,
+    "source_id": "xanathar-2017",
+    "note": "Ao aprender/substituir magia de Feiticeiro, a Alma Divina pode escolhê-la da lista de Clérigo; conta como magia de Feiticeiro."
+  },
+  {
+    "spell_id": "sending",
+    "class_id": "sorcerer",
+    "type": "subclass_option",
+    "subclass_id": "divine-soul",
+    "feature_name": "Magias da Alma Divina",
+    "minimum_level": 5,
+    "source_id": "xanathar-2017",
+    "note": "Ao aprender/substituir magia de Feiticeiro, a Alma Divina pode escolhê-la da lista de Clérigo; conta como magia de Feiticeiro."
+  },
+  {
+    "spell_id": "speak-with-dead",
+    "class_id": "sorcerer",
+    "type": "subclass_option",
+    "subclass_id": "divine-soul",
+    "feature_name": "Magias da Alma Divina",
+    "minimum_level": 5,
+    "source_id": "xanathar-2017",
+    "note": "Ao aprender/substituir magia de Feiticeiro, a Alma Divina pode escolhê-la da lista de Clérigo; conta como magia de Feiticeiro."
+  },
+  {
+    "spell_id": "spirit-guardians",
+    "class_id": "sorcerer",
+    "type": "subclass_option",
+    "subclass_id": "divine-soul",
+    "feature_name": "Magias da Alma Divina",
+    "minimum_level": 5,
+    "source_id": "xanathar-2017",
+    "note": "Ao aprender/substituir magia de Feiticeiro, a Alma Divina pode escolhê-la da lista de Clérigo; conta como magia de Feiticeiro."
+  },
+  {
+    "spell_id": "tongues",
+    "class_id": "sorcerer",
+    "type": "subclass_option",
+    "subclass_id": "divine-soul",
+    "feature_name": "Magias da Alma Divina",
+    "minimum_level": 5,
+    "source_id": "xanathar-2017",
+    "note": "Ao aprender/substituir magia de Feiticeiro, a Alma Divina pode escolhê-la da lista de Clérigo; conta como magia de Feiticeiro."
+  },
+  {
+    "spell_id": "water-walk",
+    "class_id": "sorcerer",
+    "type": "subclass_option",
+    "subclass_id": "divine-soul",
+    "feature_name": "Magias da Alma Divina",
+    "minimum_level": 5,
+    "source_id": "xanathar-2017",
+    "note": "Ao aprender/substituir magia de Feiticeiro, a Alma Divina pode escolhê-la da lista de Clérigo; conta como magia de Feiticeiro."
+  },
+  {
+    "spell_id": "life-transference",
+    "class_id": "sorcerer",
+    "type": "subclass_option",
+    "subclass_id": "divine-soul",
+    "feature_name": "Magias da Alma Divina",
+    "minimum_level": 5,
+    "source_id": "xanathar-2017",
+    "note": "Ao aprender/substituir magia de Feiticeiro, a Alma Divina pode escolhê-la da lista de Clérigo; conta como magia de Feiticeiro."
+  },
+  {
+    "spell_id": "spirit-shroud",
+    "class_id": "sorcerer",
+    "type": "subclass_option",
+    "subclass_id": "divine-soul",
+    "feature_name": "Magias da Alma Divina",
+    "minimum_level": 5,
+    "source_id": "xanathar-2017",
+    "note": "Ao aprender/substituir magia de Feiticeiro, a Alma Divina pode escolhê-la da lista de Clérigo; conta como magia de Feiticeiro."
+  },
+  {
+    "spell_id": "fast-friends",
+    "class_id": "sorcerer",
+    "type": "subclass_option",
+    "subclass_id": "divine-soul",
+    "feature_name": "Magias da Alma Divina",
+    "minimum_level": 5,
+    "source_id": "xanathar-2017",
+    "note": "Ao aprender/substituir magia de Feiticeiro, a Alma Divina pode escolhê-la da lista de Clérigo; conta como magia de Feiticeiro."
+  },
+  {
+    "spell_id": "incite-greed",
+    "class_id": "sorcerer",
+    "type": "subclass_option",
+    "subclass_id": "divine-soul",
+    "feature_name": "Magias da Alma Divina",
+    "minimum_level": 5,
+    "source_id": "xanathar-2017",
+    "note": "Ao aprender/substituir magia de Feiticeiro, a Alma Divina pode escolhê-la da lista de Clérigo; conta como magia de Feiticeiro."
+  },
+  {
+    "spell_id": "motivational-speech",
+    "class_id": "sorcerer",
+    "type": "subclass_option",
+    "subclass_id": "divine-soul",
+    "feature_name": "Magias da Alma Divina",
+    "minimum_level": 5,
+    "source_id": "xanathar-2017",
+    "note": "Ao aprender/substituir magia de Feiticeiro, a Alma Divina pode escolhê-la da lista de Clérigo; conta como magia de Feiticeiro."
+  },
+  {
+    "spell_id": "linked-glyphs",
+    "class_id": "sorcerer",
+    "type": "subclass_option",
+    "subclass_id": "divine-soul",
+    "feature_name": "Magias da Alma Divina",
+    "minimum_level": 5,
+    "source_id": "xanathar-2017",
+    "note": "Ao aprender/substituir magia de Feiticeiro, a Alma Divina pode escolhê-la da lista de Clérigo; conta como magia de Feiticeiro."
+  },
+  {
+    "spell_id": "pulse-wave",
+    "class_id": "wizard",
+    "type": "special_access",
+    "subclass_id": "chronurgy-magic",
+    "feature_name": "Magia de Dunamancia",
+    "minimum_level": 5,
+    "source_id": "wildemount-2020",
+    "note": "Acesso da tradição de Dunamancia, sujeito à permissão do Mestre."
+  },
+  {
+    "spell_id": "pulse-wave",
+    "class_id": "wizard",
+    "type": "special_access",
+    "subclass_id": "graviturgy-magic",
+    "feature_name": "Magia de Dunamancia",
+    "minimum_level": 5,
+    "source_id": "wildemount-2020",
+    "note": "Acesso da tradição de Dunamancia, sujeito à permissão do Mestre."
+  },
+  {
+    "spell_id": "feign-death",
+    "class_id": "warlock",
+    "type": "special_access",
+    "feature_name": "Invocação Livro dos Segredos Antigos",
+    "minimum_level": 3,
+    "source_id": "phb-2014",
+    "note": "Apenas magias com a propriedade Ritual; devem ser copiadas para o Livro das Sombras conforme as regras da invocação."
+  },
+  {
+    "spell_id": "leomund-s-tiny-hut",
+    "class_id": "warlock",
+    "type": "special_access",
+    "feature_name": "Invocação Livro dos Segredos Antigos",
+    "minimum_level": 3,
+    "source_id": "phb-2014",
+    "note": "Apenas magias com a propriedade Ritual; devem ser copiadas para o Livro das Sombras conforme as regras da invocação."
+  },
+  {
+    "spell_id": "meld-into-stone",
+    "class_id": "warlock",
+    "type": "special_access",
+    "feature_name": "Invocação Livro dos Segredos Antigos",
+    "minimum_level": 3,
+    "source_id": "phb-2014",
+    "note": "Apenas magias com a propriedade Ritual; devem ser copiadas para o Livro das Sombras conforme as regras da invocação."
+  },
+  {
+    "spell_id": "phantom-steed",
+    "class_id": "warlock",
+    "type": "special_access",
+    "feature_name": "Invocação Livro dos Segredos Antigos",
+    "minimum_level": 3,
+    "source_id": "phb-2014",
+    "note": "Apenas magias com a propriedade Ritual; devem ser copiadas para o Livro das Sombras conforme as regras da invocação."
+  },
+  {
+    "spell_id": "water-breathing",
+    "class_id": "warlock",
+    "type": "special_access",
+    "feature_name": "Invocação Livro dos Segredos Antigos",
+    "minimum_level": 3,
+    "source_id": "phb-2014",
+    "note": "Apenas magias com a propriedade Ritual; devem ser copiadas para o Livro das Sombras conforme as regras da invocação."
+  },
+  {
+    "spell_id": "water-walk",
+    "class_id": "warlock",
+    "type": "special_access",
+    "feature_name": "Invocação Livro dos Segredos Antigos",
+    "minimum_level": 3,
+    "source_id": "phb-2014",
+    "note": "Apenas magias com a propriedade Ritual; devem ser copiadas para o Livro das Sombras conforme as regras da invocação."
+  },
+  {
+    "spell_id": "animate-dead",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher magia de qualquer lista de classe cujo círculo consiga conjurar; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "animate-dead",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "feature_name": "Segredos Mágicos Adicionais — Colégio do Conhecimento",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "O Colégio do Conhecimento recebe duas escolhas adicionais no 6º nível."
+  },
+  {
+    "spell_id": "aura-of-vitality",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher magia de qualquer lista de classe cujo círculo consiga conjurar; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "aura-of-vitality",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "feature_name": "Segredos Mágicos Adicionais — Colégio do Conhecimento",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "O Colégio do Conhecimento recebe duas escolhas adicionais no 6º nível."
+  },
+  {
+    "spell_id": "beacon-of-hope",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher magia de qualquer lista de classe cujo círculo consiga conjurar; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "beacon-of-hope",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "feature_name": "Segredos Mágicos Adicionais — Colégio do Conhecimento",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "O Colégio do Conhecimento recebe duas escolhas adicionais no 6º nível."
+  },
+  {
+    "spell_id": "bestow-curse",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher magia de qualquer lista de classe cujo círculo consiga conjurar; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "bestow-curse",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "feature_name": "Segredos Mágicos Adicionais — Colégio do Conhecimento",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "O Colégio do Conhecimento recebe duas escolhas adicionais no 6º nível."
+  },
+  {
+    "spell_id": "blinding-smite",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher magia de qualquer lista de classe cujo círculo consiga conjurar; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "blinding-smite",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "feature_name": "Segredos Mágicos Adicionais — Colégio do Conhecimento",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "O Colégio do Conhecimento recebe duas escolhas adicionais no 6º nível."
+  },
+  {
+    "spell_id": "blink",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher magia de qualquer lista de classe cujo círculo consiga conjurar; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "blink",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "feature_name": "Segredos Mágicos Adicionais — Colégio do Conhecimento",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "O Colégio do Conhecimento recebe duas escolhas adicionais no 6º nível."
+  },
+  {
+    "spell_id": "call-lightning",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher magia de qualquer lista de classe cujo círculo consiga conjurar; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "call-lightning",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "feature_name": "Segredos Mágicos Adicionais — Colégio do Conhecimento",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "O Colégio do Conhecimento recebe duas escolhas adicionais no 6º nível."
+  },
+  {
+    "spell_id": "clairvoyance",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher magia de qualquer lista de classe cujo círculo consiga conjurar; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "clairvoyance",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "feature_name": "Segredos Mágicos Adicionais — Colégio do Conhecimento",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "O Colégio do Conhecimento recebe duas escolhas adicionais no 6º nível."
+  },
+  {
+    "spell_id": "conjure-animals",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher magia de qualquer lista de classe cujo círculo consiga conjurar; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "conjure-animals",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "feature_name": "Segredos Mágicos Adicionais — Colégio do Conhecimento",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "O Colégio do Conhecimento recebe duas escolhas adicionais no 6º nível."
+  },
+  {
+    "spell_id": "conjure-barrage",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher magia de qualquer lista de classe cujo círculo consiga conjurar; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "conjure-barrage",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "feature_name": "Segredos Mágicos Adicionais — Colégio do Conhecimento",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "O Colégio do Conhecimento recebe duas escolhas adicionais no 6º nível."
+  },
+  {
+    "spell_id": "counterspell",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher magia de qualquer lista de classe cujo círculo consiga conjurar; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "counterspell",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "feature_name": "Segredos Mágicos Adicionais — Colégio do Conhecimento",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "O Colégio do Conhecimento recebe duas escolhas adicionais no 6º nível."
+  },
+  {
+    "spell_id": "create-food-and-water",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher magia de qualquer lista de classe cujo círculo consiga conjurar; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "create-food-and-water",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "feature_name": "Segredos Mágicos Adicionais — Colégio do Conhecimento",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "O Colégio do Conhecimento recebe duas escolhas adicionais no 6º nível."
+  },
+  {
+    "spell_id": "crusader-s-mantle",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher magia de qualquer lista de classe cujo círculo consiga conjurar; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "crusader-s-mantle",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "feature_name": "Segredos Mágicos Adicionais — Colégio do Conhecimento",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "O Colégio do Conhecimento recebe duas escolhas adicionais no 6º nível."
+  },
+  {
+    "spell_id": "daylight",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher magia de qualquer lista de classe cujo círculo consiga conjurar; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "daylight",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "feature_name": "Segredos Mágicos Adicionais — Colégio do Conhecimento",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "O Colégio do Conhecimento recebe duas escolhas adicionais no 6º nível."
+  },
+  {
+    "spell_id": "dispel-magic",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher magia de qualquer lista de classe cujo círculo consiga conjurar; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "dispel-magic",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "feature_name": "Segredos Mágicos Adicionais — Colégio do Conhecimento",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "O Colégio do Conhecimento recebe duas escolhas adicionais no 6º nível."
+  },
+  {
+    "spell_id": "elemental-weapon",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher magia de qualquer lista de classe cujo círculo consiga conjurar; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "elemental-weapon",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "feature_name": "Segredos Mágicos Adicionais — Colégio do Conhecimento",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "O Colégio do Conhecimento recebe duas escolhas adicionais no 6º nível."
+  },
+  {
+    "spell_id": "fear",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher magia de qualquer lista de classe cujo círculo consiga conjurar; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "fear",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "feature_name": "Segredos Mágicos Adicionais — Colégio do Conhecimento",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "O Colégio do Conhecimento recebe duas escolhas adicionais no 6º nível."
+  },
+  {
+    "spell_id": "feign-death",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher magia de qualquer lista de classe cujo círculo consiga conjurar; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "feign-death",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "feature_name": "Segredos Mágicos Adicionais — Colégio do Conhecimento",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "O Colégio do Conhecimento recebe duas escolhas adicionais no 6º nível."
+  },
+  {
+    "spell_id": "fireball",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher magia de qualquer lista de classe cujo círculo consiga conjurar; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "fireball",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "feature_name": "Segredos Mágicos Adicionais — Colégio do Conhecimento",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "O Colégio do Conhecimento recebe duas escolhas adicionais no 6º nível."
+  },
+  {
+    "spell_id": "fly",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher magia de qualquer lista de classe cujo círculo consiga conjurar; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "fly",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "feature_name": "Segredos Mágicos Adicionais — Colégio do Conhecimento",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "O Colégio do Conhecimento recebe duas escolhas adicionais no 6º nível."
+  },
+  {
+    "spell_id": "gaseous-form",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher magia de qualquer lista de classe cujo círculo consiga conjurar; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "gaseous-form",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "feature_name": "Segredos Mágicos Adicionais — Colégio do Conhecimento",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "O Colégio do Conhecimento recebe duas escolhas adicionais no 6º nível."
+  },
+  {
+    "spell_id": "glyph-of-warding",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher magia de qualquer lista de classe cujo círculo consiga conjurar; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "glyph-of-warding",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "feature_name": "Segredos Mágicos Adicionais — Colégio do Conhecimento",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "O Colégio do Conhecimento recebe duas escolhas adicionais no 6º nível."
+  },
+  {
+    "spell_id": "haste",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher magia de qualquer lista de classe cujo círculo consiga conjurar; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "haste",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "feature_name": "Segredos Mágicos Adicionais — Colégio do Conhecimento",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "O Colégio do Conhecimento recebe duas escolhas adicionais no 6º nível."
+  },
+  {
+    "spell_id": "hunger-of-hadar",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher magia de qualquer lista de classe cujo círculo consiga conjurar; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "hunger-of-hadar",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "feature_name": "Segredos Mágicos Adicionais — Colégio do Conhecimento",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "O Colégio do Conhecimento recebe duas escolhas adicionais no 6º nível."
+  },
+  {
+    "spell_id": "hypnotic-pattern",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher magia de qualquer lista de classe cujo círculo consiga conjurar; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "hypnotic-pattern",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "feature_name": "Segredos Mágicos Adicionais — Colégio do Conhecimento",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "O Colégio do Conhecimento recebe duas escolhas adicionais no 6º nível."
+  },
+  {
+    "spell_id": "leomund-s-tiny-hut",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher magia de qualquer lista de classe cujo círculo consiga conjurar; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "leomund-s-tiny-hut",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "feature_name": "Segredos Mágicos Adicionais — Colégio do Conhecimento",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "O Colégio do Conhecimento recebe duas escolhas adicionais no 6º nível."
+  },
+  {
+    "spell_id": "lightning-arrow",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher magia de qualquer lista de classe cujo círculo consiga conjurar; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "lightning-arrow",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "feature_name": "Segredos Mágicos Adicionais — Colégio do Conhecimento",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "O Colégio do Conhecimento recebe duas escolhas adicionais no 6º nível."
+  },
+  {
+    "spell_id": "lightning-bolt",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher magia de qualquer lista de classe cujo círculo consiga conjurar; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "lightning-bolt",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "feature_name": "Segredos Mágicos Adicionais — Colégio do Conhecimento",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "O Colégio do Conhecimento recebe duas escolhas adicionais no 6º nível."
+  },
+  {
+    "spell_id": "magic-circle",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher magia de qualquer lista de classe cujo círculo consiga conjurar; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "magic-circle",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "feature_name": "Segredos Mágicos Adicionais — Colégio do Conhecimento",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "O Colégio do Conhecimento recebe duas escolhas adicionais no 6º nível."
+  },
+  {
+    "spell_id": "major-image",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher magia de qualquer lista de classe cujo círculo consiga conjurar; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "major-image",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "feature_name": "Segredos Mágicos Adicionais — Colégio do Conhecimento",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "O Colégio do Conhecimento recebe duas escolhas adicionais no 6º nível."
+  },
+  {
+    "spell_id": "mass-healing-word",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher magia de qualquer lista de classe cujo círculo consiga conjurar; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "mass-healing-word",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "feature_name": "Segredos Mágicos Adicionais — Colégio do Conhecimento",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "O Colégio do Conhecimento recebe duas escolhas adicionais no 6º nível."
+  },
+  {
+    "spell_id": "meld-into-stone",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher magia de qualquer lista de classe cujo círculo consiga conjurar; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "meld-into-stone",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "feature_name": "Segredos Mágicos Adicionais — Colégio do Conhecimento",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "O Colégio do Conhecimento recebe duas escolhas adicionais no 6º nível."
+  },
+  {
+    "spell_id": "nondetection",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher magia de qualquer lista de classe cujo círculo consiga conjurar; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "nondetection",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "feature_name": "Segredos Mágicos Adicionais — Colégio do Conhecimento",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "O Colégio do Conhecimento recebe duas escolhas adicionais no 6º nível."
+  },
+  {
+    "spell_id": "phantom-steed",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher magia de qualquer lista de classe cujo círculo consiga conjurar; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "phantom-steed",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "feature_name": "Segredos Mágicos Adicionais — Colégio do Conhecimento",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "O Colégio do Conhecimento recebe duas escolhas adicionais no 6º nível."
+  },
+  {
+    "spell_id": "plant-growth",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher magia de qualquer lista de classe cujo círculo consiga conjurar; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "plant-growth",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "feature_name": "Segredos Mágicos Adicionais — Colégio do Conhecimento",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "O Colégio do Conhecimento recebe duas escolhas adicionais no 6º nível."
+  },
+  {
+    "spell_id": "protection-from-energy",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher magia de qualquer lista de classe cujo círculo consiga conjurar; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "protection-from-energy",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "feature_name": "Segredos Mágicos Adicionais — Colégio do Conhecimento",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "O Colégio do Conhecimento recebe duas escolhas adicionais no 6º nível."
+  },
+  {
+    "spell_id": "remove-curse",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher magia de qualquer lista de classe cujo círculo consiga conjurar; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "remove-curse",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "feature_name": "Segredos Mágicos Adicionais — Colégio do Conhecimento",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "O Colégio do Conhecimento recebe duas escolhas adicionais no 6º nível."
+  },
+  {
+    "spell_id": "revivify",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher magia de qualquer lista de classe cujo círculo consiga conjurar; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "revivify",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "feature_name": "Segredos Mágicos Adicionais — Colégio do Conhecimento",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "O Colégio do Conhecimento recebe duas escolhas adicionais no 6º nível."
+  },
+  {
+    "spell_id": "sending",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher magia de qualquer lista de classe cujo círculo consiga conjurar; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "sending",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "feature_name": "Segredos Mágicos Adicionais — Colégio do Conhecimento",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "O Colégio do Conhecimento recebe duas escolhas adicionais no 6º nível."
+  },
+  {
+    "spell_id": "sleet-storm",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher magia de qualquer lista de classe cujo círculo consiga conjurar; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "sleet-storm",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "feature_name": "Segredos Mágicos Adicionais — Colégio do Conhecimento",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "O Colégio do Conhecimento recebe duas escolhas adicionais no 6º nível."
+  },
+  {
+    "spell_id": "slow",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher magia de qualquer lista de classe cujo círculo consiga conjurar; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "slow",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "feature_name": "Segredos Mágicos Adicionais — Colégio do Conhecimento",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "O Colégio do Conhecimento recebe duas escolhas adicionais no 6º nível."
+  },
+  {
+    "spell_id": "speak-with-dead",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher magia de qualquer lista de classe cujo círculo consiga conjurar; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "speak-with-dead",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "feature_name": "Segredos Mágicos Adicionais — Colégio do Conhecimento",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "O Colégio do Conhecimento recebe duas escolhas adicionais no 6º nível."
+  },
+  {
+    "spell_id": "speak-with-plants",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher magia de qualquer lista de classe cujo círculo consiga conjurar; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "speak-with-plants",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "feature_name": "Segredos Mágicos Adicionais — Colégio do Conhecimento",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "O Colégio do Conhecimento recebe duas escolhas adicionais no 6º nível."
+  },
+  {
+    "spell_id": "spirit-guardians",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher magia de qualquer lista de classe cujo círculo consiga conjurar; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "spirit-guardians",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "feature_name": "Segredos Mágicos Adicionais — Colégio do Conhecimento",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "O Colégio do Conhecimento recebe duas escolhas adicionais no 6º nível."
+  },
+  {
+    "spell_id": "stinking-cloud",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher magia de qualquer lista de classe cujo círculo consiga conjurar; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "stinking-cloud",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "feature_name": "Segredos Mágicos Adicionais — Colégio do Conhecimento",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "O Colégio do Conhecimento recebe duas escolhas adicionais no 6º nível."
+  },
+  {
+    "spell_id": "tongues",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher magia de qualquer lista de classe cujo círculo consiga conjurar; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "tongues",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "feature_name": "Segredos Mágicos Adicionais — Colégio do Conhecimento",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "O Colégio do Conhecimento recebe duas escolhas adicionais no 6º nível."
+  },
+  {
+    "spell_id": "vampiric-touch",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher magia de qualquer lista de classe cujo círculo consiga conjurar; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "vampiric-touch",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "feature_name": "Segredos Mágicos Adicionais — Colégio do Conhecimento",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "O Colégio do Conhecimento recebe duas escolhas adicionais no 6º nível."
+  },
+  {
+    "spell_id": "water-breathing",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher magia de qualquer lista de classe cujo círculo consiga conjurar; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "water-breathing",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "feature_name": "Segredos Mágicos Adicionais — Colégio do Conhecimento",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "O Colégio do Conhecimento recebe duas escolhas adicionais no 6º nível."
+  },
+  {
+    "spell_id": "water-walk",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher magia de qualquer lista de classe cujo círculo consiga conjurar; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "water-walk",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "feature_name": "Segredos Mágicos Adicionais — Colégio do Conhecimento",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "O Colégio do Conhecimento recebe duas escolhas adicionais no 6º nível."
+  },
+  {
+    "spell_id": "wind-wall",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher magia de qualquer lista de classe cujo círculo consiga conjurar; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "wind-wall",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "feature_name": "Segredos Mágicos Adicionais — Colégio do Conhecimento",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "O Colégio do Conhecimento recebe duas escolhas adicionais no 6º nível."
+  },
+  {
+    "spell_id": "catnap",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher magia de qualquer lista de classe cujo círculo consiga conjurar; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "catnap",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "feature_name": "Segredos Mágicos Adicionais — Colégio do Conhecimento",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "O Colégio do Conhecimento recebe duas escolhas adicionais no 6º nível."
+  },
+  {
+    "spell_id": "enemies-abound",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher magia de qualquer lista de classe cujo círculo consiga conjurar; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "enemies-abound",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "feature_name": "Segredos Mágicos Adicionais — Colégio do Conhecimento",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "O Colégio do Conhecimento recebe duas escolhas adicionais no 6º nível."
+  },
+  {
+    "spell_id": "erupting-earth",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher magia de qualquer lista de classe cujo círculo consiga conjurar; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "erupting-earth",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "feature_name": "Segredos Mágicos Adicionais — Colégio do Conhecimento",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "O Colégio do Conhecimento recebe duas escolhas adicionais no 6º nível."
+  },
+  {
+    "spell_id": "flame-arrows",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher magia de qualquer lista de classe cujo círculo consiga conjurar; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "flame-arrows",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "feature_name": "Segredos Mágicos Adicionais — Colégio do Conhecimento",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "O Colégio do Conhecimento recebe duas escolhas adicionais no 6º nível."
+  },
+  {
+    "spell_id": "life-transference",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher magia de qualquer lista de classe cujo círculo consiga conjurar; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "life-transference",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "feature_name": "Segredos Mágicos Adicionais — Colégio do Conhecimento",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "O Colégio do Conhecimento recebe duas escolhas adicionais no 6º nível."
+  },
+  {
+    "spell_id": "melf-s-minute-meteors",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher magia de qualquer lista de classe cujo círculo consiga conjurar; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "melf-s-minute-meteors",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "feature_name": "Segredos Mágicos Adicionais — Colégio do Conhecimento",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "O Colégio do Conhecimento recebe duas escolhas adicionais no 6º nível."
+  },
+  {
+    "spell_id": "summon-lesser-demons",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher magia de qualquer lista de classe cujo círculo consiga conjurar; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "summon-lesser-demons",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "feature_name": "Segredos Mágicos Adicionais — Colégio do Conhecimento",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "O Colégio do Conhecimento recebe duas escolhas adicionais no 6º nível."
+  },
+  {
+    "spell_id": "thunder-step",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher magia de qualquer lista de classe cujo círculo consiga conjurar; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "thunder-step",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "feature_name": "Segredos Mágicos Adicionais — Colégio do Conhecimento",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "O Colégio do Conhecimento recebe duas escolhas adicionais no 6º nível."
+  },
+  {
+    "spell_id": "tidal-wave",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher magia de qualquer lista de classe cujo círculo consiga conjurar; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "tidal-wave",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "feature_name": "Segredos Mágicos Adicionais — Colégio do Conhecimento",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "O Colégio do Conhecimento recebe duas escolhas adicionais no 6º nível."
+  },
+  {
+    "spell_id": "tiny-servant",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher magia de qualquer lista de classe cujo círculo consiga conjurar; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "tiny-servant",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "feature_name": "Segredos Mágicos Adicionais — Colégio do Conhecimento",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "O Colégio do Conhecimento recebe duas escolhas adicionais no 6º nível."
+  },
+  {
+    "spell_id": "wall-of-sand",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher magia de qualquer lista de classe cujo círculo consiga conjurar; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "wall-of-sand",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "feature_name": "Segredos Mágicos Adicionais — Colégio do Conhecimento",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "O Colégio do Conhecimento recebe duas escolhas adicionais no 6º nível."
+  },
+  {
+    "spell_id": "wall-of-water",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher magia de qualquer lista de classe cujo círculo consiga conjurar; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "wall-of-water",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "feature_name": "Segredos Mágicos Adicionais — Colégio do Conhecimento",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "O Colégio do Conhecimento recebe duas escolhas adicionais no 6º nível."
+  },
+  {
+    "spell_id": "intellect-fortress",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher magia de qualquer lista de classe cujo círculo consiga conjurar; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "intellect-fortress",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "feature_name": "Segredos Mágicos Adicionais — Colégio do Conhecimento",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "O Colégio do Conhecimento recebe duas escolhas adicionais no 6º nível."
+  },
+  {
+    "spell_id": "spirit-shroud",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher magia de qualquer lista de classe cujo círculo consiga conjurar; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "spirit-shroud",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "feature_name": "Segredos Mágicos Adicionais — Colégio do Conhecimento",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "O Colégio do Conhecimento recebe duas escolhas adicionais no 6º nível."
+  },
+  {
+    "spell_id": "summon-fey",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher magia de qualquer lista de classe cujo círculo consiga conjurar; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "summon-fey",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "feature_name": "Segredos Mágicos Adicionais — Colégio do Conhecimento",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "O Colégio do Conhecimento recebe duas escolhas adicionais no 6º nível."
+  },
+  {
+    "spell_id": "summon-shadowspawn",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher magia de qualquer lista de classe cujo círculo consiga conjurar; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "summon-shadowspawn",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "feature_name": "Segredos Mágicos Adicionais — Colégio do Conhecimento",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "O Colégio do Conhecimento recebe duas escolhas adicionais no 6º nível."
+  },
+  {
+    "spell_id": "summon-undead",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher magia de qualquer lista de classe cujo círculo consiga conjurar; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "summon-undead",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "feature_name": "Segredos Mágicos Adicionais — Colégio do Conhecimento",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "O Colégio do Conhecimento recebe duas escolhas adicionais no 6º nível."
+  },
+  {
+    "spell_id": "fast-friends",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher magia de qualquer lista de classe cujo círculo consiga conjurar; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "fast-friends",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "feature_name": "Segredos Mágicos Adicionais — Colégio do Conhecimento",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "O Colégio do Conhecimento recebe duas escolhas adicionais no 6º nível."
+  },
+  {
+    "spell_id": "incite-greed",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher magia de qualquer lista de classe cujo círculo consiga conjurar; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "incite-greed",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "feature_name": "Segredos Mágicos Adicionais — Colégio do Conhecimento",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "O Colégio do Conhecimento recebe duas escolhas adicionais no 6º nível."
+  },
+  {
+    "spell_id": "motivational-speech",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher magia de qualquer lista de classe cujo círculo consiga conjurar; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "motivational-speech",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "feature_name": "Segredos Mágicos Adicionais — Colégio do Conhecimento",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "O Colégio do Conhecimento recebe duas escolhas adicionais no 6º nível."
+  },
+  {
+    "spell_id": "linked-glyphs",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher magia de qualquer lista de classe cujo círculo consiga conjurar; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "linked-glyphs",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "feature_name": "Segredos Mágicos Adicionais — Colégio do Conhecimento",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "O Colégio do Conhecimento recebe duas escolhas adicionais no 6º nível."
+  },
+  {
+    "spell_id": "antagonize",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher magia de qualquer lista de classe cujo círculo consiga conjurar; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "antagonize",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "feature_name": "Segredos Mágicos Adicionais — Colégio do Conhecimento",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "O Colégio do Conhecimento recebe duas escolhas adicionais no 6º nível."
+  },
+  {
+    "spell_id": "ashardalon-s-stride",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher magia de qualquer lista de classe cujo círculo consiga conjurar; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "ashardalon-s-stride",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "feature_name": "Segredos Mágicos Adicionais — Colégio do Conhecimento",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "O Colégio do Conhecimento recebe duas escolhas adicionais no 6º nível."
+  },
+  {
+    "spell_id": "galder-s-tower",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher magia de qualquer lista de classe cujo círculo consiga conjurar; ela passa a contar como magia de Bardo."
+  },
+  {
+    "spell_id": "galder-s-tower",
+    "class_id": "bard",
+    "type": "special_access",
+    "subclass_id": "lore",
+    "feature_name": "Segredos Mágicos Adicionais — Colégio do Conhecimento",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "O Colégio do Conhecimento recebe duas escolhas adicionais no 6º nível."
+  },
+  {
+    "spell_id": "animate-dead",
+    "class_id": "fighter",
+    "type": "special_access",
+    "subclass_id": "eldritch-knight",
+    "feature_name": "Magias do Cavaleiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Abjuração ou Evocação; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "animate-dead",
+    "class_id": "rogue",
+    "type": "special_access",
+    "subclass_id": "arcane-trickster",
+    "feature_name": "Magias do Trapaceiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Ilusão ou Encantamento; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "bestow-curse",
+    "class_id": "fighter",
+    "type": "special_access",
+    "subclass_id": "eldritch-knight",
+    "feature_name": "Magias do Cavaleiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Abjuração ou Evocação; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "bestow-curse",
+    "class_id": "rogue",
+    "type": "special_access",
+    "subclass_id": "arcane-trickster",
+    "feature_name": "Magias do Trapaceiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Ilusão ou Encantamento; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "blink",
+    "class_id": "fighter",
+    "type": "special_access",
+    "subclass_id": "eldritch-knight",
+    "feature_name": "Magias do Cavaleiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Abjuração ou Evocação; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "blink",
+    "class_id": "rogue",
+    "type": "special_access",
+    "subclass_id": "arcane-trickster",
+    "feature_name": "Magias do Trapaceiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Ilusão ou Encantamento; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "clairvoyance",
+    "class_id": "fighter",
+    "type": "special_access",
+    "subclass_id": "eldritch-knight",
+    "feature_name": "Magias do Cavaleiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Abjuração ou Evocação; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "clairvoyance",
+    "class_id": "rogue",
+    "type": "special_access",
+    "subclass_id": "arcane-trickster",
+    "feature_name": "Magias do Trapaceiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Ilusão ou Encantamento; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "counterspell",
+    "class_id": "fighter",
+    "type": "special_access",
+    "subclass_id": "eldritch-knight",
+    "feature_name": "Magias do Cavaleiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Abjuração ou Evocação; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "counterspell",
+    "class_id": "rogue",
+    "type": "special_access",
+    "subclass_id": "arcane-trickster",
+    "feature_name": "Magias do Trapaceiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Ilusão ou Encantamento; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "dispel-magic",
+    "class_id": "fighter",
+    "type": "special_access",
+    "subclass_id": "eldritch-knight",
+    "feature_name": "Magias do Cavaleiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Abjuração ou Evocação; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "dispel-magic",
+    "class_id": "rogue",
+    "type": "special_access",
+    "subclass_id": "arcane-trickster",
+    "feature_name": "Magias do Trapaceiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Ilusão ou Encantamento; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "fear",
+    "class_id": "fighter",
+    "type": "special_access",
+    "subclass_id": "eldritch-knight",
+    "feature_name": "Magias do Cavaleiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Abjuração ou Evocação; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "fear",
+    "class_id": "rogue",
+    "type": "special_access",
+    "subclass_id": "arcane-trickster",
+    "feature_name": "Magias do Trapaceiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Ilusão ou Encantamento; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "feign-death",
+    "class_id": "fighter",
+    "type": "special_access",
+    "subclass_id": "eldritch-knight",
+    "feature_name": "Magias do Cavaleiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Abjuração ou Evocação; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "feign-death",
+    "class_id": "rogue",
+    "type": "special_access",
+    "subclass_id": "arcane-trickster",
+    "feature_name": "Magias do Trapaceiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Ilusão ou Encantamento; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "fireball",
+    "class_id": "fighter",
+    "type": "special_access",
+    "subclass_id": "eldritch-knight",
+    "feature_name": "Magias do Cavaleiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Abjuração ou Evocação; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "fireball",
+    "class_id": "rogue",
+    "type": "special_access",
+    "subclass_id": "arcane-trickster",
+    "feature_name": "Magias do Trapaceiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Ilusão ou Encantamento; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "fly",
+    "class_id": "fighter",
+    "type": "special_access",
+    "subclass_id": "eldritch-knight",
+    "feature_name": "Magias do Cavaleiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Abjuração ou Evocação; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "fly",
+    "class_id": "rogue",
+    "type": "special_access",
+    "subclass_id": "arcane-trickster",
+    "feature_name": "Magias do Trapaceiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Ilusão ou Encantamento; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "gaseous-form",
+    "class_id": "fighter",
+    "type": "special_access",
+    "subclass_id": "eldritch-knight",
+    "feature_name": "Magias do Cavaleiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Abjuração ou Evocação; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "gaseous-form",
+    "class_id": "rogue",
+    "type": "special_access",
+    "subclass_id": "arcane-trickster",
+    "feature_name": "Magias do Trapaceiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Ilusão ou Encantamento; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "glyph-of-warding",
+    "class_id": "fighter",
+    "type": "special_access",
+    "subclass_id": "eldritch-knight",
+    "feature_name": "Magias do Cavaleiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Abjuração ou Evocação; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "glyph-of-warding",
+    "class_id": "rogue",
+    "type": "special_access",
+    "subclass_id": "arcane-trickster",
+    "feature_name": "Magias do Trapaceiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Ilusão ou Encantamento; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "haste",
+    "class_id": "fighter",
+    "type": "special_access",
+    "subclass_id": "eldritch-knight",
+    "feature_name": "Magias do Cavaleiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Abjuração ou Evocação; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "haste",
+    "class_id": "rogue",
+    "type": "special_access",
+    "subclass_id": "arcane-trickster",
+    "feature_name": "Magias do Trapaceiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Ilusão ou Encantamento; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "hypnotic-pattern",
+    "class_id": "fighter",
+    "type": "special_access",
+    "subclass_id": "eldritch-knight",
+    "feature_name": "Magias do Cavaleiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Abjuração ou Evocação; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "hypnotic-pattern",
+    "class_id": "rogue",
+    "type": "special_access",
+    "subclass_id": "arcane-trickster",
+    "feature_name": "Magias do Trapaceiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Ilusão ou Encantamento; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "leomund-s-tiny-hut",
+    "class_id": "fighter",
+    "type": "special_access",
+    "subclass_id": "eldritch-knight",
+    "feature_name": "Magias do Cavaleiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Abjuração ou Evocação; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "leomund-s-tiny-hut",
+    "class_id": "rogue",
+    "type": "special_access",
+    "subclass_id": "arcane-trickster",
+    "feature_name": "Magias do Trapaceiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Ilusão ou Encantamento; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "lightning-bolt",
+    "class_id": "fighter",
+    "type": "special_access",
+    "subclass_id": "eldritch-knight",
+    "feature_name": "Magias do Cavaleiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Abjuração ou Evocação; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "lightning-bolt",
+    "class_id": "rogue",
+    "type": "special_access",
+    "subclass_id": "arcane-trickster",
+    "feature_name": "Magias do Trapaceiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Ilusão ou Encantamento; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "magic-circle",
+    "class_id": "fighter",
+    "type": "special_access",
+    "subclass_id": "eldritch-knight",
+    "feature_name": "Magias do Cavaleiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Abjuração ou Evocação; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "magic-circle",
+    "class_id": "rogue",
+    "type": "special_access",
+    "subclass_id": "arcane-trickster",
+    "feature_name": "Magias do Trapaceiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Ilusão ou Encantamento; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "major-image",
+    "class_id": "fighter",
+    "type": "special_access",
+    "subclass_id": "eldritch-knight",
+    "feature_name": "Magias do Cavaleiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Abjuração ou Evocação; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "major-image",
+    "class_id": "rogue",
+    "type": "special_access",
+    "subclass_id": "arcane-trickster",
+    "feature_name": "Magias do Trapaceiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Ilusão ou Encantamento; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "nondetection",
+    "class_id": "fighter",
+    "type": "special_access",
+    "subclass_id": "eldritch-knight",
+    "feature_name": "Magias do Cavaleiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Abjuração ou Evocação; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "nondetection",
+    "class_id": "rogue",
+    "type": "special_access",
+    "subclass_id": "arcane-trickster",
+    "feature_name": "Magias do Trapaceiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Ilusão ou Encantamento; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "phantom-steed",
+    "class_id": "fighter",
+    "type": "special_access",
+    "subclass_id": "eldritch-knight",
+    "feature_name": "Magias do Cavaleiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Abjuração ou Evocação; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "phantom-steed",
+    "class_id": "rogue",
+    "type": "special_access",
+    "subclass_id": "arcane-trickster",
+    "feature_name": "Magias do Trapaceiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Ilusão ou Encantamento; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "protection-from-energy",
+    "class_id": "fighter",
+    "type": "special_access",
+    "subclass_id": "eldritch-knight",
+    "feature_name": "Magias do Cavaleiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Abjuração ou Evocação; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "protection-from-energy",
+    "class_id": "rogue",
+    "type": "special_access",
+    "subclass_id": "arcane-trickster",
+    "feature_name": "Magias do Trapaceiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Ilusão ou Encantamento; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "remove-curse",
+    "class_id": "fighter",
+    "type": "special_access",
+    "subclass_id": "eldritch-knight",
+    "feature_name": "Magias do Cavaleiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Abjuração ou Evocação; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "remove-curse",
+    "class_id": "rogue",
+    "type": "special_access",
+    "subclass_id": "arcane-trickster",
+    "feature_name": "Magias do Trapaceiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Ilusão ou Encantamento; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "sending",
+    "class_id": "fighter",
+    "type": "special_access",
+    "subclass_id": "eldritch-knight",
+    "feature_name": "Magias do Cavaleiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Abjuração ou Evocação; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "sending",
+    "class_id": "rogue",
+    "type": "special_access",
+    "subclass_id": "arcane-trickster",
+    "feature_name": "Magias do Trapaceiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Ilusão ou Encantamento; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "sleet-storm",
+    "class_id": "fighter",
+    "type": "special_access",
+    "subclass_id": "eldritch-knight",
+    "feature_name": "Magias do Cavaleiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Abjuração ou Evocação; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "sleet-storm",
+    "class_id": "rogue",
+    "type": "special_access",
+    "subclass_id": "arcane-trickster",
+    "feature_name": "Magias do Trapaceiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Ilusão ou Encantamento; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "slow",
+    "class_id": "fighter",
+    "type": "special_access",
+    "subclass_id": "eldritch-knight",
+    "feature_name": "Magias do Cavaleiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Abjuração ou Evocação; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "slow",
+    "class_id": "rogue",
+    "type": "special_access",
+    "subclass_id": "arcane-trickster",
+    "feature_name": "Magias do Trapaceiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Ilusão ou Encantamento; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "stinking-cloud",
+    "class_id": "fighter",
+    "type": "special_access",
+    "subclass_id": "eldritch-knight",
+    "feature_name": "Magias do Cavaleiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Abjuração ou Evocação; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "stinking-cloud",
+    "class_id": "rogue",
+    "type": "special_access",
+    "subclass_id": "arcane-trickster",
+    "feature_name": "Magias do Trapaceiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Ilusão ou Encantamento; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "tongues",
+    "class_id": "fighter",
+    "type": "special_access",
+    "subclass_id": "eldritch-knight",
+    "feature_name": "Magias do Cavaleiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Abjuração ou Evocação; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "tongues",
+    "class_id": "rogue",
+    "type": "special_access",
+    "subclass_id": "arcane-trickster",
+    "feature_name": "Magias do Trapaceiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Ilusão ou Encantamento; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "vampiric-touch",
+    "class_id": "fighter",
+    "type": "special_access",
+    "subclass_id": "eldritch-knight",
+    "feature_name": "Magias do Cavaleiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Abjuração ou Evocação; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "vampiric-touch",
+    "class_id": "rogue",
+    "type": "special_access",
+    "subclass_id": "arcane-trickster",
+    "feature_name": "Magias do Trapaceiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Ilusão ou Encantamento; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "water-breathing",
+    "class_id": "fighter",
+    "type": "special_access",
+    "subclass_id": "eldritch-knight",
+    "feature_name": "Magias do Cavaleiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Abjuração ou Evocação; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "water-breathing",
+    "class_id": "rogue",
+    "type": "special_access",
+    "subclass_id": "arcane-trickster",
+    "feature_name": "Magias do Trapaceiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Ilusão ou Encantamento; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "catnap",
+    "class_id": "fighter",
+    "type": "special_access",
+    "subclass_id": "eldritch-knight",
+    "feature_name": "Magias do Cavaleiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Abjuração ou Evocação; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "catnap",
+    "class_id": "rogue",
+    "type": "special_access",
+    "subclass_id": "arcane-trickster",
+    "feature_name": "Magias do Trapaceiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Ilusão ou Encantamento; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "enemies-abound",
+    "class_id": "fighter",
+    "type": "special_access",
+    "subclass_id": "eldritch-knight",
+    "feature_name": "Magias do Cavaleiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Abjuração ou Evocação; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "enemies-abound",
+    "class_id": "rogue",
+    "type": "special_access",
+    "subclass_id": "arcane-trickster",
+    "feature_name": "Magias do Trapaceiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Ilusão ou Encantamento; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "erupting-earth",
+    "class_id": "fighter",
+    "type": "special_access",
+    "subclass_id": "eldritch-knight",
+    "feature_name": "Magias do Cavaleiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Abjuração ou Evocação; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "erupting-earth",
+    "class_id": "rogue",
+    "type": "special_access",
+    "subclass_id": "arcane-trickster",
+    "feature_name": "Magias do Trapaceiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Ilusão ou Encantamento; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "flame-arrows",
+    "class_id": "fighter",
+    "type": "special_access",
+    "subclass_id": "eldritch-knight",
+    "feature_name": "Magias do Cavaleiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Abjuração ou Evocação; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "flame-arrows",
+    "class_id": "rogue",
+    "type": "special_access",
+    "subclass_id": "arcane-trickster",
+    "feature_name": "Magias do Trapaceiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Ilusão ou Encantamento; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "life-transference",
+    "class_id": "fighter",
+    "type": "special_access",
+    "subclass_id": "eldritch-knight",
+    "feature_name": "Magias do Cavaleiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Abjuração ou Evocação; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "life-transference",
+    "class_id": "rogue",
+    "type": "special_access",
+    "subclass_id": "arcane-trickster",
+    "feature_name": "Magias do Trapaceiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Ilusão ou Encantamento; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "melf-s-minute-meteors",
+    "class_id": "fighter",
+    "type": "special_access",
+    "subclass_id": "eldritch-knight",
+    "feature_name": "Magias do Cavaleiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Abjuração ou Evocação; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "melf-s-minute-meteors",
+    "class_id": "rogue",
+    "type": "special_access",
+    "subclass_id": "arcane-trickster",
+    "feature_name": "Magias do Trapaceiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Ilusão ou Encantamento; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "summon-lesser-demons",
+    "class_id": "fighter",
+    "type": "special_access",
+    "subclass_id": "eldritch-knight",
+    "feature_name": "Magias do Cavaleiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Abjuração ou Evocação; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "summon-lesser-demons",
+    "class_id": "rogue",
+    "type": "special_access",
+    "subclass_id": "arcane-trickster",
+    "feature_name": "Magias do Trapaceiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Ilusão ou Encantamento; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "thunder-step",
+    "class_id": "fighter",
+    "type": "special_access",
+    "subclass_id": "eldritch-knight",
+    "feature_name": "Magias do Cavaleiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Abjuração ou Evocação; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "thunder-step",
+    "class_id": "rogue",
+    "type": "special_access",
+    "subclass_id": "arcane-trickster",
+    "feature_name": "Magias do Trapaceiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Ilusão ou Encantamento; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "tidal-wave",
+    "class_id": "fighter",
+    "type": "special_access",
+    "subclass_id": "eldritch-knight",
+    "feature_name": "Magias do Cavaleiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Abjuração ou Evocação; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "tidal-wave",
+    "class_id": "rogue",
+    "type": "special_access",
+    "subclass_id": "arcane-trickster",
+    "feature_name": "Magias do Trapaceiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Ilusão ou Encantamento; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "tiny-servant",
+    "class_id": "fighter",
+    "type": "special_access",
+    "subclass_id": "eldritch-knight",
+    "feature_name": "Magias do Cavaleiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Abjuração ou Evocação; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "tiny-servant",
+    "class_id": "rogue",
+    "type": "special_access",
+    "subclass_id": "arcane-trickster",
+    "feature_name": "Magias do Trapaceiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Ilusão ou Encantamento; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "wall-of-sand",
+    "class_id": "fighter",
+    "type": "special_access",
+    "subclass_id": "eldritch-knight",
+    "feature_name": "Magias do Cavaleiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Abjuração ou Evocação; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "wall-of-sand",
+    "class_id": "rogue",
+    "type": "special_access",
+    "subclass_id": "arcane-trickster",
+    "feature_name": "Magias do Trapaceiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Ilusão ou Encantamento; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "wall-of-water",
+    "class_id": "fighter",
+    "type": "special_access",
+    "subclass_id": "eldritch-knight",
+    "feature_name": "Magias do Cavaleiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Abjuração ou Evocação; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "wall-of-water",
+    "class_id": "rogue",
+    "type": "special_access",
+    "subclass_id": "arcane-trickster",
+    "feature_name": "Magias do Trapaceiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Ilusão ou Encantamento; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "intellect-fortress",
+    "class_id": "fighter",
+    "type": "special_access",
+    "subclass_id": "eldritch-knight",
+    "feature_name": "Magias do Cavaleiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Abjuração ou Evocação; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "intellect-fortress",
+    "class_id": "rogue",
+    "type": "special_access",
+    "subclass_id": "arcane-trickster",
+    "feature_name": "Magias do Trapaceiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Ilusão ou Encantamento; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "spirit-shroud",
+    "class_id": "fighter",
+    "type": "special_access",
+    "subclass_id": "eldritch-knight",
+    "feature_name": "Magias do Cavaleiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Abjuração ou Evocação; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "spirit-shroud",
+    "class_id": "rogue",
+    "type": "special_access",
+    "subclass_id": "arcane-trickster",
+    "feature_name": "Magias do Trapaceiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Ilusão ou Encantamento; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "summon-fey",
+    "class_id": "fighter",
+    "type": "special_access",
+    "subclass_id": "eldritch-knight",
+    "feature_name": "Magias do Cavaleiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Abjuração ou Evocação; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "summon-fey",
+    "class_id": "rogue",
+    "type": "special_access",
+    "subclass_id": "arcane-trickster",
+    "feature_name": "Magias do Trapaceiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Ilusão ou Encantamento; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "summon-shadowspawn",
+    "class_id": "fighter",
+    "type": "special_access",
+    "subclass_id": "eldritch-knight",
+    "feature_name": "Magias do Cavaleiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Abjuração ou Evocação; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "summon-shadowspawn",
+    "class_id": "rogue",
+    "type": "special_access",
+    "subclass_id": "arcane-trickster",
+    "feature_name": "Magias do Trapaceiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Ilusão ou Encantamento; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "summon-undead",
+    "class_id": "fighter",
+    "type": "special_access",
+    "subclass_id": "eldritch-knight",
+    "feature_name": "Magias do Cavaleiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Abjuração ou Evocação; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "summon-undead",
+    "class_id": "rogue",
+    "type": "special_access",
+    "subclass_id": "arcane-trickster",
+    "feature_name": "Magias do Trapaceiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Ilusão ou Encantamento; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "fast-friends",
+    "class_id": "fighter",
+    "type": "special_access",
+    "subclass_id": "eldritch-knight",
+    "feature_name": "Magias do Cavaleiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Abjuração ou Evocação; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "fast-friends",
+    "class_id": "rogue",
+    "type": "special_access",
+    "subclass_id": "arcane-trickster",
+    "feature_name": "Magias do Trapaceiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Ilusão ou Encantamento; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "incite-greed",
+    "class_id": "fighter",
+    "type": "special_access",
+    "subclass_id": "eldritch-knight",
+    "feature_name": "Magias do Cavaleiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Abjuração ou Evocação; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "incite-greed",
+    "class_id": "rogue",
+    "type": "special_access",
+    "subclass_id": "arcane-trickster",
+    "feature_name": "Magias do Trapaceiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Ilusão ou Encantamento; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "linked-glyphs",
+    "class_id": "fighter",
+    "type": "special_access",
+    "subclass_id": "eldritch-knight",
+    "feature_name": "Magias do Cavaleiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Abjuração ou Evocação; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "linked-glyphs",
+    "class_id": "rogue",
+    "type": "special_access",
+    "subclass_id": "arcane-trickster",
+    "feature_name": "Magias do Trapaceiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Ilusão ou Encantamento; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "antagonize",
+    "class_id": "fighter",
+    "type": "special_access",
+    "subclass_id": "eldritch-knight",
+    "feature_name": "Magias do Cavaleiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Abjuração ou Evocação; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "antagonize",
+    "class_id": "rogue",
+    "type": "special_access",
+    "subclass_id": "arcane-trickster",
+    "feature_name": "Magias do Trapaceiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Ilusão ou Encantamento; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "ashardalon-s-stride",
+    "class_id": "fighter",
+    "type": "special_access",
+    "subclass_id": "eldritch-knight",
+    "feature_name": "Magias do Cavaleiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Abjuração ou Evocação; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "ashardalon-s-stride",
+    "class_id": "rogue",
+    "type": "special_access",
+    "subclass_id": "arcane-trickster",
+    "feature_name": "Magias do Trapaceiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Ilusão ou Encantamento; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "galder-s-tower",
+    "class_id": "fighter",
+    "type": "special_access",
+    "subclass_id": "eldritch-knight",
+    "feature_name": "Magias do Cavaleiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Abjuração ou Evocação; escolhas livres seguem os níveis da subclasse."
+  },
+  {
+    "spell_id": "galder-s-tower",
+    "class_id": "rogue",
+    "type": "special_access",
+    "subclass_id": "arcane-trickster",
+    "feature_name": "Magias do Trapaceiro Arcano",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Ilusão ou Encantamento; escolhas livres seguem os níveis da subclasse."
   }
 ]
