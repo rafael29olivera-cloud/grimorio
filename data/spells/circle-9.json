@@ -1,1 +1,827 @@
-[]
+[
+  {
+    "id": "astral-projection",
+    "name": "Projeção Astral",
+    "original_name": "Astral Projection",
+    "level": 9,
+    "school": "Necromancia",
+    "casting_time": "1 hora",
+    "range": "3 m",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "material_components": "uma jacinta de pelo menos 1.000 PO e uma barra de prata ricamente entalhada de pelo menos 100 PO para cada criatura afetada; todos os componentes são consumidos",
+    "duration": "Especial",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Você e até oito criaturas voluntárias projetam seus corpos astrais para o Plano Astral, deixando os corpos físicos em animação suspensa.",
+    "description": "Você e até oito criaturas voluntárias a até 3 m projetam seus corpos astrais no Plano Astral. Os corpos físicos ficam inconscientes, em animação suspensa, sem necessidade de alimento ou ar e sem envelhecer. Cada forma astral reproduz as estatísticas e posses da criatura e permanece ligada ao corpo por um cordão prateado. Se o cordão for cortado por um efeito que expressamente possa fazê-lo, a criatura morre. No Plano Astral, a forma pode viajar e atravessar portais para outros planos; ao entrar em outro plano, corpo e posses são transportados pelo cordão e a criatura retorna ao corpo. Você pode encerrar a magia com uma ação. Ela também termina para uma criatura se dissipar magia for conjurada sobre seu corpo ou forma astral, ou se qualquer um deles chegar a 0 PV. Se o cordão estiver intacto, a forma retorna ao corpo.",
+    "effect_summary": "Você e até oito criaturas voluntárias projetam seus corpos astrais para o Plano Astral, deixando os corpos físicos em animação suspensa.",
+    "saving_throw": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_page": 215,
+    "tags": [
+      "plano astral",
+      "viagem planar"
+    ],
+    "source_ids": [
+      "phb-2014"
+    ],
+    "damage": null,
+    "attack_type": null,
+    "healing": null
+  },
+  {
+    "id": "foresight",
+    "name": "Previdência",
+    "original_name": "Foresight",
+    "level": 9,
+    "school": "Adivinhação",
+    "casting_time": "1 minuto",
+    "range": "Toque",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "material_components": "uma pena de beija-flor",
+    "duration": "8 horas",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Concede a uma criatura a capacidade de antecipar acontecimentos imediatos, com vantagem em ataques, testes e resistências.",
+    "description": "Você toca uma criatura voluntária e concede uma visão limitada do futuro próximo. Durante a duração, ela não pode ser surpreendida, tem vantagem em jogadas de ataque, testes de atributo e testes de resistência. Além disso, outras criaturas têm desvantagem nas jogadas de ataque contra ela. A magia termina imediatamente se você conjurá-la novamente antes de seu fim.",
+    "effect_summary": "Concede a uma criatura a capacidade de antecipar acontecimentos imediatos, com vantagem em ataques, testes e resistências.",
+    "saving_throw": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_page": 244,
+    "tags": [],
+    "source_ids": [
+      "phb-2014"
+    ],
+    "damage": null,
+    "attack_type": null,
+    "healing": null
+  },
+  {
+    "id": "gate",
+    "name": "Portal",
+    "original_name": "Gate",
+    "level": 9,
+    "school": "Conjuração",
+    "casting_time": "1 ação",
+    "range": "18,3 m",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "material_components": "um diamante de pelo menos 5.000 PO",
+    "duration": "Concentração, até 1 minuto",
+    "concentration": true,
+    "ritual": false,
+    "summary": "Abre um portal entre o local escolhido e um ponto preciso em outro plano de existência.",
+    "description": "Você cria um portal circular, de 1,5 a 6 m de diâmetro, ligando um espaço desocupado que possa ver no alcance a um local preciso em outro plano. Você escolhe a orientação do portal; atravessá-lo pela frente transporta instantaneamente a criatura ou objeto para o outro plano, no espaço desocupado mais próximo. Deuses e governantes planares podem impedir que o portal se abra em sua presença ou domínio. Ao conjurar, você pode pronunciar o nome de uma criatura específica que esteja em outro plano; o portal se abre perto dela e a puxa para o espaço desocupado mais próximo do seu lado. Isso não lhe concede controle sobre a criatura.",
+    "effect_summary": "Abre um portal entre o local escolhido e um ponto preciso em outro plano de existência.",
+    "saving_throw": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_page": 244,
+    "tags": [],
+    "source_ids": [
+      "phb-2014"
+    ],
+    "damage": null,
+    "attack_type": null,
+    "healing": null
+  },
+  {
+    "id": "imprisonment",
+    "name": "Aprisionamento",
+    "original_name": "Imprisonment",
+    "level": 9,
+    "school": "Abjuração",
+    "casting_time": "1 minuto",
+    "range": "9,1 m",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "material_components": "uma representação em pergaminho ou estatueta esculpida do alvo e um componente especial da forma escolhida, no valor mínimo de 500 PO por Dado de Vida do alvo",
+    "duration": "Até ser dissipada ou cumprir condição definida",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Aprisiona uma criatura em uma prisão mágica escolhida pelo conjurador, sem necessidade de respirar, comer ou envelhecer.",
+    "description": "Uma criatura que você possa ver faz um teste de resistência de Sabedoria; em falha, fica aprisionada. Em sucesso, torna-se imune a futuras conjurações suas desta magia. O alvo não precisa respirar, comer ou beber, não envelhece e não pode ser localizado nem percebido por magias de adivinhação. Escolha uma forma: Enterro, dentro de uma esfera de força sob a terra; Correntes, imobilizado e impedido; Prisão Cercada, transportado para um semiplano protegido; Contenção Mínima, reduzido a 2,5 cm e preso em uma gema; ou Sono, adormecido e impossível de despertar. Cada forma exige um componente especial próprio, incluído no custo material. Durante a conjuração, você pode definir uma condição observável e razoável para libertar o alvo, sujeita à aprovação do Mestre. Dissipar magia só encerra a prisão se conjurada como magia de 9º círculo e direcionada à prisão ou ao componente especial. O mesmo componente só pode manter uma prisão por vez.",
+    "effect_summary": "Aprisiona uma criatura em uma prisão mágica escolhida pelo conjurador, sem necessidade de respirar, comer ou envelhecer.",
+    "saving_throw": "Sabedoria",
+    "conditions": [
+      "restrained"
+    ],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_page": 252,
+    "tags": [],
+    "source_ids": [
+      "phb-2014"
+    ],
+    "damage": null,
+    "attack_type": null,
+    "healing": null
+  },
+  {
+    "id": "mass-heal",
+    "name": "Cura em Massa",
+    "original_name": "Mass Heal",
+    "level": 9,
+    "school": "Evocação",
+    "casting_time": "1 ação",
+    "range": "18,3 m",
+    "components": [
+      "V",
+      "S"
+    ],
+    "material_components": null,
+    "duration": "Instantânea",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Distribui até 700 pontos de cura entre criaturas escolhidas e remove doenças, cegueira e surdez.",
+    "description": "Uma onda de energia curativa restaura até 700 pontos de vida, distribuídos como você escolher entre qualquer número de criaturas que possa ver no alcance. Cada criatura também é curada de todas as doenças e de quaisquer efeitos que a deixem cega ou surda. A magia não afeta mortos-vivos nem constructos.",
+    "effect_summary": "Distribui até 700 pontos de cura entre criaturas escolhidas e remove doenças, cegueira e surdez.",
+    "saving_throw": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_page": 258,
+    "tags": [],
+    "source_ids": [
+      "phb-2014"
+    ],
+    "damage": {
+      "formula": "Até 700 PV",
+      "type": "cura",
+      "application": "Distribuídos entre criaturas escolhidas."
+    },
+    "attack_type": null,
+    "healing": {
+      "formula": "Até 700 PV",
+      "type": "cura"
+    }
+  },
+  {
+    "id": "meteor-swarm",
+    "name": "Chuva de Meteoros",
+    "original_name": "Meteor Swarm",
+    "level": 9,
+    "school": "Evocação",
+    "casting_time": "1 ação",
+    "range": "1,6 km",
+    "components": [
+      "V",
+      "S"
+    ],
+    "material_components": null,
+    "duration": "Instantânea",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Invoca quatro esferas flamejantes que explodem em grandes áreas, causando 20d6 de fogo e 20d6 contundente.",
+    "description": "Quatro esferas flamejantes caem em quatro pontos diferentes que você possa ver no alcance. Cada criatura em uma esfera de 12,2 m de raio centrada em cada ponto faz um teste de resistência de Destreza, sofrendo 20d6 de dano de fogo e 20d6 de dano contundente se falhar, ou metade do dano total se obtiver sucesso. Uma criatura atingida por mais de uma explosão é afetada apenas uma vez. A magia danifica objetos e incendeia objetos inflamáveis que não estejam sendo vestidos ou carregados.",
+    "effect_summary": "Invoca quatro esferas flamejantes que explodem em grandes áreas, causando 20d6 de fogo e 20d6 contundente.",
+    "saving_throw": "Destreza",
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_page": 259,
+    "tags": [
+      "fogo",
+      "dano",
+      "área"
+    ],
+    "source_ids": [
+      "phb-2014"
+    ],
+    "damage": {
+      "formula": "20d6 fogo + 20d6 contundente",
+      "type": "fogo e contundente",
+      "application": "Esferas de 12,2 m de raio; teste de Destreza para metade."
+    },
+    "attack_type": null,
+    "healing": null
+  },
+  {
+    "id": "power-word-heal",
+    "name": "Palavra de Poder: Curar",
+    "original_name": "Power Word Heal",
+    "level": 9,
+    "school": "Evocação",
+    "casting_time": "1 ação",
+    "range": "Toque",
+    "components": [
+      "V",
+      "S"
+    ],
+    "material_components": null,
+    "duration": "Instantânea",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Restaura todos os pontos de vida de uma criatura e encerra diversas condições debilitantes.",
+    "description": "Uma onda de energia curativa envolve a criatura tocada, restaurando todos os seus pontos de vida. Se ela estiver enfeitiçada, amedrontada, paralisada ou atordoada, a condição termina. Se estiver caída, pode usar sua reação para se levantar. A magia não afeta mortos-vivos nem constructos.",
+    "effect_summary": "Restaura todos os pontos de vida de uma criatura e encerra diversas condições debilitantes.",
+    "saving_throw": null,
+    "conditions": [
+      "charmed",
+      "frightened",
+      "paralyzed",
+      "stunned",
+      "caido"
+    ],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_page": 266,
+    "tags": [],
+    "source_ids": [
+      "phb-2014"
+    ],
+    "damage": {
+      "formula": "Cura todos os PV",
+      "type": "cura",
+      "application": "Restaura todos os pontos de vida de uma criatura."
+    },
+    "attack_type": null,
+    "healing": {
+      "formula": "Todos os PV do alvo",
+      "type": "cura"
+    }
+  },
+  {
+    "id": "power-word-kill",
+    "name": "Palavra de Poder: Matar",
+    "original_name": "Power Word Kill",
+    "level": 9,
+    "school": "Encantamento",
+    "casting_time": "1 ação",
+    "range": "18,3 m",
+    "components": [
+      "V"
+    ],
+    "material_components": null,
+    "duration": "Instantânea",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Mata instantaneamente uma criatura que tenha 100 pontos de vida ou menos.",
+    "description": "Você pronuncia uma palavra de poder contra uma criatura que possa ver no alcance. Se o alvo tiver 100 pontos de vida ou menos, morre instantaneamente. Caso tenha mais de 100 PV, a magia não produz efeito.",
+    "effect_summary": "Mata instantaneamente uma criatura que tenha 100 pontos de vida ou menos.",
+    "saving_throw": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_page": 266,
+    "tags": [],
+    "source_ids": [
+      "phb-2014"
+    ],
+    "damage": null,
+    "attack_type": null,
+    "healing": null
+  },
+  {
+    "id": "prismatic-wall",
+    "name": "Muralha Prismática",
+    "original_name": "Prismatic Wall",
+    "level": 9,
+    "school": "Abjuração",
+    "casting_time": "1 ação",
+    "range": "18,3 m",
+    "components": [
+      "V",
+      "S"
+    ],
+    "material_components": null,
+    "duration": "10 minutos",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Cria uma muralha ou esfera opaca de sete camadas coloridas, cada uma com propriedades defensivas e efeitos próprios.",
+    "description": "Uma parede vertical e opaca de luz multicolorida surge com até 27,4 m de comprimento, 9,1 m de altura e 2,5 cm de espessura, centrada em um ponto no alcance; alternativamente, pode assumir a forma de uma esfera de até 9,1 m de diâmetro. Se atravessar o espaço ocupado por uma criatura ao surgir, a magia falha. A muralha emite luz brilhante a 30,5 m e luz fraca por mais 30,5 m. Você e criaturas designadas ao conjurar podem atravessá-la sem sofrer efeitos. Outra criatura que veja a muralha e se aproxime a até 6 m, ou comece o turno nessa distância, faz um teste de resistência de Constituição ou fica cega por 1 minuto. A muralha possui sete camadas, atravessadas uma por vez; cada camada exige um teste de Destreza e causa 10d6 de dano do seu tipo se falhar, metade no sucesso: vermelha (fogo; destruída por 25 de dano de frio), laranja (ácido; destruída por vento forte), amarela (elétrico; destruída por 60 de dano de força), verde (veneno; destruída por passagem de parede ou magia equivalente), azul (frio; destruída por 25 de dano de fogo), anil (falha causa impedimento; testes de Constituição ao fim dos turnos: três sucessos encerram o efeito, três falhas petrificam; destruída por luz brilhante de luz do dia ou equivalente) e violeta (falha causa cegueira e pode banir para outro plano; destruída por dissipar magia ou equivalente). As camadas são destruídas em ordem, do vermelho ao violeta; cada uma destruída permanece assim até o fim da magia. Campo antimagia não afeta a muralha e dissipar magia só pode afetar a camada violeta.",
+    "effect_summary": "Cria uma muralha ou esfera opaca de sete camadas coloridas, cada uma com propriedades defensivas e efeitos próprios.",
+    "saving_throw": "Constituição e Destreza (conforme a camada)",
+    "conditions": [
+      "blinded",
+      "restrained",
+      "petrified"
+    ],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_page": 267,
+    "tags": [
+      "proteção",
+      "camadas",
+      "dano"
+    ],
+    "source_ids": [
+      "phb-2014"
+    ],
+    "damage": null,
+    "attack_type": null,
+    "healing": null
+  },
+  {
+    "id": "shapechange",
+    "name": "Mudar de Forma",
+    "original_name": "Shapechange",
+    "level": 9,
+    "school": "Transmutação",
+    "casting_time": "1 ação",
+    "range": "Você",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "material_components": "uma tiara de jade de pelo menos 1.500 PO, colocada na cabeça antes da conjuração",
+    "duration": "Concentração, até 1 hora",
+    "concentration": true,
+    "ritual": false,
+    "summary": "Assume a forma de qualquer criatura não constructo nem morto-vivo com ND igual ou inferior ao seu nível.",
+    "description": "Você assume a forma de uma criatura que tenha visto ao menos uma vez, com ND igual ou inferior ao seu nível. A forma não pode ser constructo nem morto-vivo e deve ser um exemplar comum, sem níveis de classe nem a característica Conjuração. Suas estatísticas são substituídas pelas da criatura, mas você mantém alinhamento, Inteligência, Sabedoria, Carisma, proficiências em perícias e testes de resistência; também recebe as proficiências da forma. Você assume os PV e Dados de Vida da nova forma; ao retornar, recupera os PV que tinha antes da transformação, transferindo dano excedente se a forma chegar a 0 PV. Mantém características de classe, raça e outras fontes que a forma possa usar fisicamente, mas não sentidos especiais que a forma não possua. O equipamento pode cair, fundir-se ou ser vestido se for adequado à forma; itens fundidos não produzem efeito. Com uma ação, você pode assumir outra forma válida, mas não aumenta seus PV atuais se a nova forma tiver mais PV.",
+    "effect_summary": "Assume a forma de qualquer criatura não constructo nem morto-vivo com ND igual ou inferior ao seu nível.",
+    "saving_throw": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_page": 274,
+    "tags": [],
+    "source_ids": [
+      "phb-2014"
+    ],
+    "damage": null,
+    "attack_type": null,
+    "healing": null
+  },
+  {
+    "id": "storm-of-vengeance",
+    "name": "Tempestade da Vingança",
+    "original_name": "Storm of Vengeance",
+    "level": 9,
+    "school": "Conjuração",
+    "casting_time": "1 ação",
+    "range": "Visão",
+    "components": [
+      "V",
+      "S"
+    ],
+    "material_components": null,
+    "duration": "Concentração, até 1 minuto",
+    "concentration": true,
+    "ritual": false,
+    "summary": "Cria uma tempestade colossal com trovões, chuva ácida, relâmpagos, granizo e ventos devastadores ao longo de dez rodadas.",
+    "description": "Uma nuvem de tempestade se forma em um ponto que você veja, espalhando-se por um raio de 109,7 m. Criaturas sob a nuvem, a até 1.524 m abaixo dela, fazem um teste de resistência de Constituição quando ela surge; em falha, sofrem 2d6 de dano trovejante e ficam surdas por 5 minutos. A cada rodada em que mantiver concentração, ocorre um efeito adicional: rodada 2, chuva ácida causa 1d6 de dano ácido a cada criatura e objeto sob a nuvem; rodada 3, seis relâmpagos atingem seis criaturas ou objetos à sua escolha, cada criatura atingida faz teste de Destreza, sofrendo 10d6 elétrico ou metade; rodada 4, granizo causa 2d6 contundente a cada criatura sob a nuvem; rodadas 5 a 10, ventos e chuva congelante tornam a área terreno difícil e fortemente obscurecida, causam 1d6 de frio por rodada, impedem ataques com armas à distância e dificultam a concentração. Ventos fortes dispersam automaticamente névoa e fenômenos semelhantes.",
+    "effect_summary": "Cria uma tempestade colossal com trovões, chuva ácida, relâmpagos, granizo e ventos devastadores ao longo de dez rodadas.",
+    "saving_throw": null,
+    "conditions": [
+      "deafened"
+    ],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_page": 279,
+    "tags": [],
+    "source_ids": [
+      "phb-2014"
+    ],
+    "damage": {
+      "formula": "2d6 trovejante; 1d6 ácido; 10d6 elétrico; 2d6 contundente; 1d6 frio",
+      "type": "variável",
+      "application": "Efeitos por rodada conforme a descrição."
+    },
+    "attack_type": null,
+    "healing": null
+  },
+  {
+    "id": "time-stop",
+    "name": "Parar o Tempo",
+    "original_name": "Time Stop",
+    "level": 9,
+    "school": "Transmutação",
+    "casting_time": "1 ação",
+    "range": "Você",
+    "components": [
+      "V"
+    ],
+    "material_components": null,
+    "duration": "Instantânea",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Você recebe 1d4 + 1 turnos consecutivos enquanto o tempo fica suspenso para todas as outras criaturas.",
+    "description": "Você interrompe brevemente o fluxo do tempo para todas as criaturas exceto você. Nenhum tempo passa para as demais criaturas, enquanto você realiza 1d4 + 1 turnos consecutivos, podendo agir e se mover normalmente. A magia termina se qualquer ação sua ou efeito criado durante esses turnos afetar outra criatura ou um objeto vestido ou carregado por outra criatura. Também termina se você se afastar mais de 304,8 m do ponto em que a conjurou.",
+    "effect_summary": "Você recebe 1d4 + 1 turnos consecutivos enquanto o tempo fica suspenso para todas as outras criaturas.",
+    "saving_throw": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_page": 283,
+    "tags": [],
+    "source_ids": [
+      "phb-2014"
+    ],
+    "damage": null,
+    "attack_type": null,
+    "healing": null
+  },
+  {
+    "id": "true-polymorph",
+    "name": "Metamorfose Verdadeira",
+    "original_name": "True Polymorph",
+    "level": 9,
+    "school": "Transmutação",
+    "casting_time": "1 ação",
+    "range": "9,1 m",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "material_components": "uma gota de mercúrio, uma porção de goma-arábica e um fio de fumaça",
+    "duration": "Concentração, até 1 hora; permanente se mantida por toda a duração",
+    "concentration": true,
+    "ritual": false,
+    "summary": "Transforma uma criatura em outra criatura, uma criatura em objeto ou um objeto não mágico em criatura.",
+    "description": "Escolha uma criatura ou objeto não mágico que possa ver no alcance. Você pode transformar criatura em criatura, criatura em objeto ou objeto em criatura. A transformação dura até o fim da magia, até o alvo chegar a 0 PV ou morrer; se mantiver concentração durante toda a hora, torna-se permanente até ser dissipada. A magia não afeta metamorfos nem criaturas com 0 PV. Uma criatura involuntária pode fazer teste de resistência de Sabedoria para evitar o efeito. Criatura em criatura: a nova forma tem ND igual ou inferior ao do alvo (ou nível, se não tiver ND); suas estatísticas, inclusive atributos mentais, são substituídas, mas mantém alinhamento e personalidade. Assume os PV da nova forma e retorna aos PV anteriores ao reverter; dano excedente é transferido. Não pode falar, conjurar magias nem realizar ações incompatíveis com a forma. Equipamento funde-se e não pode ser usado. Objeto em criatura: o objeto não pode estar vestido ou carregado, e a criatura resultante pode ter tamanho igual ou menor que o objeto e ND 9 ou inferior; ela é amigável a você e seus companheiros e age em seus turnos sob controle do Mestre. Se a transformação se tornar permanente, você perde o controle dela. Criatura em objeto: a criatura e o que veste/carrega viram o objeto; suas estatísticas tornam-se as do objeto e ela não se lembra do tempo nessa forma.",
+    "effect_summary": "Transforma uma criatura em outra criatura, uma criatura em objeto ou um objeto não mágico em criatura.",
+    "saving_throw": "Sabedoria (alvo involuntário)",
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_page": 283,
+    "tags": [],
+    "source_ids": [
+      "phb-2014"
+    ],
+    "damage": null,
+    "attack_type": null,
+    "healing": null
+  },
+  {
+    "id": "true-resurrection",
+    "name": "Ressurreição Verdadeira",
+    "original_name": "True Resurrection",
+    "level": 9,
+    "school": "Necromancia",
+    "casting_time": "1 hora",
+    "range": "Toque",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "material_components": "uma pitada de água benta e diamantes no valor de pelo menos 25.000 PO, consumidos",
+    "duration": "Instantânea",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Restaura à vida uma criatura morta há até 200 anos, mesmo sem corpo original, curando doenças e substituindo partes perdidas.",
+    "description": "Você toca uma criatura que tenha morrido há no máximo 200 anos, por qualquer causa exceto velhice. Se a alma estiver livre e disposta a retornar, a criatura volta à vida com todos os pontos de vida. A magia fecha feridas, neutraliza venenos, cura doenças e remove maldições que a afetavam quando morreu. Substitui órgãos e membros danificados ou ausentes e restaura mortos-vivos à sua forma não-morta. Se o corpo original não existir mais, você deve pronunciar o nome da criatura; ela surge em um espaço desocupado à sua escolha a até 3 m de você.",
+    "effect_summary": "Restaura à vida uma criatura morta há até 200 anos, mesmo sem corpo original, curando doenças e substituindo partes perdidas.",
+    "saving_throw": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_page": 284,
+    "tags": [
+      "ressurreição",
+      "cura"
+    ],
+    "source_ids": [
+      "phb-2014"
+    ],
+    "damage": null,
+    "attack_type": null,
+    "healing": null
+  },
+  {
+    "id": "weird",
+    "name": "Pesadelo",
+    "original_name": "Weird",
+    "level": 9,
+    "school": "Ilusão",
+    "casting_time": "1 ação",
+    "range": "36,6 m",
+    "components": [
+      "V",
+      "S"
+    ],
+    "material_components": null,
+    "duration": "Concentração, até 1 minuto",
+    "concentration": true,
+    "ritual": false,
+    "summary": "Projeta os piores medos de várias criaturas, causando medo e dano psíquico recorrente.",
+    "description": "Criaturas em uma esfera de 9,1 m de raio centrada em um ponto no alcance fazem um teste de resistência de Sabedoria. Em falha, ficam amedrontadas durante a magia e veem criaturas ilusórias que representam seus piores pesadelos. Ao final de cada turno de uma criatura amedrontada, ela faz outro teste de Sabedoria; em falha, sofre 4d10 de dano psíquico. Em sucesso, a magia termina para aquela criatura.",
+    "effect_summary": "Projeta os piores medos de várias criaturas, causando medo e dano psíquico recorrente.",
+    "saving_throw": null,
+    "conditions": [
+      "frightened"
+    ],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_page": 288,
+    "tags": [],
+    "source_ids": [
+      "phb-2014"
+    ],
+    "damage": {
+      "formula": "4d10",
+      "type": "psíquico",
+      "application": "No fim do turno de cada criatura amedrontada que falhar no teste de Sabedoria."
+    },
+    "attack_type": null,
+    "healing": null
+  },
+  {
+    "id": "wish",
+    "name": "Desejo",
+    "original_name": "Wish",
+    "level": 9,
+    "school": "Conjuração",
+    "casting_time": "1 ação",
+    "range": "Você",
+    "components": [
+      "V"
+    ],
+    "material_components": null,
+    "duration": "Instantânea",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Reproduz qualquer magia de 8º círculo ou inferior sem requisitos ou altera a realidade por meio de um desejo.",
+    "description": "O uso básico permite duplicar qualquer magia de 8º círculo ou inferior, sem cumprir requisitos, inclusive componentes materiais caros; a magia simplesmente acontece. Alternativamente, escolha um efeito: criar um objeto não mágico de até 25.000 PO e dimensões máximas de 91,4 m; permitir que até vinte criaturas recuperem todos os PV e encerrar nelas os efeitos de restauração maior; conceder resistência a um tipo de dano a até dez criaturas; conceder imunidade a uma magia ou efeito mágico específico a até dez criaturas por 8 horas; ou desfazer um único evento recente, forçando uma nova rolagem feita na última rodada, podendo escolher vantagem ou desvantagem e decidir qual resultado vale. Um desejo além desses exemplos fica a critério do Mestre e pode falhar ou produzir consequências imprevistas. Usar Desejo para algo diferente de duplicar outra magia causa estresse: até terminar um descanso longo, cada magia conjurada causa a você 1d10 de dano necrótico por círculo, impossível de reduzir ou evitar; sua Força cai para 3 por 2d4 dias, com recuperação acelerada por repouso; além disso, há 33% de chance de você nunca mais poder conjurar Desejo.",
+    "effect_summary": "Reproduz qualquer magia de 8º círculo ou inferior sem requisitos ou altera a realidade por meio de um desejo.",
+    "saving_throw": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_page": 288,
+    "tags": [
+      "desejo",
+      "realidade",
+      "magia"
+    ],
+    "source_ids": [
+      "phb-2014"
+    ],
+    "damage": null,
+    "attack_type": null,
+    "healing": null
+  },
+  {
+    "id": "invulnerability",
+    "name": "Invulnerabilidade",
+    "original_name": "Invulnerability",
+    "level": 9,
+    "school": "Abjuração",
+    "casting_time": "1 ação",
+    "range": "Você",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "material_components": "um pequeno pedaço de adamante no valor de pelo menos 500 PO, consumido",
+    "duration": "Concentração, até 10 minutos",
+    "concentration": true,
+    "ritual": false,
+    "summary": "Você se torna imune a todo dano enquanto mantiver a concentração.",
+    "description": "Você se torna imune a todo dano até o fim da magia.",
+    "effect_summary": "Você se torna imune a todo dano enquanto mantiver a concentração.",
+    "saving_throw": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "xanathar-2017",
+    "source_page": 160,
+    "tags": [],
+    "source_ids": [
+      "xanathar-2017"
+    ],
+    "damage": null,
+    "attack_type": null,
+    "healing": null
+  },
+  {
+    "id": "mass-polymorph",
+    "name": "Metamorfose em Massa",
+    "original_name": "Mass Polymorph",
+    "level": 9,
+    "school": "Transmutação",
+    "casting_time": "1 ação",
+    "range": "36,6 m",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "material_components": "um casulo de lagarta",
+    "duration": "Concentração, até 1 hora",
+    "concentration": true,
+    "ritual": false,
+    "summary": "Transforma até dez criaturas em bestas escolhidas, concedendo a cada uma pontos de vida temporários.",
+    "description": "Escolha até dez criaturas que possa ver no alcance. Cada alvo involuntário faz um teste de resistência de Sabedoria para evitar a transformação; metamorfos involuntários são bem-sucedidos automaticamente. Cada alvo assume a forma de uma besta que você tenha visto, com ND igual ou inferior ao do alvo (ou metade do nível, se não tiver ND). As estatísticas, inclusive atributos mentais, são substituídas pelas da besta, mas o alvo mantém PV atuais, alinhamento e personalidade. Recebe PV temporários iguais aos PV da nova forma; esses PV não podem ser substituídos por outros PV temporários. Retorna à forma normal quando os PV temporários acabam, morre ou a magia termina. Não pode falar, conjurar magias nem realizar ações incompatíveis com a forma. Equipamento funde-se e não pode ser usado.",
+    "effect_summary": "Transforma até dez criaturas em bestas escolhidas, concedendo a cada uma pontos de vida temporários.",
+    "saving_throw": "Sabedoria (alvos involuntários)",
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "xanathar-2017",
+    "source_page": 160,
+    "tags": [],
+    "source_ids": [
+      "xanathar-2017"
+    ],
+    "damage": null,
+    "attack_type": null,
+    "healing": null
+  },
+  {
+    "id": "psychic-scream",
+    "name": "Grito Psíquico",
+    "original_name": "Psychic Scream",
+    "level": 9,
+    "school": "Encantamento",
+    "casting_time": "1 ação",
+    "range": "27,4 m",
+    "components": [
+      "S"
+    ],
+    "material_components": null,
+    "duration": "Instantânea",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Ataca a mente de até dez criaturas, causando 14d6 de dano psíquico e atordoando em caso de falha.",
+    "description": "Escolha até dez criaturas que possa ver no alcance. Criaturas com Inteligência 2 ou inferior não são afetadas. Cada alvo faz um teste de resistência de Inteligência, sofrendo 14d6 de dano psíquico e ficando atordoado se falhar, ou sofrendo metade do dano e não ficando atordoado se obtiver sucesso. Se o dano matar uma criatura, sua cabeça explode, caso possua uma. Uma criatura atordoada pode repetir o teste de Inteligência ao final de cada turno, encerrando o atordoamento em um sucesso.",
+    "effect_summary": "Ataca a mente de até dez criaturas, causando 14d6 de dano psíquico e atordoando em caso de falha.",
+    "saving_throw": "Inteligência",
+    "conditions": [
+      "stunned"
+    ],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "xanathar-2017",
+    "source_page": 163,
+    "tags": [],
+    "source_ids": [
+      "xanathar-2017"
+    ],
+    "damage": {
+      "formula": "14d6",
+      "type": "psíquico",
+      "application": "Até dez alvos; teste de Inteligência para metade do dano e evitar atordoamento."
+    },
+    "attack_type": null,
+    "healing": null
+  },
+  {
+    "id": "blade-of-disaster",
+    "name": "Lâmina do Desastre",
+    "original_name": "Blade of Disaster",
+    "level": 9,
+    "school": "Conjuração",
+    "casting_time": "1 ação bônus",
+    "range": "18,3 m",
+    "components": [
+      "V",
+      "S"
+    ],
+    "material_components": null,
+    "duration": "Concentração, até 1 minuto",
+    "concentration": true,
+    "ritual": false,
+    "summary": "Cria uma fenda planar em forma de lâmina que realiza ataques mágicos de força e causa críticos com resultados 18–20.",
+    "description": "Você cria uma fenda planar em forma de lâmina, com cerca de 0,9 m, em um espaço desocupado que possa ver no alcance. Ao conjurá-la, pode realizar até dois ataques corpo a corpo com magia contra criaturas, objetos soltos ou estruturas a até 1,5 m da lâmina. Em acerto, causa 4d12 de dano de força. A lâmina obtém acerto crítico com resultado 18, 19 ou 20 no d20; em crítico, causa 8d12 adicionais, totalizando 12d12. Como ação bônus em turnos posteriores, você pode movê-la até 9,1 m para um espaço desocupado que veja e realizar novamente até dois ataques. A lâmina atravessa barreiras, inclusive muralha de força, sem causar dano a elas.",
+    "effect_summary": "Cria uma fenda planar em forma de lâmina que realiza ataques mágicos de força e causa críticos com resultados 18–20.",
+    "saving_throw": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "tasha-2020",
+    "source_page": 106,
+    "tags": [
+      "dunamancia",
+      "dano",
+      "força"
+    ],
+    "source_ids": [
+      "tasha-2020"
+    ],
+    "damage": {
+      "formula": "4d12; 12d12 em acerto crítico",
+      "type": "força",
+      "application": "Ataques mágicos corpo a corpo da lâmina."
+    },
+    "attack_type": null,
+    "healing": null
+  },
+  {
+    "id": "ravenous-void",
+    "name": "Vazio Devorador",
+    "original_name": "Ravenous Void",
+    "level": 9,
+    "school": "Evocação",
+    "casting_time": "1 ação",
+    "range": "304,8 m",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "material_components": "uma pequena estrela de ferro com nove pontas",
+    "duration": "Concentração, até 1 minuto",
+    "concentration": true,
+    "ritual": false,
+    "summary": "Cria uma esfera gravitacional destrutiva que atrai criaturas e objetos, restringe alvos e causa dano de força.",
+    "description": "Você cria uma esfera de 6,1 m de raio de força gravitacional destrutiva, centrada em um ponto no alcance. A esfera e a área a até 30,5 m dela são terreno difícil; objetos não mágicos inteiramente dentro da esfera são destruídos se não estiverem sendo vestidos ou carregados. Quando surge e no início de cada turno seu, objetos desprotegidos a até 30,5 m são puxados para o centro. Uma criatura que comece o turno a até 30,5 m faz teste de resistência de Força ou é puxada para o centro. Uma criatura que entre na esfera pela primeira vez em um turno ou comece o turno nela sofre 5d10 de dano de força e fica impedida enquanto permanecer na esfera. Se a esfera estiver no ar, a criatura impedida flutua dentro dela. Uma criatura pode usar uma ação para fazer teste de Força contra sua CD e encerrar a condição impedido nela mesma ou em outra criatura ao alcance. Uma criatura reduzida a 0 PV é aniquilada junto com seus itens não mágicos.",
+    "effect_summary": "Cria uma esfera gravitacional destrutiva que atrai criaturas e objetos, restringe alvos e causa dano de força.",
+    "saving_throw": "Força",
+    "conditions": [
+      "restrained"
+    ],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "wildemount-2020",
+    "source_page": 188,
+    "tags": [
+      "dunamancia",
+      "gravidade",
+      "dano"
+    ],
+    "source_ids": [
+      "wildemount-2020"
+    ],
+    "damage": {
+      "formula": "5d10",
+      "type": "força",
+      "application": "Criaturas que entram na esfera pela primeira vez no turno ou começam o turno nela."
+    },
+    "attack_type": null,
+    "healing": null
+  },
+  {
+    "id": "time-ravage",
+    "name": "Devastação Temporal",
+    "original_name": "Time Ravage",
+    "level": 9,
+    "school": "Necromancia",
+    "casting_time": "1 ação",
+    "range": "27,4 m",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "material_components": "uma ampulheta cheia de pó de diamante no valor de pelo menos 5.000 PO, consumida",
+    "duration": "Instantânea",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Acelera brutalmente o envelhecimento de uma criatura, causando 10d12 de dano necrótico e deixando-a com apenas 30 dias de vida.",
+    "description": "Escolha uma criatura que possa ver no alcance. Ela faz um teste de resistência de Constituição, sofrendo 10d12 de dano necrótico se falhar ou metade se obtiver sucesso. Em falha, envelhece até ter apenas 30 dias restantes antes de morrer de velhice. Nesse estado, tem desvantagem em jogadas de ataque, testes de atributo e testes de resistência, e seu deslocamento de caminhada é reduzido à metade. Apenas Desejo ou restauração maior conjurada com um espaço de 9º círculo pode encerrar esses efeitos e restaurar a idade anterior.",
+    "effect_summary": "Acelera brutalmente o envelhecimento de uma criatura, causando 10d12 de dano necrótico e deixando-a com apenas 30 dias de vida.",
+    "saving_throw": "Constituição",
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "wildemount-2020",
+    "source_page": 189,
+    "tags": [
+      "dunamancia",
+      "tempo",
+      "dano"
+    ],
+    "source_ids": [
+      "wildemount-2020"
+    ],
+    "damage": {
+      "formula": "10d12",
+      "type": "necrótico",
+      "application": "Teste de Constituição para metade do dano; falha também causa envelhecimento extremo."
+    },
+    "attack_type": null,
+    "healing": null
+  }
+]
