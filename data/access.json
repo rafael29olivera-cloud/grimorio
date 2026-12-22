@@ -25706,5 +25706,768 @@
     "minimum_level": 11,
     "source_id": "xanathar-2017",
     "note": "A Alma Divina pode escolher esta magia da lista de Clérigo ao aprender ou substituir uma magia de Feiticeiro; ela passa a contar como magia de Feiticeiro."
+  },
+  {
+    "spell_id": "conjure-celestial",
+    "class_id": "cleric",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "delayed-blast-fireball",
+    "class_id": "sorcerer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "delayed-blast-fireball",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "divine-word",
+    "class_id": "cleric",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "etherealness",
+    "class_id": "bard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "etherealness",
+    "class_id": "cleric",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "etherealness",
+    "class_id": "sorcerer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "etherealness",
+    "class_id": "warlock",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "etherealness",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "finger-of-death",
+    "class_id": "sorcerer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "finger-of-death",
+    "class_id": "warlock",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "finger-of-death",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "fire-storm",
+    "class_id": "cleric",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "fire-storm",
+    "class_id": "druid",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "fire-storm",
+    "class_id": "sorcerer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "forcecage",
+    "class_id": "bard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "forcecage",
+    "class_id": "warlock",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "forcecage",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "mirage-arcane",
+    "class_id": "bard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "mirage-arcane",
+    "class_id": "druid",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "mirage-arcane",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "mordenkainens-magnificent-mansion",
+    "class_id": "bard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "mordenkainens-magnificent-mansion",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "mordenkainens-sword",
+    "class_id": "bard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "mordenkainens-sword",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "plane-shift",
+    "class_id": "cleric",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "plane-shift",
+    "class_id": "druid",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "plane-shift",
+    "class_id": "sorcerer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "plane-shift",
+    "class_id": "warlock",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "plane-shift",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "prismatic-spray",
+    "class_id": "sorcerer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "prismatic-spray",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "prismatic-spray",
+    "class_id": "bard",
+    "type": "expanded_list",
+    "feature_name": "Magias Adicionais de Tasha",
+    "source_id": "tasha-2020",
+    "note": "A opção de magias adicionais de Tasha acrescenta esta magia à lista de Bardo; ela não é automaticamente conhecida ou preparada."
+  },
+  {
+    "spell_id": "project-image",
+    "class_id": "bard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "project-image",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "regenerate",
+    "class_id": "bard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "regenerate",
+    "class_id": "cleric",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "regenerate",
+    "class_id": "druid",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "resurrection",
+    "class_id": "bard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "resurrection",
+    "class_id": "cleric",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "reverse-gravity",
+    "class_id": "druid",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "reverse-gravity",
+    "class_id": "sorcerer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "reverse-gravity",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "sequester",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "simulacrum",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "symbol",
+    "class_id": "bard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "symbol",
+    "class_id": "cleric",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "symbol",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "symbol",
+    "class_id": "druid",
+    "type": "expanded_list",
+    "feature_name": "Magias Adicionais de Tasha",
+    "source_id": "tasha-2020",
+    "note": "A opção de magias adicionais de Tasha acrescenta esta magia à lista de Druida; ela não é automaticamente conhecida ou preparada."
+  },
+  {
+    "spell_id": "teleport",
+    "class_id": "bard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "teleport",
+    "class_id": "sorcerer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "teleport",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "crown-of-stars",
+    "class_id": "sorcerer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "crown-of-stars",
+    "class_id": "warlock",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "crown-of-stars",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "power-word-pain",
+    "class_id": "sorcerer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "power-word-pain",
+    "class_id": "warlock",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "power-word-pain",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "temple-of-the-gods",
+    "class_id": "cleric",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "whirlwind",
+    "class_id": "druid",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "whirlwind",
+    "class_id": "sorcerer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "whirlwind",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "dream-of-the-blue-veil",
+    "class_id": "bard",
+    "type": "expanded_list",
+    "feature_name": "Magias Adicionais de Tasha",
+    "source_id": "tasha-2020",
+    "note": "A opção de magias adicionais de Tasha acrescenta esta magia à lista de Bardo; ela não é automaticamente conhecida ou preparada."
+  },
+  {
+    "spell_id": "dream-of-the-blue-veil",
+    "class_id": "sorcerer",
+    "type": "expanded_list",
+    "feature_name": "Magias Adicionais de Tasha",
+    "source_id": "tasha-2020",
+    "note": "A opção de magias adicionais de Tasha acrescenta esta magia à lista de Feiticeiro; ela não é automaticamente conhecida ou preparada."
+  },
+  {
+    "spell_id": "dream-of-the-blue-veil",
+    "class_id": "warlock",
+    "type": "expanded_list",
+    "feature_name": "Magias Adicionais de Tasha",
+    "source_id": "tasha-2020",
+    "note": "A opção de magias adicionais de Tasha acrescenta esta magia à lista de Bruxo; ela não é automaticamente conhecida ou preparada."
+  },
+  {
+    "spell_id": "dream-of-the-blue-veil",
+    "class_id": "wizard",
+    "type": "expanded_list",
+    "feature_name": "Magias Adicionais de Tasha",
+    "source_id": "tasha-2020",
+    "note": "A opção de magias adicionais de Tasha acrescenta esta magia à lista de Mago; ela não é automaticamente conhecida ou preparada."
+  },
+  {
+    "spell_id": "draconic-transformation",
+    "class_id": "druid",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "draconic-transformation",
+    "class_id": "sorcerer",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "draconic-transformation",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "create-magen",
+    "class_id": "wizard",
+    "type": "class_list"
+  },
+  {
+    "spell_id": "conjure-celestial",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 14,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher esta magia de outra lista de classe ao receber Segredos Mágicos no 14º nível; ela é uma escolha, não uma magia concedida automaticamente."
+  },
+  {
+    "spell_id": "delayed-blast-fireball",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 14,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher esta magia de outra lista de classe ao receber Segredos Mágicos no 14º nível; ela é uma escolha, não uma magia concedida automaticamente."
+  },
+  {
+    "spell_id": "divine-word",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 14,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher esta magia de outra lista de classe ao receber Segredos Mágicos no 14º nível; ela é uma escolha, não uma magia concedida automaticamente."
+  },
+  {
+    "spell_id": "finger-of-death",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 14,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher esta magia de outra lista de classe ao receber Segredos Mágicos no 14º nível; ela é uma escolha, não uma magia concedida automaticamente."
+  },
+  {
+    "spell_id": "fire-storm",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 14,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher esta magia de outra lista de classe ao receber Segredos Mágicos no 14º nível; ela é uma escolha, não uma magia concedida automaticamente."
+  },
+  {
+    "spell_id": "plane-shift",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 14,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher esta magia de outra lista de classe ao receber Segredos Mágicos no 14º nível; ela é uma escolha, não uma magia concedida automaticamente."
+  },
+  {
+    "spell_id": "reverse-gravity",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 14,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher esta magia de outra lista de classe ao receber Segredos Mágicos no 14º nível; ela é uma escolha, não uma magia concedida automaticamente."
+  },
+  {
+    "spell_id": "sequester",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 14,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher esta magia de outra lista de classe ao receber Segredos Mágicos no 14º nível; ela é uma escolha, não uma magia concedida automaticamente."
+  },
+  {
+    "spell_id": "simulacrum",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 14,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher esta magia de outra lista de classe ao receber Segredos Mágicos no 14º nível; ela é uma escolha, não uma magia concedida automaticamente."
+  },
+  {
+    "spell_id": "crown-of-stars",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 14,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher esta magia de outra lista de classe ao receber Segredos Mágicos no 14º nível; ela é uma escolha, não uma magia concedida automaticamente."
+  },
+  {
+    "spell_id": "power-word-pain",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 14,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher esta magia de outra lista de classe ao receber Segredos Mágicos no 14º nível; ela é uma escolha, não uma magia concedida automaticamente."
+  },
+  {
+    "spell_id": "temple-of-the-gods",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 14,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher esta magia de outra lista de classe ao receber Segredos Mágicos no 14º nível; ela é uma escolha, não uma magia concedida automaticamente."
+  },
+  {
+    "spell_id": "whirlwind",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 14,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher esta magia de outra lista de classe ao receber Segredos Mágicos no 14º nível; ela é uma escolha, não uma magia concedida automaticamente."
+  },
+  {
+    "spell_id": "draconic-transformation",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 14,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher esta magia de outra lista de classe ao receber Segredos Mágicos no 14º nível; ela é uma escolha, não uma magia concedida automaticamente."
+  },
+  {
+    "spell_id": "create-magen",
+    "class_id": "bard",
+    "type": "special_access",
+    "feature_name": "Segredos Mágicos",
+    "minimum_level": 14,
+    "source_id": "phb-2014",
+    "note": "O Bardo pode escolher esta magia de outra lista de classe ao receber Segredos Mágicos no 14º nível; ela é uma escolha, não uma magia concedida automaticamente."
+  },
+  {
+    "spell_id": "conjure-celestial",
+    "class_id": "sorcerer",
+    "type": "subclass_option",
+    "subclass_id": "divine-soul",
+    "feature_name": "Magia Divina",
+    "minimum_level": 13,
+    "source_id": "xanathar-2017",
+    "note": "A Alma Divina pode escolher uma magia da lista de Clérigo para conhecer; no 13º nível já pode escolher uma magia de 7º círculo."
+  },
+  {
+    "spell_id": "divine-word",
+    "class_id": "sorcerer",
+    "type": "subclass_option",
+    "subclass_id": "divine-soul",
+    "feature_name": "Magia Divina",
+    "minimum_level": 13,
+    "source_id": "xanathar-2017",
+    "note": "A Alma Divina pode escolher uma magia da lista de Clérigo para conhecer; no 13º nível já pode escolher uma magia de 7º círculo."
+  },
+  {
+    "spell_id": "regenerate",
+    "class_id": "sorcerer",
+    "type": "subclass_option",
+    "subclass_id": "divine-soul",
+    "feature_name": "Magia Divina",
+    "minimum_level": 13,
+    "source_id": "xanathar-2017",
+    "note": "A Alma Divina pode escolher uma magia da lista de Clérigo para conhecer; no 13º nível já pode escolher uma magia de 7º círculo."
+  },
+  {
+    "spell_id": "resurrection",
+    "class_id": "sorcerer",
+    "type": "subclass_option",
+    "subclass_id": "divine-soul",
+    "feature_name": "Magia Divina",
+    "minimum_level": 13,
+    "source_id": "xanathar-2017",
+    "note": "A Alma Divina pode escolher uma magia da lista de Clérigo para conhecer; no 13º nível já pode escolher uma magia de 7º círculo."
+  },
+  {
+    "spell_id": "symbol",
+    "class_id": "sorcerer",
+    "type": "subclass_option",
+    "subclass_id": "divine-soul",
+    "feature_name": "Magia Divina",
+    "minimum_level": 13,
+    "source_id": "xanathar-2017",
+    "note": "A Alma Divina pode escolher uma magia da lista de Clérigo para conhecer; no 13º nível já pode escolher uma magia de 7º círculo."
+  },
+  {
+    "spell_id": "temple-of-the-gods",
+    "class_id": "sorcerer",
+    "type": "subclass_option",
+    "subclass_id": "divine-soul",
+    "feature_name": "Magia Divina",
+    "minimum_level": 13,
+    "source_id": "xanathar-2017",
+    "note": "A Alma Divina pode escolher uma magia da lista de Clérigo para conhecer; no 13º nível já pode escolher uma magia de 7º círculo."
+  },
+  {
+    "spell_id": "delayed-blast-fireball",
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "arcana-domain",
+    "feature_name": "Maestria Arcana",
+    "minimum_level": 17,
+    "source_id": "scag-2015",
+    "note": "No 17º nível, o Domínio da Arcana pode escolher uma magia de Mago de 7º círculo para ficar sempre preparada; esta magia é uma opção, não uma concessão automática."
+  },
+  {
+    "spell_id": "finger-of-death",
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "arcana-domain",
+    "feature_name": "Maestria Arcana",
+    "minimum_level": 17,
+    "source_id": "scag-2015",
+    "note": "No 17º nível, o Domínio da Arcana pode escolher uma magia de Mago de 7º círculo para ficar sempre preparada; esta magia é uma opção, não uma concessão automática."
+  },
+  {
+    "spell_id": "forcecage",
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "arcana-domain",
+    "feature_name": "Maestria Arcana",
+    "minimum_level": 17,
+    "source_id": "scag-2015",
+    "note": "No 17º nível, o Domínio da Arcana pode escolher uma magia de Mago de 7º círculo para ficar sempre preparada; esta magia é uma opção, não uma concessão automática."
+  },
+  {
+    "spell_id": "mirage-arcane",
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "arcana-domain",
+    "feature_name": "Maestria Arcana",
+    "minimum_level": 17,
+    "source_id": "scag-2015",
+    "note": "No 17º nível, o Domínio da Arcana pode escolher uma magia de Mago de 7º círculo para ficar sempre preparada; esta magia é uma opção, não uma concessão automática."
+  },
+  {
+    "spell_id": "mordenkainens-magnificent-mansion",
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "arcana-domain",
+    "feature_name": "Maestria Arcana",
+    "minimum_level": 17,
+    "source_id": "scag-2015",
+    "note": "No 17º nível, o Domínio da Arcana pode escolher uma magia de Mago de 7º círculo para ficar sempre preparada; esta magia é uma opção, não uma concessão automática."
+  },
+  {
+    "spell_id": "mordenkainens-sword",
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "arcana-domain",
+    "feature_name": "Maestria Arcana",
+    "minimum_level": 17,
+    "source_id": "scag-2015",
+    "note": "No 17º nível, o Domínio da Arcana pode escolher uma magia de Mago de 7º círculo para ficar sempre preparada; esta magia é uma opção, não uma concessão automática."
+  },
+  {
+    "spell_id": "prismatic-spray",
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "arcana-domain",
+    "feature_name": "Maestria Arcana",
+    "minimum_level": 17,
+    "source_id": "scag-2015",
+    "note": "No 17º nível, o Domínio da Arcana pode escolher uma magia de Mago de 7º círculo para ficar sempre preparada; esta magia é uma opção, não uma concessão automática."
+  },
+  {
+    "spell_id": "project-image",
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "arcana-domain",
+    "feature_name": "Maestria Arcana",
+    "minimum_level": 17,
+    "source_id": "scag-2015",
+    "note": "No 17º nível, o Domínio da Arcana pode escolher uma magia de Mago de 7º círculo para ficar sempre preparada; esta magia é uma opção, não uma concessão automática."
+  },
+  {
+    "spell_id": "reverse-gravity",
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "arcana-domain",
+    "feature_name": "Maestria Arcana",
+    "minimum_level": 17,
+    "source_id": "scag-2015",
+    "note": "No 17º nível, o Domínio da Arcana pode escolher uma magia de Mago de 7º círculo para ficar sempre preparada; esta magia é uma opção, não uma concessão automática."
+  },
+  {
+    "spell_id": "sequester",
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "arcana-domain",
+    "feature_name": "Maestria Arcana",
+    "minimum_level": 17,
+    "source_id": "scag-2015",
+    "note": "No 17º nível, o Domínio da Arcana pode escolher uma magia de Mago de 7º círculo para ficar sempre preparada; esta magia é uma opção, não uma concessão automática."
+  },
+  {
+    "spell_id": "simulacrum",
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "arcana-domain",
+    "feature_name": "Maestria Arcana",
+    "minimum_level": 17,
+    "source_id": "scag-2015",
+    "note": "No 17º nível, o Domínio da Arcana pode escolher uma magia de Mago de 7º círculo para ficar sempre preparada; esta magia é uma opção, não uma concessão automática."
+  },
+  {
+    "spell_id": "teleport",
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "arcana-domain",
+    "feature_name": "Maestria Arcana",
+    "minimum_level": 17,
+    "source_id": "scag-2015",
+    "note": "No 17º nível, o Domínio da Arcana pode escolher uma magia de Mago de 7º círculo para ficar sempre preparada; esta magia é uma opção, não uma concessão automática."
+  },
+  {
+    "spell_id": "crown-of-stars",
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "arcana-domain",
+    "feature_name": "Maestria Arcana",
+    "minimum_level": 17,
+    "source_id": "scag-2015",
+    "note": "No 17º nível, o Domínio da Arcana pode escolher uma magia de Mago de 7º círculo para ficar sempre preparada; esta magia é uma opção, não uma concessão automática."
+  },
+  {
+    "spell_id": "power-word-pain",
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "arcana-domain",
+    "feature_name": "Maestria Arcana",
+    "minimum_level": 17,
+    "source_id": "scag-2015",
+    "note": "No 17º nível, o Domínio da Arcana pode escolher uma magia de Mago de 7º círculo para ficar sempre preparada; esta magia é uma opção, não uma concessão automática."
+  },
+  {
+    "spell_id": "whirlwind",
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "arcana-domain",
+    "feature_name": "Maestria Arcana",
+    "minimum_level": 17,
+    "source_id": "scag-2015",
+    "note": "No 17º nível, o Domínio da Arcana pode escolher uma magia de Mago de 7º círculo para ficar sempre preparada; esta magia é uma opção, não uma concessão automática."
+  },
+  {
+    "spell_id": "dream-of-the-blue-veil",
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "arcana-domain",
+    "feature_name": "Maestria Arcana",
+    "minimum_level": 17,
+    "source_id": "scag-2015",
+    "note": "No 17º nível, o Domínio da Arcana pode escolher uma magia de Mago de 7º círculo para ficar sempre preparada; esta magia é uma opção, não uma concessão automática."
+  },
+  {
+    "spell_id": "draconic-transformation",
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "arcana-domain",
+    "feature_name": "Maestria Arcana",
+    "minimum_level": 17,
+    "source_id": "scag-2015",
+    "note": "No 17º nível, o Domínio da Arcana pode escolher uma magia de Mago de 7º círculo para ficar sempre preparada; esta magia é uma opção, não uma concessão automática."
+  },
+  {
+    "spell_id": "create-magen",
+    "class_id": "cleric",
+    "type": "subclass_option",
+    "subclass_id": "arcana-domain",
+    "feature_name": "Maestria Arcana",
+    "minimum_level": 17,
+    "source_id": "scag-2015",
+    "note": "No 17º nível, o Domínio da Arcana pode escolher uma magia de Mago de 7º círculo para ficar sempre preparada; esta magia é uma opção, não uma concessão automática."
+  },
+  {
+    "spell_id": "tether-essence",
+    "class_id": "wizard",
+    "type": "special_access",
+    "subclass_id": "chronurgy-magic",
+    "feature_name": "Magias de Dunamancia",
+    "minimum_level": 13,
+    "source_id": "wildemount-2020",
+    "note": "Magia de Dunamancia disponível para Cronurgista ou Graviturgo; a inclusão na lista depende da permissão do Mestre."
+  },
+  {
+    "spell_id": "tether-essence",
+    "class_id": "wizard",
+    "type": "special_access",
+    "subclass_id": "graviturgy-magic",
+    "feature_name": "Magias de Dunamancia",
+    "minimum_level": 13,
+    "source_id": "wildemount-2020",
+    "note": "Magia de Dunamancia disponível para Cronurgista ou Graviturgo; a inclusão na lista depende da permissão do Mestre."
   }
 ]
