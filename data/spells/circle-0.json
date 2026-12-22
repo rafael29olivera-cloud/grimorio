@@ -35,7 +35,8 @@
     "tags": [
       "dano",
       "área pequena"
-    ]
+    ],
+    "source_page": 211
   },
   {
     "id": "blade-ward",
@@ -69,7 +70,8 @@
     "tags": [
       "defesa",
       "resistência"
-    ]
+    ],
+    "source_page": 218
   },
   {
     "id": "booming-blade",
@@ -108,7 +110,8 @@
     "tags": [
       "arma",
       "trovejante",
-      "progressão"
+      "progressão",
+      "dano"
     ]
   },
   {
@@ -147,7 +150,8 @@
       "dano",
       "anti-cura",
       "morto-vivo"
-    ]
+    ],
+    "source_page": 221
   },
   {
     "id": "control-flames",
@@ -259,7 +263,8 @@
       "utilidade",
       "iluminação",
       "concentração"
-    ]
+    ],
+    "source_page": 230
   },
   {
     "id": "druidcraft",
@@ -293,7 +298,8 @@
     "tags": [
       "utilidade",
       "natureza"
-    ]
+    ],
+    "source_page": 236
   },
   {
     "id": "eldritch-blast",
@@ -332,7 +338,8 @@
       "energético",
       "progressão",
       "bruxo"
-    ]
+    ],
+    "source_page": 237
   },
   {
     "id": "encode-thoughts",
@@ -367,7 +374,8 @@
       "mente",
       "antecedente",
       "dimir"
-    ]
+    ],
+    "source_page": 47
   },
   {
     "id": "fire-bolt",
@@ -405,7 +413,8 @@
       "dano",
       "fogo",
       "progressão"
-    ]
+    ],
+    "source_page": 242
   },
   {
     "id": "friends",
@@ -440,7 +449,8 @@
       "social",
       "concentração",
       "encantamento"
-    ]
+    ],
+    "source_page": 244
   },
   {
     "id": "frostbite",
@@ -519,7 +529,8 @@
     "tags": [
       "arma",
       "fogo",
-      "progressão"
+      "progressão",
+      "dano"
     ]
   },
   {
@@ -555,7 +566,8 @@
       "suporte",
       "teste de habilidade",
       "concentração"
-    ]
+    ],
+    "source_page": 248
   },
   {
     "id": "gust",
@@ -631,7 +643,8 @@
       "veneno",
       "movimento",
       "progressão"
-    ]
+    ],
+    "source_page": 158
   },
   {
     "id": "light",
@@ -665,7 +678,8 @@
     "tags": [
       "utilidade",
       "iluminação"
-    ]
+    ],
+    "source_page": 255
   },
   {
     "id": "lightning-lure",
@@ -739,7 +753,8 @@
     "tags": [
       "utilidade",
       "manipulação"
-    ]
+    ],
+    "source_page": 256
   },
   {
     "id": "magic-stone",
@@ -813,7 +828,8 @@
     "tags": [
       "utilidade",
       "reparo"
-    ]
+    ],
+    "source_page": 259
   },
   {
     "id": "message",
@@ -848,7 +864,8 @@
     "tags": [
       "comunicação",
       "utilidade"
-    ]
+    ],
+    "source_page": 259
   },
   {
     "id": "mind-sliver",
@@ -886,7 +903,8 @@
       "psíquico",
       "penalidade em resistência",
       "progressão"
-    ]
+    ],
+    "source_page": 108
   },
   {
     "id": "minor-illusion",
@@ -921,7 +939,8 @@
       "ilusão",
       "utilidade",
       "enganação"
-    ]
+    ],
+    "source_page": 260
   },
   {
     "id": "mold-earth",
@@ -994,7 +1013,8 @@
       "dano",
       "veneno",
       "progressão"
-    ]
+    ],
+    "source_page": 266
   },
   {
     "id": "prestidigitation",
@@ -1028,7 +1048,8 @@
     "tags": [
       "utilidade",
       "truques mágicos"
-    ]
+    ],
+    "source_page": 267
   },
   {
     "id": "primal-savagery",
@@ -1066,7 +1087,8 @@
       "ácido",
       "corpo a corpo",
       "progressão"
-    ]
+    ],
+    "source_page": 163
   },
   {
     "id": "produce-flame",
@@ -1106,7 +1128,8 @@
       "fogo",
       "iluminação",
       "progressão"
-    ]
+    ],
+    "source_page": 269
   },
   {
     "id": "ray-of-frost",
@@ -1145,7 +1168,8 @@
       "frio",
       "redução de deslocamento",
       "progressão"
-    ]
+    ],
+    "source_page": 271
   },
   {
     "id": "resistance",
@@ -1181,7 +1205,8 @@
       "suporte",
       "teste de resistência",
       "concentração"
-    ]
+    ],
+    "source_page": 272
   },
   {
     "id": "sacred-flame",
@@ -1219,7 +1244,8 @@
       "dano",
       "radiante",
       "progressão"
-    ]
+    ],
+    "source_page": 272
   },
   {
     "id": "sapping-sting",
@@ -1247,7 +1273,7 @@
       "type": "necrótico"
     },
     "conditions": [
-      "caido"
+      "prone"
     ],
     "upcast": null,
     "scaling": "O dano aumenta para 2d4 no 5º nível, 3d4 no 11º e 4d4 no 17º.",
@@ -1261,7 +1287,8 @@
       "caído",
       "dunamancia",
       "progressão"
-    ]
+    ],
+    "source_page": 189
   },
   {
     "id": "shape-water",
@@ -1335,8 +1362,10 @@
     "tags": [
       "arma",
       "druida",
-      "ação bônus"
-    ]
+      "ação bônus",
+      "dano"
+    ],
+    "source_page": 275
   },
   {
     "id": "shocking-grasp",
@@ -1375,7 +1404,8 @@
       "eletricidade",
       "sem reações",
       "progressão"
-    ]
+    ],
+    "source_page": 275
   },
   {
     "id": "spare-the-dying",
@@ -1408,9 +1438,9 @@
     ],
     "tags": [
       "suporte",
-      "estabilizar",
-      "cura"
-    ]
+      "estabilizar"
+    ],
+    "source_page": 277
   },
   {
     "id": "sword-burst",
@@ -1484,7 +1514,8 @@
       "utilidade",
       "efeitos sensoriais",
       "social"
-    ]
+    ],
+    "source_page": 282
   },
   {
     "id": "thorn-whip",
@@ -1524,7 +1555,8 @@
       "puxar",
       "natureza",
       "progressão"
-    ]
+    ],
+    "source_page": 282
   },
   {
     "id": "thunderclap",
@@ -1603,7 +1635,8 @@
       "dano",
       "necrótico",
       "progressão"
-    ]
+    ],
+    "source_page": 169
   },
   {
     "id": "true-strike",
@@ -1637,7 +1670,8 @@
       "suporte",
       "ataque",
       "concentração"
-    ]
+    ],
+    "source_page": 284
   },
   {
     "id": "vicious-mockery",
@@ -1675,7 +1709,8 @@
       "psíquico",
       "desvantagem",
       "progressão"
-    ]
+    ],
+    "source_page": 285
   },
   {
     "id": "word-of-radiance",
@@ -1715,6 +1750,7 @@
       "radiante",
       "área",
       "progressão"
-    ]
+    ],
+    "source_page": 171
   }
 ]
