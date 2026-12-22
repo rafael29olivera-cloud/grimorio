@@ -4,7 +4,7 @@ Biblioteca independente de magias para D&D 5ª edição — regras de referênci
 
 ## Estado do projeto
 
-O catálogo contém 46 truques (0º círculo), 79 magias de 1º círculo, 88 magias de 2º círculo, 75 magias de 3º círculo, 52 magias de 4º círculo, 62 magias de 5º círculo, 48 magias de 6º círculo, 28 magias de 7º círculo e 24 magias de 8º círculo — 502 registros ao todo. O 9º círculo será preenchido em etapa própria, com conferência das listas de classe, subclasses, efeitos e fontes.
+O catálogo contém 46 truques (0º círculo), 79 magias de 1º círculo, 88 magias de 2º círculo, 75 magias de 3º círculo, 52 magias de 4º círculo, 62 magias de 5º círculo, 48 magias de 6º círculo, 28 magias de 7º círculo, 24 magias de 8º círculo e 22 magias de 9º círculo — 524 registros ao todo.
 
 ## Estrutura
 
@@ -67,6 +67,13 @@ Os acessos por classe e subclasse distinguem listas normais, magias adicionais o
 Foram cadastradas 24 magias únicas de 8º círculo: Livro do Jogador (18), Guia de Xanathar para Tudo (4) e Explorer's Guide to Wildemount (2). Os registros possuem descrições originais em português, tempo de conjuração, alcance, componentes e custos materiais, duração, concentração, dano, cura, testes, condições e efeitos especiais.
 
 Os acessos distinguem listas normais, magias adicionais opcionais de Tasha, Segredos Mágicos do Bardo (18º nível), Magia Divina da Alma Divina (15º nível), Maestria Arcana do Domínio da Arcana (17º nível) e as opções de Dunamancia para Cronurgia/Gravituria (15º nível, com permissão do Mestre). As magias de Dunamancia não são tratadas como parte da lista comum de Mago.
+
+
+## Catálogo de 9º círculo
+
+Foram cadastradas 22 magias de 9º círculo: Livro do Jogador (16), Guia de Xanathar para Tudo (3), Caldeirão de Tudo de Tasha (1) e Explorer's Guide to Wildemount (2). Os registros incluem descrições mecânicas em português, tempo de conjuração, alcance, componentes e custos materiais, duração, concentração, dano, cura, testes de resistência, condições e efeitos especiais.
+
+Os acessos distinguem listas de classe, magias adicionais opcionais de Tasha, Arcano Místico do Bruxo (17º nível), Segredos Mágicos do Bardo (18º nível), Magia Divina da Alma Divina (17º nível), Maestria Arcana do Domínio da Arcana (17º nível) e opções de Dunamancia para Cronurgia/Gravituria (17º nível, com permissão do Mestre). O acesso a Desejo não é concedido ao Patrono Gênio apenas pela característica Desejo Limitado, que não equivale a aprender ou conjurar a magia Desejo.
 
 ## Modelo de dados
 
