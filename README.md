@@ -4,7 +4,7 @@ Biblioteca independente de magias para D&D 5ª edição — regras de referênci
 
 ## Estado do projeto
 
-O catálogo contém 46 truques (0º círculo), 79 magias de 1º círculo, 88 magias de 2º círculo, 75 magias de 3º círculo, 52 magias de 4º círculo, 62 magias de 5º círculo, 48 magias de 6º círculo e 28 magias de 7º círculo — 478 registros ao todo. Os círculos de 8º e 9º serão preenchidos em etapas, com conferência das listas de classe, subclasses, efeitos e fontes.
+O catálogo contém 46 truques (0º círculo), 79 magias de 1º círculo, 88 magias de 2º círculo, 75 magias de 3º círculo, 52 magias de 4º círculo, 62 magias de 5º círculo, 48 magias de 6º círculo, 28 magias de 7º círculo e 24 magias de 8º círculo — 502 registros ao todo. O 9º círculo será preenchido em etapa própria, com conferência das listas de classe, subclasses, efeitos e fontes.
 
 ## Estrutura
 
@@ -61,6 +61,13 @@ Foram cadastradas 28 magias únicas de 7º círculo: Livro do Jogador (20), Guia
 
 Os acessos por classe e subclasse distinguem listas normais, magias adicionais opcionais de Tasha, Segredos Mágicos do Bardo (14º nível), Magia Divina da Alma Divina (13º nível), Maestria Arcana do Domínio da Arcana (17º nível) e as magias de Dunamancia para Cronurgia/Gravituria (13º nível, com permissão do Mestre). Nenhuma magia de 7º círculo foi atribuída a Artífice, Paladino, Patrulheiro ou subclasses marciais sem progressão para esse círculo.
 
+
+## Catálogo de 8º círculo
+
+Foram cadastradas 24 magias únicas de 8º círculo: Livro do Jogador (18), Guia de Xanathar para Tudo (4) e Explorer's Guide to Wildemount (2). Os registros possuem descrições originais em português, tempo de conjuração, alcance, componentes e custos materiais, duração, concentração, dano, cura, testes, condições e efeitos especiais.
+
+Os acessos distinguem listas normais, magias adicionais opcionais de Tasha, Segredos Mágicos do Bardo (18º nível), Magia Divina da Alma Divina (15º nível), Maestria Arcana do Domínio da Arcana (17º nível) e as opções de Dunamancia para Cronurgia/Gravituria (15º nível, com permissão do Mestre). As magias de Dunamancia não são tratadas como parte da lista comum de Mago.
+
 ## Modelo de dados
 
 Cada registro usa identificador estável, nome, círculo, escola, tempo de conjuração, alcance, componentes, duração, concentração, ritual, resumo, explicação original, testes, condições, progressão e referência bibliográfica. O formato está documentado em `data/spell-schema.json`.
@@ -73,7 +80,7 @@ Os tipos de acesso em `data/access.json` são `class_list`, `expanded_list`, `al
 2. Truques: 46 registros.
 3. 1º círculo: 79 registros e acessos revisados.
 4. 2º círculo: 88 registros; acessos de classe/subclasse em revisão.
-5. Seguir do 8º ao 9º círculo.
-6. Revisar magias especiais, condições, progressões e fontes.
+5. 7º e 8º círculos: 28 e 24 registros, com acessos revisados.\n6. Seguir para o 9º círculo.
+7. Revisar magias especiais, condições, progressões e fontes.
 
 O projeto não copia textos integrais de livros. As descrições são redigidas de forma original e as fontes são identificadas.
