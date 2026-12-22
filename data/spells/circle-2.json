@@ -2004,7 +2004,6 @@
     "range": "9 m",
     "components": [
       "V",
-      "S",
       "M"
     ],
     "material_components": "uma língua de serpente e um pouco de favo de mel ou uma gota de óleo doce",
@@ -3070,15 +3069,14 @@
     "range": "Toque",
     "components": [
       "V",
-      "S",
-      "M"
+      "S"
     ],
-    "material_components": "10 PO em carvão, incenso e ervas, queimados em um fogareiro de bronze",
-    "duration": "1 hora",
-    "concentration": false,
+    "material_components": null,
+    "duration": "Concentração, até 1 hora",
+    "concentration": true,
     "ritual": false,
     "summary": "Invoca até três familiares espirituais.",
-    "description": "Invoca até três espíritos em formas de familiares; obedecem, podem compartilhar informações sensoriais e desaparecem ao fim ou ao chegar a 0 PV. Componentes de 10 PO são consumidos.",
+    "description": "Invoca até três espíritos em formas de familiares; obedecem, podem compartilhar informações sensoriais e desaparecem ao fim ou ao chegar a 0 PV.",
     "effect_summary": "",
     "saving_throw": null,
     "attack_type": null,
