@@ -103,7 +103,7 @@
       "items": {
         "type": "string"
       },
-      "description": "IDs de condições do glossário data/conditions.json aplicadas pela magia."
+      "description": "IDs das condições que a magia aplica diretamente aos alvos ou ao conjurador."
     },
     "upcast": {
       "type": [
@@ -192,6 +192,27 @@
         "null"
       ],
       "description": "Resumo dos pontos de vida restaurados pela magia, quando aplicável."
+    },
+    "conditions_removed": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "IDs das condições que a magia encerra ou remove de uma criatura."
+    },
+    "conditions_suppressed": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "IDs das condições cujos efeitos a magia suprime temporariamente, sem necessariamente encerrar sua duração."
+    },
+    "conditions_immunities": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "IDs das condições às quais a magia concede imunidade enquanto o efeito durar."
     }
   },
   "additionalProperties": false
