@@ -198,7 +198,7 @@
       "items": {
         "type": "string"
       },
-      "description": "IDs das condições que a magia encerra ou remove de uma criatura."
+      "description": "IDs das condições que a magia encerra ou permite ao alvo encerrar, inclusive quando isso depende de uma escolha ou reação."
     },
     "conditions_suppressed": {
       "type": "array",
