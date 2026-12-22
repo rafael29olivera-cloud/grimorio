@@ -92,7 +92,7 @@
     "concentration": false,
     "ritual": false,
     "summary": "Imbui uma criatura, objeto ou área com uma aura que repele ou atrai um tipo de criatura inteligente.",
-    "description": "Escolha uma criatura ou objeto Enorme ou menor, ou uma área de até 60 m de lado, dentro do alcance. Determine um tipo de criatura inteligente e escolha antipatia ou simpatia. Com antipatia, a criatura escolhida que veja o alvo ou chegue a até 18,3 m deve passar em um teste de resistência de Sabedoria ou ficará amedrontada e usará seu deslocamento para se afastar até um local seguro; o medo retorna se ela voltar a ver o alvo ou se aproximar. Com simpatia, a criatura que veja ou se aproxime do alvo deve passar em um teste de Sabedoria ou usará seu deslocamento para se aproximar, sem poder se afastar voluntariamente depois que chegar. Uma criatura afetada pode repetir o teste para encerrar o efeito em determinadas circunstâncias e a cada 24 horas; quem passar fica imune a esse efeito por 1 minuto.",
+    "description": "Escolha uma criatura ou objeto Enorme ou menor, ou uma área de até 61 m de lado, dentro do alcance. Determine um tipo de criatura inteligente e escolha antipatia ou simpatia. Com antipatia, a criatura escolhida que veja o alvo ou chegue a até 18,3 m deve passar em um teste de resistência de Sabedoria ou ficará amedrontada e usará seu deslocamento para se afastar até um local seguro; o medo retorna se ela voltar a ver o alvo ou se aproximar. Com simpatia, a criatura que veja ou se aproxime do alvo deve passar em um teste de Sabedoria ou usará seu deslocamento para se aproximar, sem poder se afastar voluntariamente depois que chegar. Uma criatura afetada pode repetir o teste para encerrar o efeito em determinadas circunstâncias e a cada 24 horas; quem passar fica imune a esse efeito por 1 minuto.",
     "effect_summary": "Aura de repulsão ou atração para um tipo de criatura por 10 dias.",
     "saving_throw": "Sabedoria",
     "conditions": [
@@ -127,7 +127,7 @@
       "S",
       "M"
     ],
-    "material_components": "um diamante de pelo menos 1.000 PO e pelo menos 2,5 cm³ de carne da criatura, ambos consumidos, além de um recipiente com tampa selável que custe pelo menos 2.000 PO e comporte a criatura",
+    "material_components": "um diamante de pelo menos 1.000 PO e pelo menos 16,4 cm³ de carne da criatura, ambos consumidos, além de um recipiente com tampa selável que custe pelo menos 2.000 PO e comporte a criatura",
     "duration": "Instantânea; o clone amadurece após 120 dias e permanece indefinidamente",
     "concentration": false,
     "ritual": false,
@@ -159,7 +159,7 @@
     "level": 8,
     "school": "Transmutação",
     "casting_time": "10 minutos",
-    "range": "Raio de 8 km",
+    "range": "Raio de 8,05 km",
     "components": [
       "V",
       "S",
@@ -169,8 +169,8 @@
     "duration": "Concentração, até 8 horas",
     "concentration": true,
     "ritual": false,
-    "summary": "Altera gradualmente precipitação, temperatura e vento em uma área de até 8 km de raio.",
-    "description": "Você precisa estar ao ar livre e ter caminho livre até o céu durante a conjuração e enquanto mantém a magia. Você controla o clima em um raio de 8 km. O Mestre determina as condições atuais conforme clima e estação; você pode alterar precipitação, temperatura e vento, mudando cada condição um estágio para cima ou para baixo. Cada alteração leva 1d4 × 10 minutos para surtir efeito, e depois você pode fazer outra. Quando a magia termina, o clima retorna gradualmente ao normal.",
+    "summary": "Altera gradualmente precipitação, temperatura e vento em uma área de até 8,05 km de raio.",
+    "description": "Você precisa estar ao ar livre e ter caminho livre até o céu durante a conjuração e enquanto mantém a magia. Você controla o clima em um raio de 8,05 km. O Mestre determina as condições atuais conforme clima e estação; você pode alterar precipitação, temperatura e vento, mudando cada condição um estágio para cima ou para baixo. Cada alteração leva 1d4 × 10 minutos para surtir efeito, e depois você pode fazer outra. Quando a magia termina, o clima retorna gradualmente ao normal.",
     "effect_summary": "Controle do clima em raio de 8 km por até 8 horas; cada mudança leva 10 a 40 minutos.",
     "saving_throw": null,
     "conditions": [],
@@ -406,7 +406,7 @@
     "concentration": true,
     "ritual": false,
     "summary": "Protege criaturas escolhidas com vantagem em testes de resistência e dificulta ataques contra elas.",
-    "description": "Uma luz divina envolve você em uma esfera de 9,1 m de raio. Escolha qualquer número de criaturas que veja quando conjura a magia; elas recebem vantagem em todos os testes de resistência, e outras criaturas têm desvantagem nas jogadas de ataque contra elas. Quando um corruptor ou morto-vivo acerta uma criatura protegida com um ataque corpo a corpo, o atacante deve passar em um teste de resistência de Constituição ou fica cego até a magia terminar.",
+    "description": "Uma luz divina envolve você em uma esfera de 9,1 m de raio. Escolha qualquer número de criaturas que veja quando conjura a magia; elas emitem luz fraca em um raio de 1,5 m e recebem vantagem em todos os testes de resistência, e outras criaturas têm desvantagem nas jogadas de ataque contra elas. Quando um corruptor ou morto-vivo acerta uma criatura protegida com um ataque corpo a corpo, o atacante deve passar em um teste de resistência de Constituição ou fica cego até a magia terminar.",
     "effect_summary": "Criaturas escolhidas recebem vantagem em todos os testes de resistência; ataques contra elas têm desvantagem.",
     "saving_throw": "Constituição (para corruptores e mortos-vivos que acertem ataque corpo a corpo)",
     "conditions": [
