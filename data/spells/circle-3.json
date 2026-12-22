@@ -300,7 +300,7 @@
       "V",
       "S"
     ],
-    "material_components": "uma baga de azevinho por criatura conjurada",
+    "material_components": null,
     "duration": "Concentração, até 1 hora",
     "concentration": true,
     "ritual": false,
@@ -1936,7 +1936,7 @@
       "V",
       "S"
     ],
-    "material_components": "um pedaço de pederneira",
+    "material_components": null,
     "duration": "Concentração, até 1 hora",
     "concentration": true,
     "ritual": false,
@@ -2171,7 +2171,7 @@
       "V",
       "S"
     ],
-    "material_components": "um pedaço de corda e um pequeno pedaço de madeira",
+    "material_components": null,
     "duration": "8 horas",
     "concentration": false,
     "ritual": false,
@@ -2498,7 +2498,7 @@
     "components": [
       "V"
     ],
-    "material_components": "uma pequena quantidade de maquiagem",
+    "material_components": null,
     "duration": "Concentração, até 1 hora",
     "concentration": true,
     "ritual": false,
@@ -2572,7 +2572,7 @@
     "components": [
       "V"
     ],
-    "material_components": "um pequeno apito de prata",
+    "material_components": null,
     "duration": "1 hora",
     "concentration": false,
     "ritual": false,
@@ -2681,7 +2681,7 @@
       "V",
       "S"
     ],
-    "material_components": "uma pitada de cinzas",
+    "material_components": null,
     "duration": "Concentração, até 1 minuto",
     "concentration": true,
     "ritual": false,
