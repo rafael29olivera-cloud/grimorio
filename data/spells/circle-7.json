@@ -27,7 +27,8 @@
     "tags": [
       "invocação",
       "celestial",
-      "combate"
+      "combate",
+      "concentração"
     ],
     "source_ids": [
       "phb-2014"
@@ -654,7 +655,9 @@
     "description": "Você toca uma criatura voluntária ou objeto e o torna invisível e indetectável para magias de adivinhação e sensores mágicos. Se o alvo for uma criatura, ela entra em animação suspensa: deixa de envelhecer e não precisa comer, beber ou respirar. O efeito pode ser encerrado por dissipar magia ou por uma condição especial que você define ao conjurar, como determinado período ou evento. Enquanto estiver sequestrado, o alvo não pode ser localizado por meios mágicos de adivinhação.",
     "effect_summary": "Ocultação quase total e animação suspensa; não envelhece nem precisa de necessidades vitais.",
     "saving_throw": null,
-    "conditions": [],
+    "conditions": [
+      "invisible"
+    ],
     "upcast": null,
     "scaling": null,
     "source_id": "phb-2014",
