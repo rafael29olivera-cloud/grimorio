@@ -22,7 +22,7 @@
     "saving_throw": null,
     "attack_type": null,
     "damage": null,
-    "healing": null,
+    "healing": "Aumenta os PV atuais e máximos de até três criaturas em 5; não concede PV temporários.",
     "conditions": [],
     "upcast": null,
     "scaling": null,
@@ -30,8 +30,10 @@
     "source_ids": [
       "phb-2014"
     ],
-    "source_page": null,
-    "tags": []
+    "source_page": 211,
+    "tags": [
+      "cura"
+    ]
   },
   {
     "id": "alter-self",
@@ -63,7 +65,7 @@
     "source_ids": [
       "phb-2014"
     ],
-    "source_page": null,
+    "source_page": 211,
     "tags": [
       "concentração"
     ]
@@ -99,7 +101,7 @@
     "source_ids": [
       "phb-2014"
     ],
-    "source_page": null,
+    "source_page": 212,
     "tags": [
       "ritual"
     ]
@@ -135,7 +137,7 @@
     "source_ids": [
       "phb-2014"
     ],
-    "source_page": null,
+    "source_page": 215,
     "tags": []
   },
   {
@@ -169,7 +171,7 @@
     "source_ids": [
       "phb-2014"
     ],
-    "source_page": null,
+    "source_page": 215,
     "tags": [
       "ritual"
     ]
@@ -205,7 +207,7 @@
     "source_ids": [
       "phb-2014"
     ],
-    "source_page": null,
+    "source_page": 217,
     "tags": [
       "concentração"
     ]
@@ -232,14 +234,17 @@
     "attack_type": null,
     "damage": null,
     "healing": null,
-    "conditions": [],
+    "conditions": [
+      "blinded",
+      "deafened"
+    ],
     "upcast": null,
     "scaling": null,
     "source_id": "phb-2014",
     "source_ids": [
       "phb-2014"
     ],
-    "source_page": null,
+    "source_page": 217,
     "tags": [
       "concentração",
       "ritual"
@@ -277,7 +282,7 @@
     "source_ids": [
       "phb-2014"
     ],
-    "source_page": null,
+    "source_page": 219,
     "tags": []
   },
   {
@@ -309,7 +314,7 @@
     "source_ids": [
       "phb-2014"
     ],
-    "source_page": null,
+    "source_page": 219,
     "tags": [
       "concentração"
     ]
@@ -347,7 +352,7 @@
     "source_ids": [
       "phb-2014"
     ],
-    "source_page": null,
+    "source_page": 219,
     "tags": [
       "dano",
       "concentração"
@@ -383,9 +388,13 @@
     "source_ids": [
       "phb-2014"
     ],
-    "source_page": null,
+    "source_page": 221,
     "tags": [
       "concentração"
+    ],
+    "conditions_suppressed": [
+      "charmed",
+      "frightened"
     ]
   },
   {
@@ -423,7 +432,7 @@
     "source_ids": [
       "phb-2014"
     ],
-    "source_page": null,
+    "source_page": 222,
     "tags": [
       "dano",
       "concentração"
@@ -460,7 +469,7 @@
     "source_ids": [
       "phb-2014"
     ],
-    "source_page": null,
+    "source_page": 227,
     "tags": []
   },
   {
@@ -498,7 +507,7 @@
     "source_ids": [
       "phb-2014"
     ],
-    "source_page": null,
+    "source_page": 228,
     "tags": [
       "dano"
     ]
@@ -535,7 +544,7 @@
     "source_ids": [
       "phb-2014"
     ],
-    "source_page": null,
+    "source_page": 229,
     "tags": [
       "concentração"
     ]
@@ -570,7 +579,7 @@
     "source_ids": [
       "phb-2014"
     ],
-    "source_page": null,
+    "source_page": 230,
     "tags": [
       "concentração"
     ]
@@ -606,7 +615,7 @@
     "source_ids": [
       "phb-2014"
     ],
-    "source_page": null,
+    "source_page": 230,
     "tags": []
   },
   {
@@ -640,7 +649,7 @@
     "source_ids": [
       "phb-2014"
     ],
-    "source_page": null,
+    "source_page": 231,
     "tags": [
       "concentração"
     ]
@@ -676,7 +685,7 @@
     "source_ids": [
       "phb-2014"
     ],
-    "source_page": null,
+    "source_page": 237,
     "tags": [
       "concentração"
     ]
@@ -712,7 +721,7 @@
     "source_ids": [
       "phb-2014"
     ],
-    "source_page": null,
+    "source_page": 237,
     "tags": [
       "concentração"
     ]
@@ -747,7 +756,7 @@
     "source_ids": [
       "phb-2014"
     ],
-    "source_page": null,
+    "source_page": 238,
     "tags": []
   },
   {
@@ -780,7 +789,7 @@
     "source_ids": [
       "phb-2014"
     ],
-    "source_page": null,
+    "source_page": 240,
     "tags": []
   },
   {
@@ -813,7 +822,7 @@
     "source_ids": [
       "phb-2014"
     ],
-    "source_page": null,
+    "source_page": 241,
     "tags": []
   },
   {
@@ -851,7 +860,7 @@
     "source_ids": [
       "phb-2014"
     ],
-    "source_page": null,
+    "source_page": 242,
     "tags": [
       "dano",
       "concentração"
@@ -892,7 +901,7 @@
     "source_ids": [
       "phb-2014"
     ],
-    "source_page": null,
+    "source_page": 242,
     "tags": [
       "dano",
       "concentração"
@@ -929,7 +938,7 @@
     "source_ids": [
       "phb-2014"
     ],
-    "source_page": null,
+    "source_page": 245,
     "tags": [
       "ritual"
     ]
@@ -965,7 +974,7 @@
     "source_ids": [
       "phb-2014"
     ],
-    "source_page": null,
+    "source_page": 248,
     "tags": [
       "concentração"
     ]
@@ -1005,7 +1014,7 @@
     "source_ids": [
       "phb-2014"
     ],
-    "source_page": null,
+    "source_page": 250,
     "tags": [
       "dano",
       "concentração"
@@ -1044,7 +1053,7 @@
     "source_ids": [
       "phb-2014"
     ],
-    "source_page": null,
+    "source_page": 251,
     "tags": [
       "concentração"
     ]
@@ -1073,14 +1082,16 @@
     "attack_type": null,
     "damage": null,
     "healing": null,
-    "conditions": [],
+    "conditions": [
+      "invisible"
+    ],
     "upcast": "Uma criatura adicional por nível acima do 2º.",
     "scaling": null,
     "source_id": "phb-2014",
     "source_ids": [
       "phb-2014"
     ],
-    "source_page": null,
+    "source_page": 254,
     "tags": [
       "concentração"
     ]
@@ -1114,7 +1125,7 @@
     "source_ids": [
       "phb-2014"
     ],
-    "source_page": null,
+    "source_page": 254,
     "tags": []
   },
   {
@@ -1140,20 +1151,21 @@
     "attack_type": null,
     "damage": null,
     "healing": null,
-    "conditions": [
-      "blinded",
-      "deafened",
-      "paralyzed",
-      "poisoned"
-    ],
+    "conditions": [],
     "upcast": null,
     "scaling": null,
     "source_id": "phb-2014",
     "source_ids": [
       "phb-2014"
     ],
-    "source_page": null,
-    "tags": []
+    "source_page": 255,
+    "tags": [],
+    "conditions_removed": [
+      "blinded",
+      "deafened",
+      "paralyzed",
+      "poisoned"
+    ]
   },
   {
     "id": "levitate",
@@ -1186,7 +1198,7 @@
     "source_ids": [
       "phb-2014"
     ],
-    "source_page": null,
+    "source_page": 255,
     "tags": [
       "concentração"
     ]
@@ -1222,7 +1234,7 @@
     "source_ids": [
       "phb-2014"
     ],
-    "source_page": null,
+    "source_page": 256,
     "tags": [
       "ritual"
     ]
@@ -1258,7 +1270,7 @@
     "source_ids": [
       "phb-2014"
     ],
-    "source_page": null,
+    "source_page": 256,
     "tags": [
       "concentração"
     ]
@@ -1294,7 +1306,7 @@
     "source_ids": [
       "phb-2014"
     ],
-    "source_page": null,
+    "source_page": 257,
     "tags": [
       "ritual"
     ]
@@ -1329,7 +1341,7 @@
     "source_ids": [
       "phb-2014"
     ],
-    "source_page": null,
+    "source_page": 257,
     "tags": [
       "concentração"
     ]
@@ -1369,7 +1381,7 @@
     "source_ids": [
       "phb-2014"
     ],
-    "source_page": null,
+    "source_page": 259,
     "tags": [
       "dano"
     ]
@@ -1404,7 +1416,7 @@
     "source_ids": [
       "phb-2014"
     ],
-    "source_page": null,
+    "source_page": 260,
     "tags": []
   },
   {
@@ -1436,7 +1448,7 @@
     "source_ids": [
       "phb-2014"
     ],
-    "source_page": null,
+    "source_page": 260,
     "tags": []
   },
   {
@@ -1474,7 +1486,7 @@
     "source_ids": [
       "phb-2014"
     ],
-    "source_page": null,
+    "source_page": 261,
     "tags": [
       "concentração",
       "dano"
@@ -1511,7 +1523,7 @@
     "source_ids": [
       "phb-2014"
     ],
-    "source_page": null,
+    "source_page": 263,
     "tags": []
   },
   {
@@ -1545,7 +1557,7 @@
     "source_ids": [
       "phb-2014"
     ],
-    "source_page": null,
+    "source_page": 264,
     "tags": [
       "concentração"
     ]
@@ -1585,7 +1597,7 @@
     "source_ids": [
       "phb-2014"
     ],
-    "source_page": null,
+    "source_page": 264,
     "tags": [
       "dano",
       "concentração"
@@ -1620,8 +1632,10 @@
     "source_ids": [
       "phb-2014"
     ],
-    "source_page": null,
-    "tags": []
+    "source_page": 267,
+    "tags": [
+      "cura"
+    ]
   },
   {
     "id": "protection-from-poison",
@@ -1646,17 +1660,18 @@
     "attack_type": null,
     "damage": null,
     "healing": null,
-    "conditions": [
-      "poisoned"
-    ],
+    "conditions": [],
     "upcast": null,
     "scaling": null,
     "source_id": "phb-2014",
     "source_ids": [
       "phb-2014"
     ],
-    "source_page": null,
-    "tags": []
+    "source_page": 270,
+    "tags": [],
+    "conditions_removed": [
+      "poisoned"
+    ]
   },
   {
     "id": "ray-of-enfeeblement",
@@ -1688,7 +1703,7 @@
     "source_ids": [
       "phb-2014"
     ],
-    "source_page": null,
+    "source_page": 271,
     "tags": [
       "concentração"
     ]
@@ -1724,7 +1739,7 @@
     "source_ids": [
       "phb-2014"
     ],
-    "source_page": null,
+    "source_page": 272,
     "tags": []
   },
   {
@@ -1761,7 +1776,7 @@
     "source_ids": [
       "phb-2014"
     ],
-    "source_page": null,
+    "source_page": 273,
     "tags": [
       "dano"
     ]
@@ -1797,7 +1812,7 @@
     "source_ids": [
       "phb-2014"
     ],
-    "source_page": null,
+    "source_page": 274,
     "tags": []
   },
   {
@@ -1835,7 +1850,7 @@
     "source_ids": [
       "phb-2014"
     ],
-    "source_page": null,
+    "source_page": 275,
     "tags": [
       "dano"
     ]
@@ -1872,7 +1887,7 @@
     "source_ids": [
       "phb-2014"
     ],
-    "source_page": null,
+    "source_page": 275,
     "tags": [
       "concentração",
       "ritual"
@@ -1909,7 +1924,7 @@
     "source_ids": [
       "phb-2014"
     ],
-    "source_page": null,
+    "source_page": 277,
     "tags": [
       "concentração"
     ]
@@ -1949,7 +1964,7 @@
     "source_ids": [
       "phb-2014"
     ],
-    "source_page": null,
+    "source_page": 277,
     "tags": [
       "dano",
       "concentração"
@@ -1989,7 +2004,7 @@
     "source_ids": [
       "phb-2014"
     ],
-    "source_page": null,
+    "source_page": 278,
     "tags": [
       "dano"
     ]
@@ -2024,7 +2039,7 @@
     "source_ids": [
       "phb-2014"
     ],
-    "source_page": null,
+    "source_page": 279,
     "tags": [
       "concentração"
     ]
@@ -2060,7 +2075,7 @@
     "source_ids": [
       "phb-2014"
     ],
-    "source_page": null,
+    "source_page": 287,
     "tags": []
   },
   {
@@ -2096,7 +2111,7 @@
     "source_ids": [
       "phb-2014"
     ],
-    "source_page": null,
+    "source_page": 287,
     "tags": [
       "concentração"
     ]
@@ -2131,7 +2146,7 @@
     "source_ids": [
       "phb-2014"
     ],
-    "source_page": null,
+    "source_page": 289,
     "tags": []
   },
   {
@@ -2169,7 +2184,7 @@
     "source_ids": [
       "xanathar-2017"
     ],
-    "source_page": null,
+    "source_page": 150,
     "tags": [
       "dano"
     ]
@@ -2209,7 +2224,7 @@
     "source_ids": [
       "xanathar-2017"
     ],
-    "source_page": null,
+    "source_page": 154,
     "tags": [
       "dano",
       "concentração"
@@ -2250,7 +2265,7 @@
     "source_ids": [
       "xanathar-2017"
     ],
-    "source_page": null,
+    "source_page": 154,
     "tags": [
       "dano",
       "concentração"
@@ -2285,7 +2300,7 @@
     "source_ids": [
       "xanathar-2017"
     ],
-    "source_page": null,
+    "source_page": 154,
     "tags": [
       "concentração"
     ]
@@ -2320,9 +2335,10 @@
     "source_ids": [
       "xanathar-2017"
     ],
-    "source_page": null,
+    "source_page": 157,
     "tags": [
-      "concentração"
+      "concentração",
+      "cura"
     ]
   },
   {
@@ -2362,7 +2378,7 @@
     "source_ids": [
       "xanathar-2017"
     ],
-    "source_page": null,
+    "source_page": 161,
     "tags": [
       "dano",
       "concentração"
@@ -2401,7 +2417,7 @@
     "source_ids": [
       "xanathar-2017"
     ],
-    "source_page": null,
+    "source_page": 162,
     "tags": [
       "dano",
       "concentração"
@@ -2439,7 +2455,7 @@
     "source_ids": [
       "xanathar-2017"
     ],
-    "source_page": null,
+    "source_page": 163,
     "tags": []
   },
   {
@@ -2476,7 +2492,7 @@
     "source_ids": [
       "xanathar-2017"
     ],
-    "source_page": null,
+    "source_page": 164,
     "tags": [
       "dano",
       "concentração"
@@ -2512,7 +2528,7 @@
     "source_ids": [
       "xanathar-2017"
     ],
-    "source_page": null,
+    "source_page": 165,
     "tags": [
       "concentração",
       "ritual"
@@ -2553,7 +2569,7 @@
     "source_ids": [
       "xanathar-2017"
     ],
-    "source_page": null,
+    "source_page": 165,
     "tags": [
       "dano"
     ]
@@ -2589,7 +2605,7 @@
     "source_ids": [
       "xanathar-2017"
     ],
-    "source_page": null,
+    "source_page": 170,
     "tags": [
       "concentração"
     ]
@@ -2625,7 +2641,7 @@
     "source_ids": [
       "tasha-2020"
     ],
-    "source_page": null,
+    "source_page": 109,
     "tags": [
       "concentração"
     ]
@@ -2663,7 +2679,7 @@
     "source_ids": [
       "tasha-2020"
     ],
-    "source_page": null,
+    "source_page": 115,
     "tags": [
       "dano"
     ]
@@ -2699,7 +2715,7 @@
     "source_ids": [
       "wildemount-2020"
     ],
-    "source_page": null,
+    "source_page": 186,
     "tags": []
   },
   {
@@ -2733,7 +2749,7 @@
     "source_ids": [
       "wildemount-2020"
     ],
-    "source_page": null,
+    "source_page": 187,
     "tags": []
   },
   {
@@ -2765,7 +2781,7 @@
     "source_ids": [
       "wildemount-2020"
     ],
-    "source_page": null,
+    "source_page": 190,
     "tags": [
       "concentração",
       "ritual"
@@ -2802,7 +2818,7 @@
     "source_ids": [
       "strixhaven-2021"
     ],
-    "source_page": null,
+    "source_page": 37,
     "tags": []
   },
   {
@@ -2838,7 +2854,7 @@
     "source_ids": [
       "strixhaven-2021"
     ],
-    "source_page": null,
+    "source_page": 37,
     "tags": [
       "dano",
       "concentração"
@@ -2874,7 +2890,7 @@
     "source_ids": [
       "strixhaven-2021"
     ],
-    "source_page": null,
+    "source_page": 38,
     "tags": []
   },
   {
@@ -2912,9 +2928,10 @@
     "source_ids": [
       "strixhaven-2021"
     ],
-    "source_page": null,
+    "source_page": 38,
     "tags": [
-      "dano"
+      "dano",
+      "cura"
     ]
   },
   {
@@ -2947,7 +2964,7 @@
     "source_ids": [
       "fizban-2021"
     ],
-    "source_page": null,
+    "source_page": 20,
     "tags": [
       "concentração"
     ]
@@ -2986,7 +3003,7 @@
     "source_ids": [
       "fizban-2021"
     ],
-    "source_page": null,
+    "source_page": 21,
     "tags": [
       "dano"
     ]
@@ -3022,7 +3039,7 @@
     "source_ids": [
       "acquisitions-incorporated-2019"
     ],
-    "source_page": null,
+    "source_page": 76,
     "tags": []
   },
   {
@@ -3056,7 +3073,7 @@
     "source_ids": [
       "acquisitions-incorporated-2019"
     ],
-    "source_page": null,
+    "source_page": 76,
     "tags": []
   },
   {
@@ -3090,7 +3107,9 @@
       "lost-lab-2019"
     ],
     "source_page": null,
-    "tags": []
+    "tags": [
+      "concentração"
+    ]
   },
   {
     "id": "air-bubble",
@@ -3197,7 +3216,7 @@
     "source_ids": [
       "book-many-things-2023"
     ],
-    "source_page": null,
+    "source_page": 50,
     "tags": [
       "dano"
     ]
