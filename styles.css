@@ -149,3 +149,28 @@ kbd { padding: 3px 7px; border: 1px solid var(--border); border-radius: 6px; col
   .site-footer { width: min(100% - 28px,1040px); align-items: flex-start; justify-content: center; flex-direction: column; padding: 15px 0; gap: 5px; }
 }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; } }
+
+
+/* Metadados de condições e categorias da magia. */
+.condition-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 235px), 1fr));
+  gap: 9px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.condition-item {
+  min-width: 0;
+  padding: 12px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--surface-soft);
+}
+.condition-item strong { display: block; color: var(--text); font-size: 12px; }
+.condition-item p { margin: 6px 0 0; color: var(--muted); font-size: 11px; line-height: 1.6; }
+.tag-list { display: flex; flex-wrap: wrap; gap: 7px; }
+.pill.flag { color: #d8e4f3; background: rgba(164,179,198,.13); }
+@media (max-width: 480px) {
+  .condition-list { grid-template-columns: 1fr; }
+}
