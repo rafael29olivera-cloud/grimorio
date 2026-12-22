@@ -5577,7 +5577,7 @@
   {
     "spell_id": "burning-hands",
     "class_id": "monk",
-    "type": "special_access",
+    "type": "subclass_option",
     "subclass_id": "four-elements",
     "feature_name": "Golpe Cinzento",
     "source_id": "phb-2014",
@@ -5587,7 +5587,7 @@
   {
     "spell_id": "thunderwave",
     "class_id": "monk",
-    "type": "special_access",
+    "type": "subclass_option",
     "subclass_id": "four-elements",
     "feature_name": "Punhos das Quatro Trovoadas",
     "source_id": "phb-2014",
@@ -12029,7 +12029,7 @@
     "type": "subclass_option",
     "subclass_id": "four-elements",
     "feature_name": "Investida dos Espíritos do Vento",
-    "minimum_level": 6,
+    "minimum_level": 3,
     "source_id": "phb-2014",
     "note": "Disciplina elemental; custa 2 pontos de ki."
   },
@@ -15026,7 +15026,7 @@
     "type": "class_list"
   },
   {
-    "spell_id": "crusader-s-mantle",
+    "spell_id": "crusaders-mantle",
     "class_id": "paladin",
     "type": "class_list"
   },
@@ -15251,12 +15251,12 @@
     "type": "class_list"
   },
   {
-    "spell_id": "leomund-s-tiny-hut",
+    "spell_id": "leomunds-tiny-hut",
     "class_id": "bard",
     "type": "class_list"
   },
   {
-    "spell_id": "leomund-s-tiny-hut",
+    "spell_id": "leomunds-tiny-hut",
     "class_id": "wizard",
     "type": "class_list"
   },
@@ -15701,12 +15701,12 @@
     "type": "class_list"
   },
   {
-    "spell_id": "melf-s-minute-meteors",
+    "spell_id": "melfs-minute-meteors",
     "class_id": "sorcerer",
     "type": "class_list"
   },
   {
-    "spell_id": "melf-s-minute-meteors",
+    "spell_id": "melfs-minute-meteors",
     "class_id": "wizard",
     "type": "class_list"
   },
@@ -15951,27 +15951,27 @@
     "type": "class_list"
   },
   {
-    "spell_id": "ashardalon-s-stride",
+    "spell_id": "ashardalons-stride",
     "class_id": "artificer",
     "type": "class_list"
   },
   {
-    "spell_id": "ashardalon-s-stride",
+    "spell_id": "ashardalons-stride",
     "class_id": "ranger",
     "type": "class_list"
   },
   {
-    "spell_id": "ashardalon-s-stride",
+    "spell_id": "ashardalons-stride",
     "class_id": "sorcerer",
     "type": "class_list"
   },
   {
-    "spell_id": "ashardalon-s-stride",
+    "spell_id": "ashardalons-stride",
     "class_id": "wizard",
     "type": "class_list"
   },
   {
-    "spell_id": "galder-s-tower",
+    "spell_id": "galders-tower",
     "class_id": "wizard",
     "type": "class_list"
   },
@@ -16176,7 +16176,7 @@
     "note": "Sempre preparadas; não contam no limite de magias preparadas."
   },
   {
-    "spell_id": "crusader-s-mantle",
+    "spell_id": "crusaders-mantle",
     "class_id": "cleric",
     "type": "always_prepared",
     "subclass_id": "war",
@@ -16286,7 +16286,7 @@
     "note": "Sempre preparadas; não contam no limite de magias preparadas."
   },
   {
-    "spell_id": "leomund-s-tiny-hut",
+    "spell_id": "leomunds-tiny-hut",
     "class_id": "cleric",
     "type": "always_prepared",
     "subclass_id": "twilight-domain",
@@ -16417,16 +16417,6 @@
   },
   {
     "spell_id": "protection-from-energy",
-    "class_id": "druid",
-    "type": "subclass_option",
-    "subclass_id": "land",
-    "feature_name": "Círculo da Terra — Deserto",
-    "minimum_level": 5,
-    "source_id": "phb-2014",
-    "note": "As duas magias do terreno escolhido ficam sempre preparadas."
-  },
-  {
-    "spell_id": "wind-wall",
     "class_id": "druid",
     "type": "subclass_option",
     "subclass_id": "land",
@@ -17320,16 +17310,16 @@
     "class_id": "warlock",
     "type": "special_access",
     "feature_name": "Invocação Livro dos Segredos Antigos",
-    "minimum_level": 3,
+    "minimum_level": 5,
     "source_id": "phb-2014",
     "note": "Apenas magias com a propriedade Ritual; devem ser copiadas para o Livro das Sombras conforme as regras da invocação."
   },
   {
-    "spell_id": "leomund-s-tiny-hut",
+    "spell_id": "leomunds-tiny-hut",
     "class_id": "warlock",
     "type": "special_access",
     "feature_name": "Invocação Livro dos Segredos Antigos",
-    "minimum_level": 3,
+    "minimum_level": 5,
     "source_id": "phb-2014",
     "note": "Apenas magias com a propriedade Ritual; devem ser copiadas para o Livro das Sombras conforme as regras da invocação."
   },
@@ -17338,7 +17328,7 @@
     "class_id": "warlock",
     "type": "special_access",
     "feature_name": "Invocação Livro dos Segredos Antigos",
-    "minimum_level": 3,
+    "minimum_level": 5,
     "source_id": "phb-2014",
     "note": "Apenas magias com a propriedade Ritual; devem ser copiadas para o Livro das Sombras conforme as regras da invocação."
   },
@@ -17347,7 +17337,7 @@
     "class_id": "warlock",
     "type": "special_access",
     "feature_name": "Invocação Livro dos Segredos Antigos",
-    "minimum_level": 3,
+    "minimum_level": 5,
     "source_id": "phb-2014",
     "note": "Apenas magias com a propriedade Ritual; devem ser copiadas para o Livro das Sombras conforme as regras da invocação."
   },
@@ -17356,7 +17346,7 @@
     "class_id": "warlock",
     "type": "special_access",
     "feature_name": "Invocação Livro dos Segredos Antigos",
-    "minimum_level": 3,
+    "minimum_level": 5,
     "source_id": "phb-2014",
     "note": "Apenas magias com a propriedade Ritual; devem ser copiadas para o Livro das Sombras conforme as regras da invocação."
   },
@@ -17365,7 +17355,7 @@
     "class_id": "warlock",
     "type": "special_access",
     "feature_name": "Invocação Livro dos Segredos Antigos",
-    "minimum_level": 3,
+    "minimum_level": 5,
     "source_id": "phb-2014",
     "note": "Apenas magias com a propriedade Ritual; devem ser copiadas para o Livro das Sombras conforme as regras da invocação."
   },
@@ -17598,7 +17588,7 @@
     "note": "O Colégio do Conhecimento recebe duas escolhas adicionais no 6º nível."
   },
   {
-    "spell_id": "crusader-s-mantle",
+    "spell_id": "crusaders-mantle",
     "class_id": "bard",
     "type": "special_access",
     "feature_name": "Segredos Mágicos",
@@ -17607,7 +17597,7 @@
     "note": "O Bardo pode escolher magia de qualquer lista de classe cujo círculo consiga conjurar; ela passa a contar como magia de Bardo."
   },
   {
-    "spell_id": "crusader-s-mantle",
+    "spell_id": "crusaders-mantle",
     "class_id": "bard",
     "type": "special_access",
     "subclass_id": "lore",
@@ -17845,7 +17835,7 @@
     "note": "O Colégio do Conhecimento recebe duas escolhas adicionais no 6º nível."
   },
   {
-    "spell_id": "leomund-s-tiny-hut",
+    "spell_id": "leomunds-tiny-hut",
     "class_id": "bard",
     "type": "special_access",
     "feature_name": "Segredos Mágicos",
@@ -17854,7 +17844,7 @@
     "note": "O Bardo pode escolher magia de qualquer lista de classe cujo círculo consiga conjurar; ela passa a contar como magia de Bardo."
   },
   {
-    "spell_id": "leomund-s-tiny-hut",
+    "spell_id": "leomunds-tiny-hut",
     "class_id": "bard",
     "type": "special_access",
     "subclass_id": "lore",
@@ -18415,7 +18405,7 @@
     "note": "O Colégio do Conhecimento recebe duas escolhas adicionais no 6º nível."
   },
   {
-    "spell_id": "melf-s-minute-meteors",
+    "spell_id": "melfs-minute-meteors",
     "class_id": "bard",
     "type": "special_access",
     "feature_name": "Segredos Mágicos",
@@ -18424,7 +18414,7 @@
     "note": "O Bardo pode escolher magia de qualquer lista de classe cujo círculo consiga conjurar; ela passa a contar como magia de Bardo."
   },
   {
-    "spell_id": "melf-s-minute-meteors",
+    "spell_id": "melfs-minute-meteors",
     "class_id": "bard",
     "type": "special_access",
     "subclass_id": "lore",
@@ -18738,7 +18728,7 @@
     "note": "O Colégio do Conhecimento recebe duas escolhas adicionais no 6º nível."
   },
   {
-    "spell_id": "ashardalon-s-stride",
+    "spell_id": "ashardalons-stride",
     "class_id": "bard",
     "type": "special_access",
     "feature_name": "Segredos Mágicos",
@@ -18747,7 +18737,7 @@
     "note": "O Bardo pode escolher magia de qualquer lista de classe cujo círculo consiga conjurar; ela passa a contar como magia de Bardo."
   },
   {
-    "spell_id": "ashardalon-s-stride",
+    "spell_id": "ashardalons-stride",
     "class_id": "bard",
     "type": "special_access",
     "subclass_id": "lore",
@@ -18757,7 +18747,7 @@
     "note": "O Colégio do Conhecimento recebe duas escolhas adicionais no 6º nível."
   },
   {
-    "spell_id": "galder-s-tower",
+    "spell_id": "galders-tower",
     "class_id": "bard",
     "type": "special_access",
     "feature_name": "Segredos Mágicos",
@@ -18766,7 +18756,7 @@
     "note": "O Bardo pode escolher magia de qualquer lista de classe cujo círculo consiga conjurar; ela passa a contar como magia de Bardo."
   },
   {
-    "spell_id": "galder-s-tower",
+    "spell_id": "galders-tower",
     "class_id": "bard",
     "type": "special_access",
     "subclass_id": "lore",
@@ -19056,7 +19046,7 @@
     "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Ilusão ou Encantamento; escolhas livres seguem os níveis da subclasse."
   },
   {
-    "spell_id": "leomund-s-tiny-hut",
+    "spell_id": "leomunds-tiny-hut",
     "class_id": "fighter",
     "type": "special_access",
     "subclass_id": "eldritch-knight",
@@ -19066,7 +19056,7 @@
     "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Abjuração ou Evocação; escolhas livres seguem os níveis da subclasse."
   },
   {
-    "spell_id": "leomund-s-tiny-hut",
+    "spell_id": "leomunds-tiny-hut",
     "class_id": "rogue",
     "type": "special_access",
     "subclass_id": "arcane-trickster",
@@ -19456,7 +19446,7 @@
     "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Ilusão ou Encantamento; escolhas livres seguem os níveis da subclasse."
   },
   {
-    "spell_id": "melf-s-minute-meteors",
+    "spell_id": "melfs-minute-meteors",
     "class_id": "fighter",
     "type": "special_access",
     "subclass_id": "eldritch-knight",
@@ -19466,7 +19456,7 @@
     "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Abjuração ou Evocação; escolhas livres seguem os níveis da subclasse."
   },
   {
-    "spell_id": "melf-s-minute-meteors",
+    "spell_id": "melfs-minute-meteors",
     "class_id": "rogue",
     "type": "special_access",
     "subclass_id": "arcane-trickster",
@@ -19776,7 +19766,7 @@
     "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Ilusão ou Encantamento; escolhas livres seguem os níveis da subclasse."
   },
   {
-    "spell_id": "ashardalon-s-stride",
+    "spell_id": "ashardalons-stride",
     "class_id": "fighter",
     "type": "special_access",
     "subclass_id": "eldritch-knight",
@@ -19786,7 +19776,7 @@
     "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Abjuração ou Evocação; escolhas livres seguem os níveis da subclasse."
   },
   {
-    "spell_id": "ashardalon-s-stride",
+    "spell_id": "ashardalons-stride",
     "class_id": "rogue",
     "type": "special_access",
     "subclass_id": "arcane-trickster",
@@ -19796,7 +19786,7 @@
     "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Ilusão ou Encantamento; escolhas livres seguem os níveis da subclasse."
   },
   {
-    "spell_id": "galder-s-tower",
+    "spell_id": "galders-tower",
     "class_id": "fighter",
     "type": "special_access",
     "subclass_id": "eldritch-knight",
@@ -19806,7 +19796,7 @@
     "note": "Da lista de Mago; a escolha de 3º círculo no 13º nível deve ser de Abjuração ou Evocação; escolhas livres seguem os níveis da subclasse."
   },
   {
-    "spell_id": "galder-s-tower",
+    "spell_id": "galders-tower",
     "class_id": "rogue",
     "type": "special_access",
     "subclass_id": "arcane-trickster",
@@ -20342,7 +20332,7 @@
     "class_id": "druid",
     "type": "subclass_option",
     "subclass_id": "land",
-    "feature_name": "Círculo da Terra — Costa",
+    "feature_name": "Círculo da Terra — Litoral",
     "minimum_level": 7,
     "source_id": "phb-2014",
     "note": "Fica sempre preparada se o terreno escolhido para o Círculo da Terra for Costa."
@@ -20698,16 +20688,6 @@
     "note": "A magia entra nas opções da lista expandida do patrono, mas não é automaticamente conhecida."
   },
   {
-    "spell_id": "evards-black-tentacles",
-    "class_id": "warlock",
-    "type": "expanded_list",
-    "subclass_id": "fathomless",
-    "feature_name": "Lista Expandida do Patrono",
-    "minimum_level": 7,
-    "source_id": "tasha-2020",
-    "note": "A magia entra nas opções da lista expandida do patrono, mas não é automaticamente conhecida."
-  },
-  {
     "spell_id": "fabricate",
     "class_id": "wizard",
     "type": "class_list"
@@ -20874,7 +20854,7 @@
     "class_id": "druid",
     "type": "subclass_option",
     "subclass_id": "land",
-    "feature_name": "Círculo da Terra — Costa",
+    "feature_name": "Círculo da Terra — Litoral",
     "minimum_level": 7,
     "source_id": "phb-2014",
     "note": "Fica sempre preparada se o terreno escolhido para o Círculo da Terra for Costa."
@@ -22470,7 +22450,7 @@
     "class_id": "druid",
     "type": "subclass_option",
     "subclass_id": "land",
-    "feature_name": "Círculo da Terra — Costa",
+    "feature_name": "Círculo da Terra — Litoral",
     "minimum_level": 9,
     "source_id": "phb-2014",
     "note": "Fica sempre preparada quando o terreno escolhido for Costa."
@@ -23798,7 +23778,7 @@
     "class_id": "druid",
     "type": "subclass_option",
     "subclass_id": "land",
-    "feature_name": "Círculo da Terra — Costa",
+    "feature_name": "Círculo da Terra — Litoral",
     "minimum_level": 9,
     "source_id": "phb-2014",
     "note": "Fica sempre preparada quando o terreno escolhido for Costa."
@@ -24354,30 +24334,30 @@
   {
     "spell_id": "cone-of-cold",
     "class_id": "monk",
-    "type": "special_access",
+    "type": "subclass_option",
     "subclass_id": "four-elements",
     "feature_name": "Sopro do Inverno",
-    "minimum_level": 11,
+    "minimum_level": 17,
     "source_id": "phb-2014",
     "note": "Disciplina do Caminho dos Quatro Elementos. Custa 6 pontos de ki para conjurar Cone de Frio."
   },
   {
-    "spell_id": "wall-of-stone",
+    "spell_id": "stoneskin",
     "class_id": "monk",
-    "type": "special_access",
+    "type": "subclass_option",
     "subclass_id": "four-elements",
     "feature_name": "Defesa da Montanha Eterna",
-    "minimum_level": 11,
+    "minimum_level": 17,
     "source_id": "phb-2014",
-    "note": "Disciplina do Caminho dos Quatro Elementos. Custa 6 pontos de ki para conjurar Muralha de Pedra."
+    "note": "Disciplina do Caminho dos Quatro Elementos. Custa 5 pontos de ki para conjurar Pele de Pedra, afetando apenas você."
   },
   {
     "spell_id": "wall-of-fire",
     "class_id": "monk",
-    "type": "special_access",
+    "type": "subclass_option",
     "subclass_id": "four-elements",
     "feature_name": "Rio de Chamas Famintas",
-    "minimum_level": 11,
+    "minimum_level": 17,
     "source_id": "phb-2014",
     "note": "Disciplina do Caminho dos Quatro Elementos; custa 5 pontos de ki para conjurar Muralha de Fogo."
   },
@@ -27782,5 +27762,678 @@
     "minimum_level": 17,
     "source_id": "wildemount-2020",
     "note": "Opção de Dunamancia para Cronurgista ou Graviturgo, sujeita à permissão do Mestre; Mago de 17º nível já possui acesso ao 9º círculo."
+  },
+  {
+    "spell_id": "beast-sense",
+    "class_id": "barbarian",
+    "type": "special_access",
+    "subclass_id": "totem-warrior",
+    "feature_name": "Buscador Espiritual",
+    "minimum_level": 3,
+    "source_id": "phb-2014",
+    "note": "O Guerreiro Totêmico pode conjurar Sentido da Besta como ritual, sem gastar espaço de magia, pela característica Buscador Espiritual."
+  },
+  {
+    "spell_id": "commune-with-nature",
+    "class_id": "barbarian",
+    "type": "special_access",
+    "subclass_id": "totem-warrior",
+    "feature_name": "Andarilho Espiritual",
+    "minimum_level": 10,
+    "source_id": "phb-2014",
+    "note": "No 10º nível, a característica Andarilho Espiritual permite conjurar Comunhão com a Natureza como ritual."
+  },
+  {
+    "spell_id": "guidance",
+    "class_id": "sorcerer",
+    "type": "subclass_option",
+    "subclass_id": "divine-soul",
+    "feature_name": "Magia Divina",
+    "minimum_level": 1,
+    "source_id": "xanathar-2017",
+    "note": "Ao aprender ou substituir uma magia de Feiticeiro, a Alma Divina pode escolhê-la da lista de Clérigo; ela passa a contar como magia de Feiticeiro."
+  },
+  {
+    "spell_id": "resistance",
+    "class_id": "sorcerer",
+    "type": "subclass_option",
+    "subclass_id": "divine-soul",
+    "feature_name": "Magia Divina",
+    "minimum_level": 1,
+    "source_id": "xanathar-2017",
+    "note": "Ao aprender ou substituir uma magia de Feiticeiro, a Alma Divina pode escolhê-la da lista de Clérigo; ela passa a contar como magia de Feiticeiro."
+  },
+  {
+    "spell_id": "sacred-flame",
+    "class_id": "sorcerer",
+    "type": "subclass_option",
+    "subclass_id": "divine-soul",
+    "feature_name": "Magia Divina",
+    "minimum_level": 1,
+    "source_id": "xanathar-2017",
+    "note": "Ao aprender ou substituir uma magia de Feiticeiro, a Alma Divina pode escolhê-la da lista de Clérigo; ela passa a contar como magia de Feiticeiro."
+  },
+  {
+    "spell_id": "spare-the-dying",
+    "class_id": "sorcerer",
+    "type": "subclass_option",
+    "subclass_id": "divine-soul",
+    "feature_name": "Magia Divina",
+    "minimum_level": 1,
+    "source_id": "xanathar-2017",
+    "note": "Ao aprender ou substituir uma magia de Feiticeiro, a Alma Divina pode escolhê-la da lista de Clérigo; ela passa a contar como magia de Feiticeiro."
+  },
+  {
+    "spell_id": "thaumaturgy",
+    "class_id": "sorcerer",
+    "type": "subclass_option",
+    "subclass_id": "divine-soul",
+    "feature_name": "Magia Divina",
+    "minimum_level": 1,
+    "source_id": "xanathar-2017",
+    "note": "Ao aprender ou substituir uma magia de Feiticeiro, a Alma Divina pode escolhê-la da lista de Clérigo; ela passa a contar como magia de Feiticeiro."
+  },
+  {
+    "spell_id": "toll-the-dead",
+    "class_id": "sorcerer",
+    "type": "subclass_option",
+    "subclass_id": "divine-soul",
+    "feature_name": "Magia Divina",
+    "minimum_level": 1,
+    "source_id": "xanathar-2017",
+    "note": "Ao aprender ou substituir uma magia de Feiticeiro, a Alma Divina pode escolhê-la da lista de Clérigo; ela passa a contar como magia de Feiticeiro."
+  },
+  {
+    "spell_id": "word-of-radiance",
+    "class_id": "sorcerer",
+    "type": "subclass_option",
+    "subclass_id": "divine-soul",
+    "feature_name": "Magia Divina",
+    "minimum_level": 1,
+    "source_id": "xanathar-2017",
+    "note": "Ao aprender ou substituir uma magia de Feiticeiro, a Alma Divina pode escolhê-la da lista de Clérigo; ela passa a contar como magia de Feiticeiro."
+  },
+  {
+    "spell_id": "aid",
+    "class_id": "sorcerer",
+    "type": "subclass_option",
+    "subclass_id": "divine-soul",
+    "feature_name": "Magia Divina",
+    "minimum_level": 3,
+    "source_id": "xanathar-2017",
+    "note": "Ao aprender ou substituir uma magia de Feiticeiro, a Alma Divina pode escolhê-la da lista de Clérigo; ela passa a contar como magia de Feiticeiro."
+  },
+  {
+    "spell_id": "augury",
+    "class_id": "sorcerer",
+    "type": "subclass_option",
+    "subclass_id": "divine-soul",
+    "feature_name": "Magia Divina",
+    "minimum_level": 3,
+    "source_id": "xanathar-2017",
+    "note": "Ao aprender ou substituir uma magia de Feiticeiro, a Alma Divina pode escolhê-la da lista de Clérigo; ela passa a contar como magia de Feiticeiro."
+  },
+  {
+    "spell_id": "calm-emotions",
+    "class_id": "sorcerer",
+    "type": "subclass_option",
+    "subclass_id": "divine-soul",
+    "feature_name": "Magia Divina",
+    "minimum_level": 3,
+    "source_id": "xanathar-2017",
+    "note": "Ao aprender ou substituir uma magia de Feiticeiro, a Alma Divina pode escolhê-la da lista de Clérigo; ela passa a contar como magia de Feiticeiro."
+  },
+  {
+    "spell_id": "continual-flame",
+    "class_id": "sorcerer",
+    "type": "subclass_option",
+    "subclass_id": "divine-soul",
+    "feature_name": "Magia Divina",
+    "minimum_level": 3,
+    "source_id": "xanathar-2017",
+    "note": "Ao aprender ou substituir uma magia de Feiticeiro, a Alma Divina pode escolhê-la da lista de Clérigo; ela passa a contar como magia de Feiticeiro."
+  },
+  {
+    "spell_id": "find-traps",
+    "class_id": "sorcerer",
+    "type": "subclass_option",
+    "subclass_id": "divine-soul",
+    "feature_name": "Magia Divina",
+    "minimum_level": 3,
+    "source_id": "xanathar-2017",
+    "note": "Ao aprender ou substituir uma magia de Feiticeiro, a Alma Divina pode escolhê-la da lista de Clérigo; ela passa a contar como magia de Feiticeiro."
+  },
+  {
+    "spell_id": "gentle-repose",
+    "class_id": "sorcerer",
+    "type": "subclass_option",
+    "subclass_id": "divine-soul",
+    "feature_name": "Magia Divina",
+    "minimum_level": 3,
+    "source_id": "xanathar-2017",
+    "note": "Ao aprender ou substituir uma magia de Feiticeiro, a Alma Divina pode escolhê-la da lista de Clérigo; ela passa a contar como magia de Feiticeiro."
+  },
+  {
+    "spell_id": "lesser-restoration",
+    "class_id": "sorcerer",
+    "type": "subclass_option",
+    "subclass_id": "divine-soul",
+    "feature_name": "Magia Divina",
+    "minimum_level": 3,
+    "source_id": "xanathar-2017",
+    "note": "Ao aprender ou substituir uma magia de Feiticeiro, a Alma Divina pode escolhê-la da lista de Clérigo; ela passa a contar como magia de Feiticeiro."
+  },
+  {
+    "spell_id": "locate-object",
+    "class_id": "sorcerer",
+    "type": "subclass_option",
+    "subclass_id": "divine-soul",
+    "feature_name": "Magia Divina",
+    "minimum_level": 3,
+    "source_id": "xanathar-2017",
+    "note": "Ao aprender ou substituir uma magia de Feiticeiro, a Alma Divina pode escolhê-la da lista de Clérigo; ela passa a contar como magia de Feiticeiro."
+  },
+  {
+    "spell_id": "prayer-of-healing",
+    "class_id": "sorcerer",
+    "type": "subclass_option",
+    "subclass_id": "divine-soul",
+    "feature_name": "Magia Divina",
+    "minimum_level": 3,
+    "source_id": "xanathar-2017",
+    "note": "Ao aprender ou substituir uma magia de Feiticeiro, a Alma Divina pode escolhê-la da lista de Clérigo; ela passa a contar como magia de Feiticeiro."
+  },
+  {
+    "spell_id": "protection-from-poison",
+    "class_id": "sorcerer",
+    "type": "subclass_option",
+    "subclass_id": "divine-soul",
+    "feature_name": "Magia Divina",
+    "minimum_level": 3,
+    "source_id": "xanathar-2017",
+    "note": "Ao aprender ou substituir uma magia de Feiticeiro, a Alma Divina pode escolhê-la da lista de Clérigo; ela passa a contar como magia de Feiticeiro."
+  },
+  {
+    "spell_id": "silence",
+    "class_id": "sorcerer",
+    "type": "subclass_option",
+    "subclass_id": "divine-soul",
+    "feature_name": "Magia Divina",
+    "minimum_level": 3,
+    "source_id": "xanathar-2017",
+    "note": "Ao aprender ou substituir uma magia de Feiticeiro, a Alma Divina pode escolhê-la da lista de Clérigo; ela passa a contar como magia de Feiticeiro."
+  },
+  {
+    "spell_id": "spiritual-weapon",
+    "class_id": "sorcerer",
+    "type": "subclass_option",
+    "subclass_id": "divine-soul",
+    "feature_name": "Magia Divina",
+    "minimum_level": 3,
+    "source_id": "xanathar-2017",
+    "note": "Ao aprender ou substituir uma magia de Feiticeiro, a Alma Divina pode escolhê-la da lista de Clérigo; ela passa a contar como magia de Feiticeiro."
+  },
+  {
+    "spell_id": "warding-bond",
+    "class_id": "sorcerer",
+    "type": "subclass_option",
+    "subclass_id": "divine-soul",
+    "feature_name": "Magia Divina",
+    "minimum_level": 3,
+    "source_id": "xanathar-2017",
+    "note": "Ao aprender ou substituir uma magia de Feiticeiro, a Alma Divina pode escolhê-la da lista de Clérigo; ela passa a contar como magia de Feiticeiro."
+  },
+  {
+    "spell_id": "zone-of-truth",
+    "class_id": "sorcerer",
+    "type": "subclass_option",
+    "subclass_id": "divine-soul",
+    "feature_name": "Magia Divina",
+    "minimum_level": 3,
+    "source_id": "xanathar-2017",
+    "note": "Ao aprender ou substituir uma magia de Feiticeiro, a Alma Divina pode escolhê-la da lista de Clérigo; ela passa a contar como magia de Feiticeiro."
+  },
+  {
+    "spell_id": "borrowed-knowledge",
+    "class_id": "sorcerer",
+    "type": "subclass_option",
+    "subclass_id": "divine-soul",
+    "feature_name": "Magia Divina",
+    "minimum_level": 3,
+    "source_id": "xanathar-2017",
+    "note": "Ao aprender ou substituir uma magia de Feiticeiro, a Alma Divina pode escolhê-la da lista de Clérigo; ela passa a contar como magia de Feiticeiro."
+  },
+  {
+    "spell_id": "arcane-gate",
+    "class_id": "warlock",
+    "type": "special_access",
+    "feature_name": "Arcano Místico (6º círculo)",
+    "minimum_level": 11,
+    "source_id": "phb-2014",
+    "note": "No 11º nível, o Bruxo escolhe uma magia de 6º círculo da lista de Bruxo para seu Arcano Místico. É uma escolha, não uma magia concedida automaticamente."
+  },
+  {
+    "spell_id": "circle-of-death",
+    "class_id": "warlock",
+    "type": "special_access",
+    "feature_name": "Arcano Místico (6º círculo)",
+    "minimum_level": 11,
+    "source_id": "phb-2014",
+    "note": "No 11º nível, o Bruxo escolhe uma magia de 6º círculo da lista de Bruxo para seu Arcano Místico. É uma escolha, não uma magia concedida automaticamente."
+  },
+  {
+    "spell_id": "conjure-fey",
+    "class_id": "warlock",
+    "type": "special_access",
+    "feature_name": "Arcano Místico (6º círculo)",
+    "minimum_level": 11,
+    "source_id": "phb-2014",
+    "note": "No 11º nível, o Bruxo escolhe uma magia de 6º círculo da lista de Bruxo para seu Arcano Místico. É uma escolha, não uma magia concedida automaticamente."
+  },
+  {
+    "spell_id": "create-undead",
+    "class_id": "warlock",
+    "type": "special_access",
+    "feature_name": "Arcano Místico (6º círculo)",
+    "minimum_level": 11,
+    "source_id": "phb-2014",
+    "note": "No 11º nível, o Bruxo escolhe uma magia de 6º círculo da lista de Bruxo para seu Arcano Místico. É uma escolha, não uma magia concedida automaticamente."
+  },
+  {
+    "spell_id": "eyebite",
+    "class_id": "warlock",
+    "type": "special_access",
+    "feature_name": "Arcano Místico (6º círculo)",
+    "minimum_level": 11,
+    "source_id": "phb-2014",
+    "note": "No 11º nível, o Bruxo escolhe uma magia de 6º círculo da lista de Bruxo para seu Arcano Místico. É uma escolha, não uma magia concedida automaticamente."
+  },
+  {
+    "spell_id": "flesh-to-stone",
+    "class_id": "warlock",
+    "type": "special_access",
+    "feature_name": "Arcano Místico (6º círculo)",
+    "minimum_level": 11,
+    "source_id": "phb-2014",
+    "note": "No 11º nível, o Bruxo escolhe uma magia de 6º círculo da lista de Bruxo para seu Arcano Místico. É uma escolha, não uma magia concedida automaticamente."
+  },
+  {
+    "spell_id": "investiture-of-flame",
+    "class_id": "warlock",
+    "type": "special_access",
+    "feature_name": "Arcano Místico (6º círculo)",
+    "minimum_level": 11,
+    "source_id": "phb-2014",
+    "note": "No 11º nível, o Bruxo escolhe uma magia de 6º círculo da lista de Bruxo para seu Arcano Místico. É uma escolha, não uma magia concedida automaticamente."
+  },
+  {
+    "spell_id": "investiture-of-ice",
+    "class_id": "warlock",
+    "type": "special_access",
+    "feature_name": "Arcano Místico (6º círculo)",
+    "minimum_level": 11,
+    "source_id": "phb-2014",
+    "note": "No 11º nível, o Bruxo escolhe uma magia de 6º círculo da lista de Bruxo para seu Arcano Místico. É uma escolha, não uma magia concedida automaticamente."
+  },
+  {
+    "spell_id": "investiture-of-stone",
+    "class_id": "warlock",
+    "type": "special_access",
+    "feature_name": "Arcano Místico (6º círculo)",
+    "minimum_level": 11,
+    "source_id": "phb-2014",
+    "note": "No 11º nível, o Bruxo escolhe uma magia de 6º círculo da lista de Bruxo para seu Arcano Místico. É uma escolha, não uma magia concedida automaticamente."
+  },
+  {
+    "spell_id": "investiture-of-wind",
+    "class_id": "warlock",
+    "type": "special_access",
+    "feature_name": "Arcano Místico (6º círculo)",
+    "minimum_level": 11,
+    "source_id": "phb-2014",
+    "note": "No 11º nível, o Bruxo escolhe uma magia de 6º círculo da lista de Bruxo para seu Arcano Místico. É uma escolha, não uma magia concedida automaticamente."
+  },
+  {
+    "spell_id": "mass-suggestion",
+    "class_id": "warlock",
+    "type": "special_access",
+    "feature_name": "Arcano Místico (6º círculo)",
+    "minimum_level": 11,
+    "source_id": "phb-2014",
+    "note": "No 11º nível, o Bruxo escolhe uma magia de 6º círculo da lista de Bruxo para seu Arcano Místico. É uma escolha, não uma magia concedida automaticamente."
+  },
+  {
+    "spell_id": "mental-prison",
+    "class_id": "warlock",
+    "type": "special_access",
+    "feature_name": "Arcano Místico (6º círculo)",
+    "minimum_level": 11,
+    "source_id": "phb-2014",
+    "note": "No 11º nível, o Bruxo escolhe uma magia de 6º círculo da lista de Bruxo para seu Arcano Místico. É uma escolha, não uma magia concedida automaticamente."
+  },
+  {
+    "spell_id": "scatter",
+    "class_id": "warlock",
+    "type": "special_access",
+    "feature_name": "Arcano Místico (6º círculo)",
+    "minimum_level": 11,
+    "source_id": "phb-2014",
+    "note": "No 11º nível, o Bruxo escolhe uma magia de 6º círculo da lista de Bruxo para seu Arcano Místico. É uma escolha, não uma magia concedida automaticamente."
+  },
+  {
+    "spell_id": "soul-cage",
+    "class_id": "warlock",
+    "type": "special_access",
+    "feature_name": "Arcano Místico (6º círculo)",
+    "minimum_level": 11,
+    "source_id": "phb-2014",
+    "note": "No 11º nível, o Bruxo escolhe uma magia de 6º círculo da lista de Bruxo para seu Arcano Místico. É uma escolha, não uma magia concedida automaticamente."
+  },
+  {
+    "spell_id": "summon-fiend",
+    "class_id": "warlock",
+    "type": "special_access",
+    "feature_name": "Arcano Místico (6º círculo)",
+    "minimum_level": 11,
+    "source_id": "phb-2014",
+    "note": "No 11º nível, o Bruxo escolhe uma magia de 6º círculo da lista de Bruxo para seu Arcano Místico. É uma escolha, não uma magia concedida automaticamente."
+  },
+  {
+    "spell_id": "tashas-otherworldly-guise",
+    "class_id": "warlock",
+    "type": "special_access",
+    "feature_name": "Arcano Místico (6º círculo)",
+    "minimum_level": 11,
+    "source_id": "phb-2014",
+    "note": "No 11º nível, o Bruxo escolhe uma magia de 6º círculo da lista de Bruxo para seu Arcano Místico. É uma escolha, não uma magia concedida automaticamente."
+  },
+  {
+    "spell_id": "true-seeing",
+    "class_id": "warlock",
+    "type": "special_access",
+    "feature_name": "Arcano Místico (6º círculo)",
+    "minimum_level": 11,
+    "source_id": "phb-2014",
+    "note": "No 11º nível, o Bruxo escolhe uma magia de 6º círculo da lista de Bruxo para seu Arcano Místico. É uma escolha, não uma magia concedida automaticamente."
+  },
+  {
+    "spell_id": "etherealness",
+    "class_id": "warlock",
+    "type": "special_access",
+    "feature_name": "Arcano Místico (7º círculo)",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "No 13º nível, o Bruxo escolhe uma magia de 7º círculo da lista de Bruxo para seu Arcano Místico. É uma escolha, não uma magia concedida automaticamente."
+  },
+  {
+    "spell_id": "finger-of-death",
+    "class_id": "warlock",
+    "type": "special_access",
+    "feature_name": "Arcano Místico (7º círculo)",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "No 13º nível, o Bruxo escolhe uma magia de 7º círculo da lista de Bruxo para seu Arcano Místico. É uma escolha, não uma magia concedida automaticamente."
+  },
+  {
+    "spell_id": "forcecage",
+    "class_id": "warlock",
+    "type": "special_access",
+    "feature_name": "Arcano Místico (7º círculo)",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "No 13º nível, o Bruxo escolhe uma magia de 7º círculo da lista de Bruxo para seu Arcano Místico. É uma escolha, não uma magia concedida automaticamente."
+  },
+  {
+    "spell_id": "plane-shift",
+    "class_id": "warlock",
+    "type": "special_access",
+    "feature_name": "Arcano Místico (7º círculo)",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "No 13º nível, o Bruxo escolhe uma magia de 7º círculo da lista de Bruxo para seu Arcano Místico. É uma escolha, não uma magia concedida automaticamente."
+  },
+  {
+    "spell_id": "crown-of-stars",
+    "class_id": "warlock",
+    "type": "special_access",
+    "feature_name": "Arcano Místico (7º círculo)",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "No 13º nível, o Bruxo escolhe uma magia de 7º círculo da lista de Bruxo para seu Arcano Místico. É uma escolha, não uma magia concedida automaticamente."
+  },
+  {
+    "spell_id": "power-word-pain",
+    "class_id": "warlock",
+    "type": "special_access",
+    "feature_name": "Arcano Místico (7º círculo)",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "No 13º nível, o Bruxo escolhe uma magia de 7º círculo da lista de Bruxo para seu Arcano Místico. É uma escolha, não uma magia concedida automaticamente."
+  },
+  {
+    "spell_id": "dream-of-the-blue-veil",
+    "class_id": "warlock",
+    "type": "special_access",
+    "feature_name": "Arcano Místico (7º círculo)",
+    "minimum_level": 13,
+    "source_id": "phb-2014",
+    "note": "No 13º nível, o Bruxo escolhe uma magia de 7º círculo da lista de Bruxo para seu Arcano Místico. É uma escolha, não uma magia concedida automaticamente."
+  },
+  {
+    "spell_id": "demiplane",
+    "class_id": "warlock",
+    "type": "special_access",
+    "feature_name": "Arcano Místico (8º círculo)",
+    "minimum_level": 15,
+    "source_id": "phb-2014",
+    "note": "No 15º nível, o Bruxo escolhe uma magia de 8º círculo da lista de Bruxo para seu Arcano Místico. É uma escolha, não uma magia concedida automaticamente."
+  },
+  {
+    "spell_id": "dominate-monster",
+    "class_id": "warlock",
+    "type": "special_access",
+    "feature_name": "Arcano Místico (8º círculo)",
+    "minimum_level": 15,
+    "source_id": "phb-2014",
+    "note": "No 15º nível, o Bruxo escolhe uma magia de 8º círculo da lista de Bruxo para seu Arcano Místico. É uma escolha, não uma magia concedida automaticamente."
+  },
+  {
+    "spell_id": "feeblemind",
+    "class_id": "warlock",
+    "type": "special_access",
+    "feature_name": "Arcano Místico (8º círculo)",
+    "minimum_level": 15,
+    "source_id": "phb-2014",
+    "note": "No 15º nível, o Bruxo escolhe uma magia de 8º círculo da lista de Bruxo para seu Arcano Místico. É uma escolha, não uma magia concedida automaticamente."
+  },
+  {
+    "spell_id": "glibness",
+    "class_id": "warlock",
+    "type": "special_access",
+    "feature_name": "Arcano Místico (8º círculo)",
+    "minimum_level": 15,
+    "source_id": "phb-2014",
+    "note": "No 15º nível, o Bruxo escolhe uma magia de 8º círculo da lista de Bruxo para seu Arcano Místico. É uma escolha, não uma magia concedida automaticamente."
+  },
+  {
+    "spell_id": "power-word-stun",
+    "class_id": "warlock",
+    "type": "special_access",
+    "feature_name": "Arcano Místico (8º círculo)",
+    "minimum_level": 15,
+    "source_id": "phb-2014",
+    "note": "No 15º nível, o Bruxo escolhe uma magia de 8º círculo da lista de Bruxo para seu Arcano Místico. É uma escolha, não uma magia concedida automaticamente."
+  },
+  {
+    "spell_id": "maddening-darkness",
+    "class_id": "warlock",
+    "type": "special_access",
+    "feature_name": "Arcano Místico (8º círculo)",
+    "minimum_level": 15,
+    "source_id": "phb-2014",
+    "note": "No 15º nível, o Bruxo escolhe uma magia de 8º círculo da lista de Bruxo para seu Arcano Místico. É uma escolha, não uma magia concedida automaticamente."
+  },
+  {
+    "spell_id": "divination",
+    "class_id": "warlock",
+    "type": "special_access",
+    "feature_name": "Invocação Livro dos Segredos Antigos",
+    "minimum_level": 7,
+    "source_id": "phb-2014",
+    "note": "Se possuir a invocação Livro dos Segredos Antigos, o Bruxo pode copiar esta magia com a propriedade Ritual para o Livro das Sombras, desde que seu círculo não exceda metade do nível de Bruxo, arredondada para cima."
+  },
+  {
+    "spell_id": "commune",
+    "class_id": "warlock",
+    "type": "special_access",
+    "feature_name": "Invocação Livro dos Segredos Antigos",
+    "minimum_level": 9,
+    "source_id": "phb-2014",
+    "note": "Se possuir a invocação Livro dos Segredos Antigos, o Bruxo pode copiar esta magia com a propriedade Ritual para o Livro das Sombras, desde que seu círculo não exceda metade do nível de Bruxo, arredondada para cima."
+  },
+  {
+    "spell_id": "commune-with-nature",
+    "class_id": "warlock",
+    "type": "special_access",
+    "feature_name": "Invocação Livro dos Segredos Antigos",
+    "minimum_level": 9,
+    "source_id": "phb-2014",
+    "note": "Se possuir a invocação Livro dos Segredos Antigos, o Bruxo pode copiar esta magia com a propriedade Ritual para o Livro das Sombras, desde que seu círculo não exceda metade do nível de Bruxo, arredondada para cima."
+  },
+  {
+    "spell_id": "contact-other-plane",
+    "class_id": "warlock",
+    "type": "special_access",
+    "feature_name": "Invocação Livro dos Segredos Antigos",
+    "minimum_level": 9,
+    "source_id": "phb-2014",
+    "note": "Se possuir a invocação Livro dos Segredos Antigos, o Bruxo pode copiar esta magia com a propriedade Ritual para o Livro das Sombras, desde que seu círculo não exceda metade do nível de Bruxo, arredondada para cima."
+  },
+  {
+    "spell_id": "rarys-telepathic-bond",
+    "class_id": "warlock",
+    "type": "special_access",
+    "feature_name": "Invocação Livro dos Segredos Antigos",
+    "minimum_level": 9,
+    "source_id": "phb-2014",
+    "note": "Se possuir a invocação Livro dos Segredos Antigos, o Bruxo pode copiar esta magia com a propriedade Ritual para o Livro das Sombras, desde que seu círculo não exceda metade do nível de Bruxo, arredondada para cima."
+  },
+  {
+    "spell_id": "drawmijs-instant-summons",
+    "class_id": "warlock",
+    "type": "special_access",
+    "feature_name": "Invocação Livro dos Segredos Antigos",
+    "minimum_level": 11,
+    "source_id": "phb-2014",
+    "note": "Se possuir a invocação Livro dos Segredos Antigos, o Bruxo pode copiar esta magia com a propriedade Ritual para o Livro das Sombras, desde que seu círculo não exceda metade do nível de Bruxo, arredondada para cima."
+  },
+  {
+    "spell_id": "forbiddance",
+    "class_id": "warlock",
+    "type": "special_access",
+    "feature_name": "Invocação Livro dos Segredos Antigos",
+    "minimum_level": 11,
+    "source_id": "phb-2014",
+    "note": "Se possuir a invocação Livro dos Segredos Antigos, o Bruxo pode copiar esta magia com a propriedade Ritual para o Livro das Sombras, desde que seu círculo não exceda metade do nível de Bruxo, arredondada para cima."
+  },
+  {
+    "spell_id": "commune-with-nature",
+    "class_id": "druid",
+    "type": "subclass_option",
+    "subclass_id": "land",
+    "feature_name": "Círculo da Terra — Ártico",
+    "minimum_level": 9,
+    "source_id": "phb-2014",
+    "note": "As duas magias do terreno escolhido ficam sempre preparadas."
+  },
+  {
+    "spell_id": "create-food-and-water",
+    "class_id": "druid",
+    "type": "subclass_option",
+    "subclass_id": "land",
+    "feature_name": "Círculo da Terra — Deserto",
+    "minimum_level": 5,
+    "source_id": "phb-2014",
+    "note": "As duas magias do terreno escolhido ficam sempre preparadas."
+  },
+  {
+    "spell_id": "hallucinatory-terrain",
+    "class_id": "druid",
+    "type": "subclass_option",
+    "subclass_id": "land",
+    "feature_name": "Círculo da Terra — Deserto",
+    "minimum_level": 7,
+    "source_id": "phb-2014",
+    "note": "As duas magias do terreno escolhido ficam sempre preparadas."
+  },
+  {
+    "spell_id": "passwall",
+    "class_id": "druid",
+    "type": "subclass_option",
+    "subclass_id": "land",
+    "feature_name": "Círculo da Terra — Montanha",
+    "minimum_level": 9,
+    "source_id": "phb-2014",
+    "note": "As duas magias do terreno escolhido ficam sempre preparadas."
+  },
+  {
+    "spell_id": "chill-touch",
+    "class_id": "druid",
+    "type": "additional_known",
+    "subclass_id": "spores",
+    "feature_name": "Truque do Círculo dos Esporos",
+    "minimum_level": 2,
+    "source_id": "tasha-2020",
+    "note": "Ao alcançar o 2º nível de Druida, aprende Toque Macabro; ele conta como truque de Druida."
+  },
+  {
+    "spell_id": "hold-person",
+    "class_id": "monk",
+    "type": "subclass_option",
+    "subclass_id": "four-elements",
+    "feature_name": "Aperto do Vento Norte",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "Disciplina do Caminho dos Quatro Elementos. Custa 3 pontos de ki para conjurar Imobilizar Pessoa."
+  },
+  {
+    "spell_id": "shatter",
+    "class_id": "monk",
+    "type": "subclass_option",
+    "subclass_id": "four-elements",
+    "feature_name": "Gongo do Cume",
+    "minimum_level": 6,
+    "source_id": "phb-2014",
+    "note": "Disciplina do Caminho dos Quatro Elementos. Custa 3 pontos de ki para conjurar Estilhaçar."
+  },
+  {
+    "spell_id": "fireball",
+    "class_id": "monk",
+    "type": "subclass_option",
+    "subclass_id": "four-elements",
+    "feature_name": "Chamas da Fênix",
+    "minimum_level": 11,
+    "source_id": "phb-2014",
+    "note": "Disciplina do Caminho dos Quatro Elementos. Custa 4 pontos de ki para conjurar Bola de Fogo."
+  },
+  {
+    "spell_id": "gaseous-form",
+    "class_id": "monk",
+    "type": "subclass_option",
+    "subclass_id": "four-elements",
+    "feature_name": "Postura da Névoa",
+    "minimum_level": 11,
+    "source_id": "phb-2014",
+    "note": "Disciplina do Caminho dos Quatro Elementos. Custa 4 pontos de ki para conjurar Forma Gasosa, afetando apenas você."
+  },
+  {
+    "spell_id": "fly",
+    "class_id": "monk",
+    "type": "subclass_option",
+    "subclass_id": "four-elements",
+    "feature_name": "Cavalgar o Vento",
+    "minimum_level": 11,
+    "source_id": "phb-2014",
+    "note": "Disciplina do Caminho dos Quatro Elementos. Custa 4 pontos de ki para conjurar Voar, afetando apenas você."
   }
 ]
