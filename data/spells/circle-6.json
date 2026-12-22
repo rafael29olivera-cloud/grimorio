@@ -752,7 +752,7 @@
     "material_components": "incenso aceso, uma pequena quantidade de enxofre e óleo, um cordão com nós, um pouco de sangue de um umber hulk e uma pequena haste de prata no valor de pelo menos 10 PO",
     "duration": "24 horas",
     "concentration": false,
-    "ritual": false,
+    "ritual": true,
     "summary": "Encanta uma fortaleza ou edifício para confundir invasores e proteger seus corredores, portas e escadas.",
     "description": "Proteja até 232 m² de piso, com altura máxima de 6,1 m, durante 24 horas. Você pode designar criaturas imunes aos efeitos e uma senha. A proteção pode encher corredores com névoa espessa, confundir direções em bifurcações, ocultar portas, cobrir escadarias com teias e incluir até um efeito mágico adicional em uma área do complexo. Cada efeito pode ser dissipado separadamente. Conjurar a magia exige que você percorra as áreas contínuas protegidas.",
     "effect_summary": "",
@@ -845,6 +845,10 @@
     "source_page": 250,
     "tags": [
       "cura"
+    ],
+    "conditions_removed": [
+      "blinded",
+      "deafened"
     ]
   },
   {
@@ -882,6 +886,9 @@
     "tags": [
       "cura",
       "proteção"
+    ],
+    "conditions_immunities": [
+      "frightened"
     ]
   },
   {
@@ -988,7 +995,7 @@
     "damage": null,
     "healing": null,
     "conditions": [
-      "caido",
+      "prone",
       "stunned"
     ],
     "upcast": null,
