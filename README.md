@@ -1,93 +1,95 @@
 # Grimório
 
-Biblioteca independente de magias para D&D 5ª edição — regras de referência de 2014.
+Biblioteca independente de magias para **D&D 5ª edição**, usando as regras de referência de **2014**. O projeto é estático e pode ser publicado pelo GitHub Pages.
 
-## Estado do projeto
+## Estado atual do catálogo
 
-O catálogo contém 46 truques (0º círculo), 79 magias de 1º círculo, 88 magias de 2º círculo, 75 magias de 3º círculo, 52 magias de 4º círculo, 62 magias de 5º círculo, 48 magias de 6º círculo, 28 magias de 7º círculo, 24 magias de 8º círculo e 22 magias de 9º círculo — 524 registros ao todo.
+O catálogo contém **524 magias**, distribuídas pelos dez círculos:
 
-## Estrutura
+| Círculo | Registros |
+|---|---:|
+| Truques (0º) | 46 |
+| 1º | 79 |
+| 2º | 88 |
+| 3º | 75 |
+| 4º | 52 |
+| 5º | 62 |
+| 6º | 48 |
+| 7º | 28 |
+| 8º | 24 |
+| 9º | 22 |
+| **Total** | **524** |
 
-- `index.html`: página principal.
+O conjunto de dados também contém 13 classes, 117 subclasses/especializações, 3.606 relações de acesso e 15 condições oficiais. Os registros estão separados por círculo e não são duplicados por reimpressões; as fontes adicionais ficam indicadas em cada magia.
+
+## Interface
+
+A página inicial permite pesquisar por nome original ou traduzido, descrição, resumo, efeito, escola, componentes, dano, cura, condição, duração, fonte e categorias. Os filtros podem ser combinados: classe, subclasse, círculo e fonte.
+
+Ao selecionar uma classe, o catálogo considera também os acessos concedidos por suas subclasses. Ao selecionar uma subclasse, as opções gerais da classe continuam disponíveis, junto com as opções específicas daquela subclasse. O botão **Ver grimório completo** limpa os filtros.
+
+Cada cartão apresenta escola e, quando aplicável, os indicadores de concentração e ritual. Ao abrir uma magia, a ficha individual reúne seus dados de conjuração, descrição, componentes, progressão, acesso por classe/subclasse, metadados de dano e cura, condições e referências bibliográficas.
+
+A consulta por condições distingue quatro situações:
+- `conditions`: condições aplicadas pela magia;
+- `conditions_removed`: condições encerradas ou que podem ser encerradas pelo efeito;
+- `conditions_suppressed`: condições temporariamente suprimidas;
+- `conditions_immunities`: condições às quais a magia concede imunidade.
+
+## Estrutura do repositório
+
+- `index.html`: página principal e estrutura da interface.
 - `styles.css`: identidade visual e layout responsivo.
-- `app.js`: pesquisa, filtros, agrupamento e página individual de magia.
-- `data/classes.json`: classes que podem ser usadas nos filtros.
-- `data/subclasses.json`: catálogo de subclasses, separado das classes.
-- `data/sources.json`: fontes bibliográficas.
+- `app.js`: carregamento dos dados, pesquisa, filtros, cartões e fichas de magia.
+- `data/classes.json`: as 13 classes utilizadas nos filtros.
+- `data/subclasses.json`: catálogo de 117 subclasses/especializações.
+- `data/sources.json`: fontes bibliográficas e identificadores.
 - `data/access.json`: relações entre magias, classes, subclasses e tipos de acesso.
-- `data/conditions.json`: glossário de condições.
-- `data/spells/circle-0.json` a `circle-9.json`: registros separados por círculo.
-
-## Filtros e navegação
-
-A página apresenta o catálogo completo quando nenhum filtro está ativo. A pesquisa textual localiza magias pelo nome e pelos resumos. Os filtros podem ser combinados: classe, subclasse, círculo e fonte. Ao escolher apenas uma classe, entram também as magias que ela recebe por subclasses; ao selecionar uma subclasse, permanecem as opções gerais da classe e as específicas daquela subclasse. O botão **Ver grimório completo** remove todos os filtros.
-
-O seletor de subclasses foi preenchido com as 117 subclasses/especializações já catalogadas no Compêndio de Personagens. Os projetos continuam independentes: os dados foram copiados para este repositório e serão mantidos aqui.
-
-## Truques (0º círculo)
-
-O arquivo `data/spells/circle-0.json` contém 46 truques publicados, reunindo Livro do Jogador, Elemental Evil Player's Companion, Sword Coast Adventurer's Guide, Guildmasters' Guide to Ravnica, Xanathar, Tasha e Explorer's Guide to Wildemount. Conteúdo de Unearthed Arcana/playtest não foi incluído como regra oficial.
-
-## Catálogo de 1º círculo
-
-Foram cadastradas 79 magias únicas, com descrições originais em português, dados de conjuração, alcance, componentes, duração, concentração, ritual, dano ou cura, testes, condições e progressão quando aplicável. As fontes incluem Livro do Jogador, Xanathar, Tasha, Explorer's Guide to Wildemount, Icewind Dale, Acquisitions Incorporated, Guildmasters' Guide to Ravnica e Strixhaven. Reimpressões são referenciadas sem duplicar a magia.
-
-## Catálogo de 2º círculo
-
-Foram cadastradas 88 magias únicas, cobrindo o Livro do Jogador, Xanathar, Tasha, Wildemount, Strixhaven, Fizban, Acquisitions Incorporated e suplementos/aventuras oficiais como Lost Laboratory of Kwalish, Spelljammer, Planescape e The Book of Many Things. As descrições são resumos originais em português. O arquivo registra tempo de conjuração, alcance, componentes, duração, concentração, ritual, efeitos, dano/cura, testes, condições e progressão quando aplicável. Reimpressões não são duplicadas.
-
-A disponibilidade por classe e subclasse fica separada em `data/access.json`, com listas normais, listas expandidas, magias sempre preparadas, magias adicionais conhecidas e acessos especiais. Conteúdo de playtest/Unearthed Arcana não é tratado como regra oficial.
-
-## Catálogo de 3º círculo
-
-Foram cadastradas 75 magias únicas de 3º círculo, reunindo Livro do Jogador, Guia de Xanathar para Tudo, Caldeirão de Tudo de Tasha, Explorer's Guide to Wildemount, Acquisitions Incorporated, Adventures in the Forgotten Realms: A Verdant Tomb, The Book of Many Things, Fizban's Treasury of Dragons e Lost Laboratory of Kwalish. Reimpressões oficiais de Elemental Evil, Volo's Guide to Monsters e Mordenkainen Presents: Monsters of the Multiverse aparecem como fontes adicionais, sem duplicar registros. As descrições foram redigidas em português e os acessos por classe/subclasse distinguem magias de lista, sempre preparadas, expandidas e opções especiais.
-
-## Catálogo de 4º círculo
-
-Foram cadastradas 52 magias únicas de 4º círculo, reunindo Livro do Jogador, Guia de Xanathar para Tudo, Caldeirão de Tudo de Tasha, Explorer's Guide to Wildemount, Fizban's Treasury of Dragons, The Book of Many Things e Lost Laboratory of Kwalish. Cada registro inclui descrição original em português, tempo, alcance, componentes materiais, duração, concentração, dano, testes, condições, progressão e página de referência. As listas de classe e subclasses distinguem magias normais, sempre preparadas, adicionais conhecidas, listas expandidas e acessos especiais.
-
-## Catálogo de 5º círculo
-
-Foram cadastradas 62 magias únicas de 5º círculo, reunindo Livro do Jogador, Guia de Xanathar para Tudo, Caldeirão de Tudo de Tasha, Explorer's Guide to Wildemount, Fizban's Treasury of Dragons e o guia de Spelljammer. Cada registro inclui descrição original em português, tempo, alcance, componentes materiais, duração, concentração, dano ou cura, testes, condições, progressão e página de referência. As listas de classe e subclasses distinguem magias normais, sempre preparadas, adicionais conhecidas, listas expandidas e acessos especiais.
-
-## Catálogo de 6º círculo
-
-Foram cadastradas 48 magias únicas de 6º círculo, reunindo Livro do Jogador, Guia de Xanathar para Tudo, Caldeirão de Tudo de Tasha, Explorer's Guide to Wildemount e Fizban's Treasury of Dragons. Os registros incluem descrições originais em português, tempo, alcance, componentes, duração, concentração, efeitos, testes, dano ou cura, progressão e páginas de referência. Os acessos especiais incluem Segredos Mágicos do Bardo, Magia Divina, Maestria Arcana do Domínio da Arcana e Dunamancia.
-
-
-## Catálogo de 7º círculo
-
-Foram cadastradas 28 magias únicas de 7º círculo: Livro do Jogador (20), Guia de Xanathar para Tudo (4), Caldeirão de Tudo de Tasha (1), Explorer's Guide to Wildemount (1), Fizban's Treasury of Dragons (1) e Icewind Dale: Rime of the Frostmaiden (1). Os registros incluem descrições originais em português, tempos e alcances, componentes materiais e custos, duração, concentração, dano, cura, testes, condições e progressão quando aplicável.
-
-Os acessos por classe e subclasse distinguem listas normais, magias adicionais opcionais de Tasha, Segredos Mágicos do Bardo (14º nível), Magia Divina da Alma Divina (13º nível), Maestria Arcana do Domínio da Arcana (17º nível) e as magias de Dunamancia para Cronurgia/Gravituria (13º nível, com permissão do Mestre). Nenhuma magia de 7º círculo foi atribuída a Artífice, Paladino, Patrulheiro ou subclasses marciais sem progressão para esse círculo.
-
-
-## Catálogo de 8º círculo
-
-Foram cadastradas 24 magias únicas de 8º círculo: Livro do Jogador (18), Guia de Xanathar para Tudo (4) e Explorer's Guide to Wildemount (2). Os registros possuem descrições originais em português, tempo de conjuração, alcance, componentes e custos materiais, duração, concentração, dano, cura, testes, condições e efeitos especiais.
-
-Os acessos distinguem listas normais, magias adicionais opcionais de Tasha, Segredos Mágicos do Bardo (18º nível), Magia Divina da Alma Divina (15º nível), Maestria Arcana do Domínio da Arcana (17º nível) e as opções de Dunamancia para Cronurgia/Gravituria (15º nível, com permissão do Mestre). As magias de Dunamancia não são tratadas como parte da lista comum de Mago.
-
-
-## Catálogo de 9º círculo
-
-Foram cadastradas 22 magias de 9º círculo: Livro do Jogador (16), Guia de Xanathar para Tudo (3), Caldeirão de Tudo de Tasha (1) e Explorer's Guide to Wildemount (2). Os registros incluem descrições mecânicas em português, tempo de conjuração, alcance, componentes e custos materiais, duração, concentração, dano, cura, testes de resistência, condições e efeitos especiais.
-
-Os acessos distinguem listas de classe, magias adicionais opcionais de Tasha, Arcano Místico do Bruxo (17º nível), Segredos Mágicos do Bardo (18º nível), Magia Divina da Alma Divina (17º nível), Maestria Arcana do Domínio da Arcana (17º nível) e opções de Dunamancia para Cronurgia/Gravituria (17º nível, com permissão do Mestre). O acesso a Desejo não é concedido ao Patrono Gênio apenas pela característica Desejo Limitado, que não equivale a aprender ou conjurar a magia Desejo.
+- `data/conditions.json`: glossário das 15 condições.
+- `data/spell-schema.json`: esquema dos campos de cada registro de magia.
+- `data/spells/circle-0.json` a `circle-9.json`: magias, separadas por círculo.
 
 ## Modelo de dados
 
-Cada registro usa identificador estável, nome, círculo, escola, tempo de conjuração, alcance, componentes, duração, concentração, ritual, resumo, explicação original, testes, condições, progressão e referência bibliográfica. O formato está documentado em `data/spell-schema.json`.
+Cada magia possui um identificador estável, nome em português, nome original, círculo, escola, tempo de conjuração, alcance, componentes, duração, concentração, ritual, resumo, descrição original em português, fontes e metadados mecânicos quando aplicáveis.
 
-Os tipos de acesso em `data/access.json` são `class_list`, `expanded_list`, `always_prepared`, `additional_known`, `subclass_option` e `special_access`. Uma relação pode ter `subclass_id` para representar uma concessão específica de subclasse.
+Os campos estruturados mais importantes incluem:
 
-## Desenvolvimento
+| Campo | Conteúdo |
+|---|---|
+| `damage` | Fórmula, tipo e aplicação do dano. |
+| `healing` | Resumo do efeito de cura. |
+| `saving_throw` | Teste de resistência exigido, quando houver. |
+| `attack_type` | Tipo de ataque ou resolução do efeito, quando aplicável. |
+| `conditions` | Condições aplicadas. |
+| `conditions_removed` | Condições removidas ou encerradas. |
+| `conditions_suppressed` | Condições suprimidas temporariamente. |
+| `conditions_immunities` | Imunidades concedidas. |
+| `upcast` | Efeito ao usar um espaço de círculo superior. |
+| `scaling` | Progressão de truques por nível de personagem. |
+| `source_id` | Fonte principal da entrada. |
+| `source_ids` | Fontes adicionais e reimpressões. |
+| `source_page` | Página da fonte, quando identificada. |
 
-1. Interface e filtros.
-2. Truques: 46 registros.
-3. 1º círculo: 79 registros e acessos revisados.
-4. 2º círculo: 88 registros; acessos de classe/subclasse em revisão.
-5. 7º e 8º círculos: 28 e 24 registros, com acessos revisados.\n6. Seguir para o 9º círculo.
-7. Revisar magias especiais, condições, progressões e fontes.
+Os componentes usam `V` (verbal), `S` (somático), `M` (material) e `R` (royalties específicos de determinadas magias de cenário).
 
-O projeto não copia textos integrais de livros. As descrições são redigidas de forma original e as fontes são identificadas.
+Os tipos de acesso em `data/access.json` são `class_list`, `expanded_list`, `always_prepared`, `additional_known`, `subclass_option` e `special_access`. Uma relação pode incluir `subclass_id`, `feature_name`, `minimum_level`, `source_id` e uma nota explicativa.
+
+## Fontes e critérios
+
+O catálogo reúne magias de livros e suplementos oficiais compatíveis com a referência de regras de 2014, incluindo Livro do Jogador, Sword Coast Adventurer's Guide, Elemental Evil Player's Companion, Xanathar, Eberron, Wildemount, Tasha, Fizban, Icewind Dale, Ravnica, Strixhaven, Acquisitions Incorporated, Spelljammer, Planescape e outros materiais identificados em `data/sources.json`.
+
+As descrições são redigidas em português como resumos mecânicos originais; o projeto não reproduz textos integrais dos livros. Playtests/Unearthed Arcana não são tratados como regras oficiais.
+
+## Auditorias concluídas
+
+1. **Componentes e concentração:** revisão dos componentes materiais, custos específicos e sinalização de concentração.
+2. **Acessos:** revisão das listas de classe, opções de subclasse, listas expandidas, magias sempre preparadas e acessos especiais.
+3. **Condições e metadados:** glossário completo, IDs padronizados e separação entre aplicação, remoção, supressão e imunidade.
+4. **Apresentação e documentação:** ficha individual atualizada para exibir os campos estruturados, pesquisa ampliada e este README revisado.
+
+A auditoria estrutural mais recente confirmou 524 magias com referências de condição válidas e relações de acesso associadas. Há 15 entradas sem número de página confirmado; essas páginas foram deixadas sem valor em vez de receberem uma referência presumida.
+
+## Publicação
+
+O site é estático: basta publicar a raiz do repositório pelo GitHub Pages. Não há servidor de aplicação nem banco de dados. As atualizações são feitas diretamente nos arquivos JSON e nos arquivos da interface.
