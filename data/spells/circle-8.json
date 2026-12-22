@@ -27,7 +27,8 @@
     "tags": [
       "transformação",
       "bestas",
-      "exploração"
+      "exploração",
+      "concentração"
     ],
     "source_ids": [
       "phb-2014"
@@ -65,7 +66,8 @@
     "tags": [
       "antimagia",
       "proteção",
-      "área"
+      "área",
+      "concentração"
     ],
     "source_ids": [
       "phb-2014"
@@ -96,7 +98,8 @@
     "effect_summary": "Aura de repulsão ou atração para um tipo de criatura por 10 dias.",
     "saving_throw": "Sabedoria",
     "conditions": [
-      "frightened"
+      "frightened",
+      "charmed"
     ],
     "upcast": null,
     "scaling": null,
@@ -181,7 +184,8 @@
     "tags": [
       "clima",
       "ambiente",
-      "controle"
+      "controle",
+      "concentração"
     ],
     "source_ids": [
       "phb-2014"
@@ -287,7 +291,7 @@
     "effect_summary": "Tremor em raio de 30 m; pode derrubar criaturas, abrir fendas e desabar construções.",
     "saving_throw": "Constituição (concentração); Destreza (queda e fendas); Força (para escapar de escombros)",
     "conditions": [
-      "caido"
+      "prone"
     ],
     "upcast": null,
     "scaling": null,
@@ -339,7 +343,8 @@
     "tags": [
       "dano psíquico",
       "debilitação",
-      "mente"
+      "mente",
+      "dano"
     ],
     "source_ids": [
       "phb-2014"
@@ -490,7 +495,7 @@
     "summary": "Bane uma criatura para um semiplano labiríntico do qual ela precisa escapar com um teste de Inteligência CD 20.",
     "description": "Você bane uma criatura que possa ver no alcance para um semiplano labiríntico. Ela permanece lá até escapar ou até a magia terminar. Usando uma ação, o alvo pode tentar escapar com um teste de Inteligência CD 20; em um sucesso, retorna ao espaço que deixou ou ao espaço desocupado mais próximo. Um minotauro ou goristro escapa automaticamente.",
     "effect_summary": "Bane uma criatura para um labirinto extradimensional; teste de Inteligência CD 20 para escapar.",
-    "saving_throw": "Teste de Inteligência CD 20 para escapar (não é teste de resistência)",
+    "saving_throw": null,
     "conditions": [],
     "upcast": null,
     "scaling": null,
@@ -499,7 +504,8 @@
     "tags": [
       "banimento",
       "controle",
-      "plano"
+      "plano",
+      "concentração"
     ],
     "source_ids": [
       "phb-2014"
@@ -543,7 +549,10 @@
     ],
     "damage": null,
     "attack_type": null,
-    "healing": null
+    "healing": null,
+    "conditions_immunities": [
+      "charmed"
+    ]
   },
   {
     "id": "power-word-stun",
@@ -824,7 +833,8 @@
       "escuridão",
       "dano psíquico",
       "área",
-      "concentração"
+      "concentração",
+      "dano"
     ],
     "source_ids": [
       "xanathar-2017"
@@ -944,7 +954,7 @@
     "saving_throw": "Sabedoria (efeito inicial e para encerrar); Destreza (Fenda Dilacerante)",
     "conditions": [
       "stunned",
-      "caido",
+      "prone",
       "blinded"
     ],
     "upcast": null,
