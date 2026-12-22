@@ -1432,7 +1432,7 @@
     "damage": null,
     "healing": null,
     "conditions": [
-      "caido"
+      "prone"
     ],
     "upcast": null,
     "scaling": null,
