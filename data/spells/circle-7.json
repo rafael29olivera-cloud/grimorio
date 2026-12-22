@@ -331,7 +331,7 @@
     "concentration": false,
     "ritual": false,
     "summary": "Cria uma residência extradimensional mobiliada, com comida e cem criados ilusórios obedientes.",
-    "description": "Você conjura uma morada extradimensional com uma única entrada, que escolhe onde posicionar no alcance. Você e as criaturas designadas podem atravessar o portal enquanto ele estiver aberto. A mansão pode ter até cinquenta cubos de 3 m, mobiliados e decorados como desejar; contém comida para um banquete de nove pratos para até cem pessoas e cem criados semitransparentes, capazes de realizar tarefas comuns, mas incapazes de atacar ou ferir alguém. Objetos e móveis criados pela magia desaparecem em fumaça se forem retirados. Quando a magia termina, criaturas e objetos que ainda estiverem dentro são expulsos para os espaços desocupados mais próximos da entrada.",
+    "description": "Você conjura uma morada extradimensional com uma única entrada, que escolhe onde posicionar no alcance. Você e as criaturas designadas podem atravessar o portal enquanto ele estiver aberto; estando a até 9,1 m dele, você pode abri-lo ou fechá-lo. A mansão pode ter até cinquenta cubos de 3 m, mobiliados e decorados como desejar; contém comida para um banquete de nove pratos para até cem pessoas e cem criados semitransparentes, capazes de realizar tarefas comuns, mas incapazes de atacar ou ferir alguém. Objetos e móveis criados pela magia desaparecem em fumaça se forem retirados. Quando a magia termina, criaturas e objetos que ainda estiverem dentro são expulsos para os espaços desocupados mais próximos da entrada.",
     "effect_summary": "Morada extradimensional com até cinquenta cubos de 3 m, comida para 100 e 100 criados.",
     "saving_throw": null,
     "conditions": [],
@@ -395,7 +395,7 @@
   },
   {
     "id": "plane-shift",
-    "name": "Mudar de Plano",
+    "name": "Mudança de Plano",
     "original_name": "Plane Shift",
     "level": 7,
     "school": "Conjuração",
@@ -467,7 +467,8 @@
       "multiefeito"
     ],
     "source_ids": [
-      "phb-2014"
+      "phb-2014",
+      "tasha-2020"
     ],
     "damage": {
       "formula": "10d6",
@@ -612,7 +613,7 @@
     "concentration": true,
     "ritual": false,
     "summary": "Inverte a gravidade em um cilindro de 15 m de raio e 30 m de altura, fazendo criaturas e objetos desprotegidos subirem.",
-    "description": "Você inverte a gravidade em um cilindro de 15 m de raio e 30 m de altura centrado em um ponto no alcance. Criaturas e objetos que não estejam de alguma forma ancorados ao chão caem para cima até o topo da área. Se houver um objeto sólido no caminho, podem colidir com ele. Uma criatura pode fazer um teste de resistência de Destreza para agarrar um objeto fixo que alcance e evitar a queda. Quando a magia termina, tudo que estiver suspenso cai de volta.",
+    "description": "Você inverte a gravidade em um cilindro de 15 m de raio e 30 m de altura centrado em um ponto no alcance. Criaturas e objetos que não estejam de alguma forma ancorados ao chão caem para cima até o topo da área. Se houver um objeto sólido no caminho, podem colidir com ele; quem alcançar o topo sem atingir nada permanece suspenso ali até o fim da magia. Uma criatura pode fazer um teste de resistência de Destreza para agarrar um objeto fixo que alcance e evitar a queda. Quando a magia termina, tudo que estiver suspenso cai de volta.",
     "effect_summary": "Inverte a gravidade em um cilindro de 15 m de raio e 30 m de altura.",
     "saving_throw": "Destreza (para agarrar um objeto fixo ao alcance)",
     "conditions": [],
@@ -728,7 +729,7 @@
     "summary": "Inscreve uma runa quase invisível que, ao ser ativada, afeta criaturas em uma esfera de 18 m com um efeito escolhido.",
     "description": "Você inscreve um glifo em uma superfície ou objeto imóvel. Decide o gatilho, que pode depender de toque, proximidade, abertura, leitura ou características de uma criatura; também pode definir quem não o ativa. Ao disparar, o glifo ilumina uma esfera de 18 m por 10 minutos e atinge as criaturas presentes, as que entrarem nela pela primeira vez em um turno ou as que terminarem o turno na área. Escolha um efeito: Morte (10d10 necrótico, teste de Constituição para metade); Discórdia (discussões e desvantagem em ataques e testes); Medo (amedrontado e precisa se afastar); Desesperança (não pode atacar nem usar efeitos nocivos); Insanidade (não pode agir, compreender fala ou ler); Dor (incapacitado); Sono (inconsciente); ou Atordoamento (atordoado). Cada modo exige seu teste de resistência apropriado e, nos efeitos duradouros, o alvo pode repetir o teste conforme a descrição.",
     "effect_summary": "Glifo de armadilha com oito efeitos possíveis: morte, discórdia, medo, desesperança, insanidade, dor, sono ou atordoamento.",
-    "saving_throw": "Constituição, Carisma ou Sabedoria, conforme o efeito escolhido",
+    "saving_throw": "Constituição, Carisma, Sabedoria ou Inteligência, conforme o efeito escolhido",
     "conditions": [
       "frightened",
       "incapacitated",
@@ -773,7 +774,7 @@
     "concentration": false,
     "ritual": false,
     "summary": "Transporta você e até oito criaturas voluntárias, ou um objeto, para um destino conhecido no mesmo plano.",
-    "description": "Você teletransporta instantaneamente a si mesmo e até oito criaturas voluntárias que possa ver no alcance, ou um único objeto visível que caiba em um cubo de 3 m e não esteja sendo carregado por uma criatura involuntária. O destino precisa ser conhecido e estar no mesmo plano. O grau de familiaridade determina a precisão: círculos permanentes conhecidos e objetos associados garantem chegada ao destino; outros níveis de familiaridade exigem uma rolagem percentual do Mestre e podem resultar em chegada correta, área semelhante, desvio ou acidente com dano de força.",
+    "description": "Você teletransporta instantaneamente a si mesmo e até oito criaturas voluntárias que possa ver no alcance, ou um único objeto visível que caiba em um cubo de 3 m e não esteja sendo carregado por uma criatura involuntária. O destino precisa ser conhecido e estar no mesmo plano. O grau de familiaridade determina a precisão: círculos permanentes conhecidos e objetos associados garantem chegada ao destino; outros níveis de familiaridade exigem uma rolagem percentual do Mestre e podem resultar em chegada correta, área semelhante, desvio ou acidente que causa 3d10 de dano de força a cada criatura transportada.",
     "effect_summary": "Teleporte instantâneo de até nove criaturas ou um objeto para local conhecido no mesmo plano.",
     "saving_throw": null,
     "conditions": [],
