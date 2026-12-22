@@ -56,7 +56,7 @@
     "saving_throw": null,
     "attack_type": null,
     "damage": null,
-    "healing": null,
+    "healing": "Uma criatura viva não hostil na aura que comece o turno com 0 PV recupera 1 PV.",
     "conditions": [],
     "upcast": null,
     "scaling": null,
@@ -66,7 +66,8 @@
     ],
     "source_page": 216,
     "tags": [
-      "concentração"
+      "concentração",
+      "cura"
     ]
   },
   {
@@ -763,7 +764,11 @@
       "phb-2014"
     ],
     "source_page": 244,
-    "tags": []
+    "tags": [],
+    "conditions_immunities": [
+      "paralyzed",
+      "restrained"
+    ]
   },
   {
     "id": "galders-speedy-courier",
@@ -906,8 +911,7 @@
     ],
     "source_page": 187,
     "tags": [
-      "dano",
-      "concentração"
+      "dano"
     ]
   },
   {
@@ -933,7 +937,9 @@
     "attack_type": null,
     "damage": null,
     "healing": null,
-    "conditions": [],
+    "conditions": [
+      "invisible"
+    ],
     "upcast": null,
     "scaling": null,
     "source_id": "phb-2014",
@@ -1457,7 +1463,9 @@
       "application": "Criatura que entra pela primeira vez no turno ou começa o turno na área; na falha também ganha um nível de exaustão."
     },
     "healing": null,
-    "conditions": [],
+    "conditions": [
+      "exhaustion"
+    ],
     "upcast": null,
     "scaling": null,
     "source_id": "xanathar-2017",
@@ -1468,6 +1476,9 @@
     "tags": [
       "dano",
       "concentração"
+    ],
+    "conditions_suppressed": [
+      "invisible"
     ]
   },
   {
