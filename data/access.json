@@ -28435,5 +28435,14 @@
     "minimum_level": 11,
     "source_id": "phb-2014",
     "note": "Disciplina do Caminho dos Quatro Elementos. Custa 4 pontos de ki para conjurar Voar, afetando apenas você."
+  },
+  {
+    "spell_id": "guards-and-wards",
+    "class_id": "warlock",
+    "type": "special_access",
+    "feature_name": "Invocação Livro dos Segredos Antigos",
+    "minimum_level": 11,
+    "source_id": "phb-2014",
+    "note": "Se possuir a invocação Livro dos Segredos Antigos, o Bruxo pode copiar esta magia com a propriedade Ritual para o Livro das Sombras, desde que seu círculo não exceda metade do nível de Bruxo, arredondada para cima."
   }
 ]
