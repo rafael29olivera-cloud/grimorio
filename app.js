@@ -1,5 +1,5 @@
-/* Grimório — estrutura da aplicação.
-   As magias serão adicionadas posteriormente, por círculo, em data/spells/. */
+/* Grimório — biblioteca de magias D&D 5e (referência 2014).
+   Catálogo dividido por círculo em data/spells/. */
 (function () {
   "use strict";
 
@@ -97,7 +97,7 @@
     }
 
     if (!options.length) {
-      el.subclassFilter.innerHTML = '<option value="">Subclasses serão cadastradas nesta etapa</option>';
+      el.subclassFilter.innerHTML = '<option value="">Esta classe não tem subclasses cadastradas</option>';
       el.subclassFilter.disabled = true;
       return;
     }
@@ -135,10 +135,24 @@
     const damageSearch = spell.damage && typeof spell.damage === "object"
       ? [spell.damage.formula, spell.damage.type, spell.damage.application].join(" ")
       : spell.damage;
+    const healingSearch = spell.healing && typeof spell.healing === "object"
+      ? [spell.healing.formula, spell.healing.type].join(" ")
+      : spell.healing;
+    const conditionFields = ["conditions", "conditions_removed", "conditions_suppressed", "conditions_immunities"];
+    const conditionSearch = conditionFields.flatMap(function (field) {
+      return (spell[field] || []).map(function (id) {
+        const condition = state.conditions.find(function (item) { return item.id === id; });
+        return condition ? condition.name + " " + condition.summary : id;
+      });
+    });
+    const sourceSearch = (Array.isArray(spell.source_ids) ? spell.source_ids : [spell.source_id])
+      .map(function (id) { return sourceName(id); });
     const searchText = normalize([
       spell.name, spell.original_name, spell.school, spell.summary, spell.description,
-      spell.effect_summary, damageSearch, spell.attack_type, spell.saving_throw,
-      spell.scaling, ...(spell.tags || [])
+      spell.effect_summary, damageSearch, healingSearch, spell.attack_type, spell.attack_or_save,
+      spell.saving_throw, spell.scaling, spell.upcast, spell.range, spell.casting_time,
+      spell.duration, spell.material_components, ...(spell.components || []),
+      ...(spell.tags || []), ...conditionSearch, ...sourceSearch
     ].join(" "));
     if (query && !searchText.includes(query)) return false;
     if (el.levelFilter.value !== "" && Number(spell.level) !== Number(el.levelFilter.value)) return false;
@@ -219,9 +233,13 @@
     }).join("");
     const summary = spell.summary ? '<p>' + escapeHtml(spell.summary) + '</p>' : '<p>Abra para consultar os detalhes desta magia.</p>';
     const school = spell.school ? '<span class="pill">' + escapeHtml(spell.school) + '</span>' : "";
+    const flags = [
+      spell.concentration ? '<span class="pill flag">Concentração</span>' : "",
+      spell.ritual ? '<span class="pill neutral">Ritual</span>' : ""
+    ].join("");
     return '<button class="spell-card" type="button" data-spell-id="' + escapeHtml(spell.id) + '">' +
       '<span class="spell-card-main"><h3>' + escapeHtml(spell.name) + '</h3>' + summary + '</span>' +
-      '<span class="spell-card-meta">' + school + badges + '</span></button>';
+      '<span class="spell-card-meta">' + school + flags + badges + '</span></button>';
   }
 
   function section(title, content) {
@@ -245,7 +263,7 @@
 
   function renderAccessDetail(spell) {
     const rows = spellAccess(spell.id);
-    if (!rows.length) return '<p>A disponibilidade por classe ainda será cadastrada.</p>';
+    if (!rows.length) return '<p>Nenhuma relação de acesso foi registrada para esta magia.</p>';
     return '<ul class="access-list">' + rows.map(function (row) {
       let label = row.class_id ? className(row.class_id) + " — " + accessLabel(row.type) : "Acesso especial — " + (row.feature_name || accessLabel(row.type));
       if (row.subclass_id) label += " (" + subclassName(row.subclass_id) + ")";
@@ -257,17 +275,41 @@
     }).join("") + "</ul>";
   }
 
+  function renderConditionGroup(title, ids) {
+    if (!Array.isArray(ids) || !ids.length) return "";
+    const items = ids.map(function (id) {
+      const condition = state.conditions.find(function (item) { return item.id === id; });
+      return {
+        name: condition ? condition.name : id,
+        summary: condition ? condition.summary : ""
+      };
+    });
+    return sectionMarkup(title,
+      '<ul class="condition-list">' + items.map(function (item) {
+        return '<li class="condition-item"><strong>' + escapeHtml(item.name) + '</strong>' +
+          (item.summary ? '<p>' + escapeHtml(item.summary) + '</p>' : "") +
+          '</li>';
+      }).join("") + '</ul>');
+  }
+
   function renderConditions(spell) {
-    const ids = Array.isArray(spell.conditions) ? spell.conditions : [];
-    if (!ids.length) return "";
-    const conditionItems = ids.map(function (id) {
-      return state.conditions.find(function (condition) { return condition.id === id; });
-    }).filter(Boolean);
-    if (!conditionItems.length) return '<p>Condições: ' + escapeHtml(ids.join(", ")) + ".</p>";
-    return '<ul class="access-list">' + conditionItems.map(function (item) {
-      return '<li><strong>' + escapeHtml(item.name) + '</strong>' +
-        (item.summary ? " — " + escapeHtml(item.summary) : "") + "</li>";
-    }).join("") + "</ul>";
+    return [
+      renderConditionGroup("Condições aplicadas", spell.conditions),
+      renderConditionGroup("Condições removidas", spell.conditions_removed),
+      renderConditionGroup("Condições suprimidas", spell.conditions_suppressed),
+      renderConditionGroup("Imunidades a condições", spell.conditions_immunities)
+    ].join("");
+  }
+
+  function renderTags(spell) {
+    const tags = (Array.isArray(spell.tags) ? spell.tags : []).filter(function (tag) {
+      return tag !== "concentração" && tag !== "ritual";
+    });
+    if (!tags.length) return "";
+    return sectionMarkup("Categorias",
+      '<div class="tag-list">' + tags.map(function (tag) {
+        return '<span class="pill neutral">' + escapeHtml(tag) + '</span>';
+      }).join("") + '</div>');
   }
 
   function openSpell(spellId) {
@@ -312,7 +354,8 @@
     html += section("Resumo", spell.summary);
     html += section("Descrição e funcionamento", spell.description);
     html += section("Efeitos e limitações", spell.effect_summary);
-    html += sectionMarkup("Condições aplicadas", renderConditions(spell));
+    html += renderTags(spell);
+    html += renderConditions(spell);
     html += section("Progressão em círculos superiores", spell.upcast);
     html += '<section class="detail-section"><h2>Classes e formas de acesso</h2>' + renderAccessDetail(spell) + "</section>";
     html += section("Tipo de ataque", spell.attack_type);
@@ -327,6 +370,7 @@
       (spell.source_page ? " · página " + escapeHtml(spell.source_page) : "") + "</p></section>";
 
     el.detailContent.innerHTML = html;
+    document.title = spell.name + " — Grimório";
     window.scrollTo({ top: 0, behavior: "smooth" });
   }
 
@@ -335,6 +379,7 @@
     if (!match) {
       el.detail.hidden = true;
       el.library.hidden = false;
+      document.title = "Grimório — D&D 5ª edição";
       return;
     }
     const id = decodeURIComponent(match[1]);
