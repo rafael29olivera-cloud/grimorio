@@ -181,7 +181,9 @@
       "application": "Punho cerrado ou mão agarradora, conforme o efeito escolhido."
     },
     "healing": null,
-    "conditions": [],
+    "conditions": [
+      "grappled"
+    ],
     "upcast": "+2d8 no dano do punho cerrado e +2d6 no dano da mão agarradora por nível do espaço acima do 5º.",
     "scaling": null,
     "source_id": "phb-2014",
@@ -560,7 +562,7 @@
     "damage": null,
     "healing": null,
     "conditions": [
-      "caido"
+      "prone"
     ],
     "upcast": null,
     "scaling": null,
@@ -748,7 +750,7 @@
     },
     "healing": null,
     "conditions": [
-      "caido"
+      "prone"
     ],
     "upcast": null,
     "scaling": null,
@@ -796,6 +798,14 @@
     "tags": [
       "proteção",
       "concentração"
+    ],
+    "conditions_removed": [
+      "charmed",
+      "frightened"
+    ],
+    "conditions_immunities": [
+      "charmed",
+      "frightened"
     ]
   },
   {
@@ -902,7 +912,7 @@
       "type": "necrótico",
       "application": "Alvo que falha no teste de Destreza; você recupera metade do dano como pontos de vida."
     },
-    "healing": null,
+    "healing": "Você recupera pontos de vida iguais à metade do dano necrótico causado.",
     "conditions": [],
     "upcast": "+1d8 de dano por nível do espaço acima do 5º.",
     "scaling": null,
@@ -1065,7 +1075,12 @@
       "phb-2014"
     ],
     "source_page": 246,
-    "tags": []
+    "tags": [],
+    "conditions_removed": [
+      "exhaustion",
+      "charmed",
+      "petrified"
+    ]
   },
   {
     "id": "hallow",
@@ -1434,7 +1449,8 @@
     "healing": null,
     "conditions": [
       "blinded",
-      "deafened"
+      "deafened",
+      "invisible"
     ],
     "upcast": null,
     "scaling": null,
@@ -1619,7 +1635,7 @@
     "saving_throw": null,
     "attack_type": null,
     "damage": null,
-    "healing": null,
+    "healing": "A criatura retorna à vida com 1 PV.",
     "conditions": [],
     "upcast": null,
     "scaling": null,
@@ -2336,7 +2352,7 @@
     },
     "healing": null,
     "conditions": [
-      "caido",
+      "prone",
       "restrained"
     ],
     "upcast": null,
