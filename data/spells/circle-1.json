@@ -31,7 +31,9 @@
       "phb-2014"
     ],
     "source_page": 211,
-    "tags": []
+    "tags": [
+      "ritual"
+    ]
   },
   {
     "id": "animal-friendship",
@@ -399,7 +401,7 @@
     "damage": null,
     "healing": null,
     "conditions": [
-      "caido"
+      "prone"
     ],
     "upcast": "Uma criatura adicional por nível acima do 1º.",
     "scaling": null,
@@ -478,7 +480,9 @@
       "phb-2014"
     ],
     "source_page": 224,
-    "tags": []
+    "tags": [
+      "ritual"
+    ]
   },
   {
     "id": "create-or-destroy-water",
@@ -616,7 +620,8 @@
     ],
     "source_page": 231,
     "tags": [
-      "concentração"
+      "concentração",
+      "ritual"
     ]
   },
   {
@@ -652,7 +657,8 @@
     ],
     "source_page": 231,
     "tags": [
-      "concentração"
+      "concentração",
+      "ritual"
     ]
   },
   {
@@ -707,7 +713,7 @@
     "description": "Uma criatura que possa ouvir você faz um teste de Sabedoria. Se falhar, sofre 3d6 de dano psíquico e deve usar sua reação para se afastar o máximo possível. O movimento não a leva a terreno obviamente perigoso.",
     "effect_summary": "Em sucesso, sofre metade do dano e não se move. O dano aumenta em 1d6 por nível do espaço acima do 1º.",
     "saving_throw": "Sabedoria",
-    "attack_type": "Teste de resistência de Sabedoria",
+    "attack_type": null,
     "damage": {
       "formula": "3d6",
       "type": "psíquico",
@@ -913,6 +919,9 @@
     "source_page": 239,
     "tags": [
       "concentração"
+    ],
+    "conditions_suppressed": [
+      "invisible"
     ]
   },
   {
@@ -1014,7 +1023,9 @@
       "phb-2014"
     ],
     "source_page": 240,
-    "tags": []
+    "tags": [
+      "ritual"
+    ]
   },
   {
     "id": "fog-cloud",
@@ -1112,7 +1123,7 @@
     "damage": null,
     "healing": null,
     "conditions": [
-      "caido"
+      "prone"
     ],
     "upcast": null,
     "scaling": null,
@@ -1309,6 +1320,9 @@
     "source_page": 250,
     "tags": [
       "concentração"
+    ],
+    "conditions_immunities": [
+      "frightened"
     ]
   },
   {
@@ -1387,7 +1401,8 @@
     ],
     "source_page": 251,
     "tags": [
-      "concentração"
+      "concentração",
+      "dano"
     ]
   },
   {
@@ -1422,7 +1437,9 @@
       "phb-2014"
     ],
     "source_page": 252,
-    "tags": []
+    "tags": [
+      "ritual"
+    ]
   },
   {
     "id": "illusory-script",
@@ -1455,7 +1472,9 @@
       "phb-2014"
     ],
     "source_page": 252,
-    "tags": []
+    "tags": [
+      "ritual"
+    ]
   },
   {
     "id": "inflict-wounds",
@@ -1671,6 +1690,10 @@
     "source_page": 270,
     "tags": [
       "concentração"
+    ],
+    "conditions_immunities": [
+      "charmed",
+      "frightened"
     ]
   },
   {
@@ -1704,7 +1727,9 @@
       "phb-2014"
     ],
     "source_page": 270,
-    "tags": []
+    "tags": [
+      "ritual"
+    ]
   },
   {
     "id": "ray-of-sickness",
@@ -1995,7 +2020,9 @@
       "phb-2014"
     ],
     "source_page": 277,
-    "tags": []
+    "tags": [
+      "ritual"
+    ]
   },
   {
     "id": "tasha-s-hideous-laughter",
@@ -2023,7 +2050,7 @@
     "healing": null,
     "conditions": [
       "incapacitated",
-      "caido"
+      "prone"
     ],
     "upcast": null,
     "scaling": null,
@@ -2069,7 +2096,9 @@
       "phb-2014"
     ],
     "source_page": 282,
-    "tags": []
+    "tags": [
+      "ritual"
+    ]
   },
   {
     "id": "thunderous-smite",
@@ -2098,7 +2127,7 @@
     },
     "healing": null,
     "conditions": [
-      "caido"
+      "prone"
     ],
     "upcast": null,
     "scaling": null,
@@ -2184,7 +2213,9 @@
       "phb-2014"
     ],
     "source_page": 284,
-    "tags": []
+    "tags": [
+      "ritual"
+    ]
   },
   {
     "id": "witch-bolt",
@@ -2304,7 +2335,9 @@
       "elemental-evil-2015"
     ],
     "source_page": 150,
-    "tags": []
+    "tags": [
+      "dano"
+    ]
   },
   {
     "id": "beast-bond",
@@ -2362,7 +2395,7 @@
     "description": "Escolha um objeto solto de aproximadamente 0,5 a 2,5 kg, que não esteja sendo usado ou carregado. Ele voa em linha reta até 27 m. Criaturas no caminho fazem teste de Destreza; em falha, são atingidas e sofrem 3d8 de dano de concussão. O objeto para ao atingir criatura ou superfície sólida.",
     "effect_summary": "O peso máximo do objeto aumenta em cerca de 2,3 kg e o dano em 1d8 por nível acima do 1º.",
     "saving_throw": "Destreza",
-    "attack_type": "Teste de resistência de Destreza",
+    "attack_type": null,
     "damage": {
       "formula": "3d8",
       "type": "concussão",
@@ -2451,7 +2484,9 @@
       "xanathar-2017"
     ],
     "source_page": 151,
-    "tags": []
+    "tags": [
+      "ritual"
+    ]
   },
   {
     "id": "chaos-bolt",
@@ -2521,7 +2556,7 @@
     },
     "healing": null,
     "conditions": [
-      "caido"
+      "prone"
     ],
     "upcast": "Dano +1d6 por nível acima do 1º.",
     "scaling": null,
@@ -2648,7 +2683,8 @@
     ],
     "source_page": 171,
     "tags": [
-      "concentração"
+      "concentração",
+      "dano"
     ]
   },
   {
@@ -2688,7 +2724,8 @@
     ],
     "source_page": 115,
     "tags": [
-      "concentração"
+      "concentração",
+      "dano"
     ]
   },
   {
@@ -2744,7 +2781,7 @@
     "description": "A gravidade aumenta momentaneamente em uma esfera de 3 m de raio centrada em um ponto no alcance. Cada criatura na área quando a magia é conjurada faz um teste de Constituição. Quem falhar sofre 2d8 de dano de força e tem o deslocamento reduzido pela metade até o fim do próximo turno; quem passar sofre metade e não tem o deslocamento reduzido. Até o início do seu próximo turno, mover ou erguer um objeto solto na área exige um teste de Força contra sua CD de magia.",
     "effect_summary": "O dano aumenta em 1d8 por nível do espaço acima do 1º. Objetos vestidos ou carregados não são afetados pela dificuldade de movimentação.",
     "saving_throw": "Constituição",
-    "attack_type": "Teste de resistência de Constituição",
+    "attack_type": null,
     "damage": {
       "formula": "2d8",
       "type": "força",
@@ -2783,7 +2820,7 @@
     "description": "Criaturas em um cone de 4,5 m fazem teste de Constituição. Quem falhar sofre 2d8 de dano gélido; quem passar sofre metade. A magia também congela líquidos não mágicos expostos na área.",
     "effect_summary": "O dano aumenta em 1d8 por nível acima do 1º.",
     "saving_throw": "Constituição",
-    "attack_type": "Teste de resistência de Constituição",
+    "attack_type": null,
     "damage": {
       "formula": "2d8",
       "type": "gélido",
@@ -2893,7 +2930,7 @@
     "description": "Como reação quando uma criatura visível a até 18 m obtém sucesso em uma jogada de ataque, teste de habilidade ou teste de resistência, você força essa criatura a rolar novamente o d20 e usar o menor resultado. Depois, escolha outra criatura que possa ver dentro do alcance; ela recebe vantagem na próxima jogada de ataque, teste de habilidade ou teste de resistência que fizer dentro de 1 minuto.",
     "effect_summary": "Não causa dano e não exige concentração. A criatura beneficiada deve ser diferente daquela cujo sucesso foi contestado; a vantagem dura até 1 minuto ou até ser usada.",
     "saving_throw": null,
-    "attack_type": "Reação quando uma criatura obtém sucesso em ataque, teste de habilidade ou resistência.",
+    "attack_type": null,
     "damage": null,
     "healing": null,
     "conditions": [],
