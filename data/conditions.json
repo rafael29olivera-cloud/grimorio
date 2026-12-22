@@ -17,7 +17,7 @@
   {
     "id": "exhaustion",
     "name": "Exaustão",
-    "summary": "Condição com seis níveis cumulativos: nível 1, desvantagem em testes de atributo; nível 2, deslocamento reduzido à metade; nível 3, desvantagem em jogadas de ataque e testes de resistência; nível 4, máximo de PV reduzido à metade; nível 5, deslocamento 0; nível 6, morte. Um descanso longo reduz um nível, salvo regra específica."
+    "summary": "Condição com seis níveis cumulativos: nível 1, desvantagem em testes de atributo; nível 2, deslocamento reduzido à metade; nível 3, desvantagem em jogadas de ataque e testes de resistência; nível 4, máximo de PV reduzido à metade; nível 5, deslocamento 0; nível 6, morte. Um descanso longo reduz um nível se a criatura também tiver ingerido comida e bebida; ser ressuscitada também reduz um nível."
   },
   {
     "id": "frightened",
@@ -27,7 +27,7 @@
   {
     "id": "grappled",
     "name": "Agarrado",
-    "summary": "O deslocamento da criatura agarrada se torna 0. A condição termina se o agarrador ficar incapacitado ou se algum efeito afastar a criatura do alcance do agarrador ou da força que a mantém agarrada."
+    "summary": "O deslocamento da criatura agarrada se torna 0, e ela não pode receber bônus no deslocamento. A condição termina se o agarrador ficar incapacitado ou se algum efeito afastar a criatura do alcance do agarrador ou da força que a mantém agarrada."
   },
   {
     "id": "incapacitated",
@@ -47,7 +47,7 @@
   {
     "id": "petrified",
     "name": "Petrificado",
-    "summary": "A criatura, junto com objetos não mágicos que carrega, é transformada em substância sólida inanimada (geralmente pedra). Seu peso aumenta dez vezes, ela fica incapacitada, não pode se mover nem falar e não percebe o ambiente. Ataques contra ela têm vantagem; falha automaticamente em testes de resistência de Força e Destreza; tem resistência a todos os danos e imunidade a veneno e doenças."
+    "summary": "A criatura e os objetos não mágicos que carrega são transformados em substância sólida inanimada (geralmente pedra), seu peso aumenta dez vezes e ela deixa de envelhecer. Fica incapacitada, não pode se mover nem falar e não percebe o ambiente. Ataques contra ela têm vantagem; ela falha automaticamente em testes de resistência de Força e Destreza, tem resistência a todos os danos e imunidade a veneno e doenças."
   },
   {
     "id": "poisoned",
@@ -57,12 +57,12 @@
   {
     "id": "prone",
     "name": "Caído",
-    "summary": "A criatura está no chão. Seus ataques têm desvantagem; ataques contra ela têm vantagem se o atacante estiver a até 1,5 m, e desvantagem se estiver mais distante. Levantar-se custa metade do deslocamento."
+    "summary": "A criatura está caída no chão. Sua única opção de movimento é rastejar, a menos que se levante e encerre a condição. Seus ataques têm desvantagem; ataques contra ela têm vantagem se o atacante estiver a até 1,5 m, e desvantagem se estiver mais distante. Levantar-se custa metade do deslocamento."
   },
   {
     "id": "restrained",
     "name": "Contido",
-    "summary": "O deslocamento da criatura é 0. Ataques contra ela têm vantagem, seus ataques têm desvantagem e ela tem desvantagem em testes de resistência de Destreza."
+    "summary": "O deslocamento da criatura se torna 0, e ela não pode receber bônus no deslocamento. Ataques contra ela têm vantagem, seus ataques têm desvantagem e ela tem desvantagem em testes de resistência de Destreza."
   },
   {
     "id": "stunned",
@@ -72,6 +72,6 @@
   {
     "id": "unconscious",
     "name": "Inconsciente",
-    "summary": "A criatura fica incapacitada, não pode se mover ou falar, solta o que estiver segurando e cai. Falha em testes de Força e Destreza; ataques contra ela têm vantagem, e ataques corpo a corpo que acertem a até 1,5 m são críticos."
+    "summary": "A criatura fica incapacitada, não pode se mover nem falar e não percebe o ambiente. Solta o que estiver segurando e cai. Falha automaticamente em testes de resistência de Força e Destreza; ataques contra ela têm vantagem, e ataques corpo a corpo que acertem a até 1,5 m são críticos."
   }
 ]
