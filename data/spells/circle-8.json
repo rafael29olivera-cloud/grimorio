@@ -1,1 +1,972 @@
-[]
+[
+  {
+    "id": "animal-shapes",
+    "name": "Formas Animais",
+    "original_name": "Animal Shapes",
+    "level": 8,
+    "school": "Transmutação",
+    "casting_time": "1 ação",
+    "range": "9,1 m",
+    "components": [
+      "V",
+      "S"
+    ],
+    "material_components": null,
+    "duration": "Concentração, até 24 horas",
+    "concentration": true,
+    "ritual": false,
+    "summary": "Transforma qualquer número de criaturas voluntárias em bestas Grandes ou menores de ND 4 ou inferior.",
+    "description": "Escolha qualquer número de criaturas voluntárias que possa ver no alcance. Cada alvo assume a forma de uma besta Grande ou menor de ND 4 ou inferior. Com uma ação em turnos posteriores, você pode transformar novamente qualquer criatura afetada, escolhendo uma nova forma para ela. As estatísticas da besta substituem as do alvo, mas ele mantém alinhamento e valores de Inteligência, Sabedoria e Carisma; recebe os PV da nova forma e retorna aos PV que possuía antes ao voltar à forma normal. Dano excedente é transferido para a forma original. O equipamento se funde à forma e não pode ser usado. A transformação termina para um alvo se ele chegar a 0 PV ou morrer.",
+    "effect_summary": "Transformação em besta de ND 4 ou inferior por até 24 horas; permite trocar de forma com uma ação.",
+    "saving_throw": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_page": 212,
+    "tags": [
+      "transformação",
+      "bestas",
+      "exploração"
+    ],
+    "source_ids": [
+      "phb-2014"
+    ],
+    "damage": null,
+    "attack_type": null,
+    "healing": null
+  },
+  {
+    "id": "antimagic-field",
+    "name": "Campo Antimagia",
+    "original_name": "Antimagic Field",
+    "level": 8,
+    "school": "Abjuração",
+    "casting_time": "1 ação",
+    "range": "Esfera de 3 m centrada em você",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "material_components": "uma pitada de ferro em pó ou limalha de ferro",
+    "duration": "Concentração, até 1 hora",
+    "concentration": true,
+    "ritual": false,
+    "summary": "Cria uma esfera que suprime a maioria das magias, efeitos mágicos, criaturas invocadas e propriedades de itens mágicos.",
+    "description": "Uma esfera invisível de 3 m de raio envolve você e se move com você. Dentro dela, magias não podem ser conjuradas e efeitos mágicos são suprimidos; criaturas invocadas e objetos criados magicamente desaparecem temporariamente e retornam quando deixam a esfera. As propriedades de itens mágicos também são suprimidas. Teleporte e viagem planar falham quando a esfera é origem ou destino, e portais e acessos a espaços extradimensionais se fecham temporariamente. Uma magia suprimida ainda consome seu espaço e sua duração continua passando. Artefatos e efeitos criados diretamente por uma divindade são exceções; a própria esfera não pode ser dissipada por dissipar magia.",
+    "effect_summary": "Esfera de 3 m que suprime magia, itens mágicos, invocações e viagens planares.",
+    "saving_throw": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_page": 213,
+    "tags": [
+      "antimagia",
+      "proteção",
+      "área"
+    ],
+    "source_ids": [
+      "phb-2014"
+    ],
+    "damage": null,
+    "attack_type": null,
+    "healing": null
+  },
+  {
+    "id": "antipathy-sympathy",
+    "name": "Antipatia/Simpatia",
+    "original_name": "Antipathy/Sympathy",
+    "level": 8,
+    "school": "Encantamento",
+    "casting_time": "1 hora",
+    "range": "18,3 m",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "material_components": "um pedaço de alúmen embebido em vinagre para o efeito de antipatia, ou uma gota de mel para o efeito de simpatia",
+    "duration": "10 dias",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Imbui uma criatura, objeto ou área com uma aura que repele ou atrai um tipo de criatura inteligente.",
+    "description": "Escolha uma criatura ou objeto Enorme ou menor, ou uma área de até 60 m de lado, dentro do alcance. Determine um tipo de criatura inteligente e escolha antipatia ou simpatia. Com antipatia, a criatura escolhida que veja o alvo ou chegue a até 18,3 m deve passar em um teste de resistência de Sabedoria ou ficará amedrontada e usará seu deslocamento para se afastar até um local seguro; o medo retorna se ela voltar a ver o alvo ou se aproximar. Com simpatia, a criatura que veja ou se aproxime do alvo deve passar em um teste de Sabedoria ou usará seu deslocamento para se aproximar, sem poder se afastar voluntariamente depois que chegar. Uma criatura afetada pode repetir o teste para encerrar o efeito em determinadas circunstâncias e a cada 24 horas; quem passar fica imune a esse efeito por 1 minuto.",
+    "effect_summary": "Aura de repulsão ou atração para um tipo de criatura por 10 dias.",
+    "saving_throw": "Sabedoria",
+    "conditions": [
+      "frightened"
+    ],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_page": 214,
+    "tags": [
+      "controle",
+      "medo",
+      "encantamento"
+    ],
+    "source_ids": [
+      "phb-2014"
+    ],
+    "damage": null,
+    "attack_type": null,
+    "healing": null
+  },
+  {
+    "id": "clone",
+    "name": "Clone",
+    "original_name": "Clone",
+    "level": 8,
+    "school": "Necromancia",
+    "casting_time": "1 hora",
+    "range": "Toque",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "material_components": "um diamante de pelo menos 1.000 PO e pelo menos 2,5 cm³ de carne da criatura, ambos consumidos, além de um recipiente com tampa selável que custe pelo menos 2.000 PO e comporte a criatura",
+    "duration": "Instantânea; o clone amadurece após 120 dias e permanece indefinidamente",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Cultiva uma cópia inerte de uma criatura viva; quando o original morre, sua alma pode ocupar o clone maduro.",
+    "description": "Você cultiva dentro de um recipiente adequado uma duplicata inerte de uma criatura viva. O clone atinge tamanho e maturidade completos após 120 dias; você também pode fazê-lo nascer como uma versão mais jovem do original. Ele permanece inerte indefinidamente enquanto o recipiente não for perturbado. Depois de amadurecer, se a criatura original morrer, sua alma pode passar para o clone caso esteja livre e disposta a retornar. O clone é fisicamente idêntico e possui a mesma personalidade, memórias e capacidades, mas não recebe o equipamento do original. Os restos do corpo original tornam-se inertes e não podem mais ser trazidos de volta à vida, pois a alma está no clone.",
+    "effect_summary": "Cria um clone em 120 dias; a alma do original pode migrar para ele quando morrer.",
+    "saving_throw": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_page": 222,
+    "tags": [
+      "necromancia",
+      "clone",
+      "imortalidade"
+    ],
+    "source_ids": [
+      "phb-2014"
+    ],
+    "damage": null,
+    "attack_type": null,
+    "healing": null
+  },
+  {
+    "id": "control-weather",
+    "name": "Controlar o Clima",
+    "original_name": "Control Weather",
+    "level": 8,
+    "school": "Transmutação",
+    "casting_time": "10 minutos",
+    "range": "Raio de 8 km",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "material_components": "incenso queimando e pedaços de terra e madeira misturados em água",
+    "duration": "Concentração, até 8 horas",
+    "concentration": true,
+    "ritual": false,
+    "summary": "Altera gradualmente precipitação, temperatura e vento em uma área de até 8 km de raio.",
+    "description": "Você precisa estar ao ar livre e ter caminho livre até o céu durante a conjuração e enquanto mantém a magia. Você controla o clima em um raio de 8 km. O Mestre determina as condições atuais conforme clima e estação; você pode alterar precipitação, temperatura e vento, mudando cada condição um estágio para cima ou para baixo. Cada alteração leva 1d4 × 10 minutos para surtir efeito, e depois você pode fazer outra. Quando a magia termina, o clima retorna gradualmente ao normal.",
+    "effect_summary": "Controle do clima em raio de 8 km por até 8 horas; cada mudança leva 10 a 40 minutos.",
+    "saving_throw": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_page": 228,
+    "tags": [
+      "clima",
+      "ambiente",
+      "controle"
+    ],
+    "source_ids": [
+      "phb-2014"
+    ],
+    "damage": null,
+    "attack_type": null,
+    "healing": null
+  },
+  {
+    "id": "demiplane",
+    "name": "Semiplano",
+    "original_name": "Demiplane",
+    "level": 8,
+    "school": "Conjuração",
+    "casting_time": "1 ação",
+    "range": "18,3 m",
+    "components": [
+      "S"
+    ],
+    "material_components": null,
+    "duration": "1 hora",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Abre uma porta sombria que leva a uma sala extradimensional vazia de 9 m em cada dimensão.",
+    "description": "Você cria uma porta sombria em uma superfície sólida e plana que possa ver dentro do alcance. A abertura permite a passagem de criaturas Médias e leva a um semiplano que parece uma sala vazia de 9 m de comprimento, largura e altura, feita de madeira ou pedra. Quando a magia termina, a porta desaparece; criaturas e objetos que permanecerem no semiplano ficam presos ali, e a porta também desaparece do outro lado. Em conjurações posteriores, você pode criar um semiplano novo, conectar-se a um que tenha criado antes ou, se conhecer sua natureza e conteúdo, conectar-se ao semiplano criado por outra criatura.",
+    "effect_summary": "Porta para sala extradimensional de 9 m por 9 m por 9 m; pode conectar a semiplanos conhecidos.",
+    "saving_throw": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_page": 231,
+    "tags": [
+      "plano",
+      "espaço extradimensional",
+      "exploração"
+    ],
+    "source_ids": [
+      "phb-2014"
+    ],
+    "damage": null,
+    "attack_type": null,
+    "healing": null
+  },
+  {
+    "id": "dominate-monster",
+    "name": "Dominar Monstro",
+    "original_name": "Dominate Monster",
+    "level": 8,
+    "school": "Encantamento",
+    "casting_time": "1 ação",
+    "range": "18,3 m",
+    "components": [
+      "V",
+      "S"
+    ],
+    "material_components": null,
+    "duration": "Concentração, até 1 hora",
+    "concentration": true,
+    "ritual": false,
+    "summary": "Enfeitiça uma criatura e estabelece um elo telepático que permite dar ordens e assumir controle preciso.",
+    "description": "Escolha uma criatura que possa ver no alcance. Ela faz um teste de resistência de Sabedoria; se falhar, fica enfeitiçada por você. Enquanto ambos estiverem no mesmo plano e você estiver consciente, existe um elo telepático pelo qual pode dar comandos verbais simples sem gastar ação. Você pode usar sua ação para assumir controle total e preciso até o fim do seu próximo turno, escolhendo as ações do alvo e podendo fazê-lo usar uma reação ao custo da sua própria reação. Sempre que o alvo sofre dano, repete o teste de Sabedoria; se obtiver sucesso, a magia termina. Se você ou seus aliados estiverem lutando contra ele, o alvo tem vantagem no teste inicial.",
+    "effect_summary": "Enfeitiça uma criatura e permite controlá-la telepaticamente; dano permite repetir o teste.",
+    "saving_throw": "Sabedoria",
+    "conditions": [
+      "charmed"
+    ],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_page": 235,
+    "tags": [
+      "controle mental",
+      "encantamento",
+      "concentração"
+    ],
+    "source_ids": [
+      "phb-2014"
+    ],
+    "damage": null,
+    "attack_type": null,
+    "healing": null
+  },
+  {
+    "id": "earthquake",
+    "name": "Terremoto",
+    "original_name": "Earthquake",
+    "level": 8,
+    "school": "Evocação",
+    "casting_time": "1 ação",
+    "range": "152,4 m",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "material_components": "uma pitada de terra, um pedaço de rocha e um bloco de argila",
+    "duration": "Concentração, até 1 minuto",
+    "concentration": true,
+    "ritual": false,
+    "summary": "Provoca tremores em um círculo de 30 m de raio, derrubando criaturas, abrindo fendas e danificando estruturas.",
+    "description": "Um tremor intenso se espalha em um círculo de 30 m de raio centrado em um ponto no chão dentro do alcance. O terreno torna-se difícil. Criaturas no chão que estejam concentradas fazem um teste de resistência de Constituição ou perdem a concentração. Quando a magia é conjurada e ao final de cada turno em que você mantiver a concentração, criaturas no chão fazem um teste de Destreza ou caem. No início do seu próximo turno, surgem 1d6 fendas escolhidas pelo Mestre, cada uma com 3 m de largura, atravessando a área, e profundidade de 1d10 × 3 m; criaturas no local fazem teste de Destreza para evitar cair nelas. Estruturas sofrem 50 de dano contundente quando a magia surge e no início de cada um dos seus turnos. Se uma estrutura desabar, criaturas próximas fazem teste de Destreza; na falha, sofrem 5d6 de dano contundente, caem e ficam soterradas até escapar com um teste de Força (Atletismo) CD 20 usando uma ação.",
+    "effect_summary": "Tremor em raio de 30 m; pode derrubar criaturas, abrir fendas e desabar construções.",
+    "saving_throw": "Constituição (concentração); Destreza (queda e fendas); Força (para escapar de escombros)",
+    "conditions": [
+      "caido"
+    ],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_page": 236,
+    "tags": [
+      "terremoto",
+      "terreno",
+      "dano",
+      "concentração"
+    ],
+    "source_ids": [
+      "phb-2014"
+    ],
+    "damage": {
+      "formula": "50 de dano contundente a estruturas; 5d6 em criaturas próximas de uma estrutura que desaba",
+      "type": "contundente",
+      "application": "Estruturas recebem dano repetidamente; criaturas próximas fazem teste de Destreza para evitar dano e soterramento."
+    },
+    "attack_type": null,
+    "healing": null
+  },
+  {
+    "id": "feeblemind",
+    "name": "Enfraquecer Intelecto",
+    "original_name": "Feeblemind",
+    "level": 8,
+    "school": "Encantamento",
+    "casting_time": "1 ação",
+    "range": "45,7 m",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "material_components": "um punhado de esferas de argila, cristal, vidro ou minerais",
+    "duration": "Instantânea; o efeito permanece até ser encerrado",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Causa 4d6 de dano psíquico e pode reduzir Inteligência e Carisma do alvo a 1, impedindo conjuração e comunicação.",
+    "description": "Você atinge a mente de uma criatura que possa ver no alcance. Ela sofre 4d6 de dano psíquico e faz um teste de resistência de Inteligência. Se falhar, seus valores de Inteligência e Carisma tornam-se 1. Ela não pode conjurar magias, ativar itens mágicos, compreender idiomas nem se comunicar de modo inteligível, embora ainda reconheça amigos, possa segui-los e até protegê-los. A cada 30 dias, o alvo pode repetir o teste; um sucesso encerra o efeito. Restauração maior, cura ou desejo também podem encerrá-lo.",
+    "effect_summary": "4d6 psíquico; em falha, Inteligência e Carisma caem a 1 e a criatura não conjura nem se comunica.",
+    "saving_throw": "Inteligência",
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_page": 239,
+    "tags": [
+      "dano psíquico",
+      "debilitação",
+      "mente"
+    ],
+    "source_ids": [
+      "phb-2014"
+    ],
+    "damage": {
+      "formula": "4d6",
+      "type": "psíquico",
+      "application": "Dano inicial; o alvo faz teste de Inteligência para resistir ao efeito mental."
+    },
+    "attack_type": null,
+    "healing": null
+  },
+  {
+    "id": "glibness",
+    "name": "Lábia",
+    "original_name": "Glibness",
+    "level": 8,
+    "school": "Transmutação",
+    "casting_time": "1 ação",
+    "range": "Você",
+    "components": [
+      "V"
+    ],
+    "material_components": null,
+    "duration": "1 hora",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Permite tratar qualquer resultado inferior a 15 em testes de Carisma como se tivesse rolado 15 e impede que magia revele suas mentiras.",
+    "description": "Durante uma hora, sempre que fizer um teste de Carisma, você pode substituir o resultado do d20 por 15. Além disso, qualquer magia que tente determinar se você está dizendo a verdade indica que você está sendo sincero, independentemente do que disser.",
+    "effect_summary": "Você pode usar 15 como resultado do d20 em testes de Carisma; magia indica que suas palavras são verdadeiras.",
+    "saving_throw": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_page": 245,
+    "tags": [
+      "social",
+      "enganação",
+      "carisma"
+    ],
+    "source_ids": [
+      "phb-2014"
+    ],
+    "damage": null,
+    "attack_type": null,
+    "healing": null
+  },
+  {
+    "id": "holy-aura",
+    "name": "Aura Sagrada",
+    "original_name": "Holy Aura",
+    "level": 8,
+    "school": "Abjuração",
+    "casting_time": "1 ação",
+    "range": "Esfera de 9,1 m centrada em você",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "material_components": "um pequeno relicário no valor de pelo menos 1.000 PO contendo uma relíquia sagrada (não consumido)",
+    "duration": "Concentração, até 1 minuto",
+    "concentration": true,
+    "ritual": false,
+    "summary": "Protege criaturas escolhidas com vantagem em testes de resistência e dificulta ataques contra elas.",
+    "description": "Uma luz divina envolve você em uma esfera de 9,1 m de raio. Escolha qualquer número de criaturas que veja quando conjura a magia; elas recebem vantagem em todos os testes de resistência, e outras criaturas têm desvantagem nas jogadas de ataque contra elas. Quando um corruptor ou morto-vivo acerta uma criatura protegida com um ataque corpo a corpo, o atacante deve passar em um teste de resistência de Constituição ou fica cego até a magia terminar.",
+    "effect_summary": "Criaturas escolhidas recebem vantagem em todos os testes de resistência; ataques contra elas têm desvantagem.",
+    "saving_throw": "Constituição (para corruptores e mortos-vivos que acertem ataque corpo a corpo)",
+    "conditions": [
+      "blinded"
+    ],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_page": 251,
+    "tags": [
+      "proteção",
+      "luz",
+      "aura",
+      "concentração"
+    ],
+    "source_ids": [
+      "phb-2014"
+    ],
+    "damage": null,
+    "attack_type": null,
+    "healing": null
+  },
+  {
+    "id": "incendiary-cloud",
+    "name": "Nuvem Incendiária",
+    "original_name": "Incendiary Cloud",
+    "level": 8,
+    "school": "Conjuração",
+    "casting_time": "1 ação",
+    "range": "45,7 m",
+    "components": [
+      "V",
+      "S"
+    ],
+    "material_components": null,
+    "duration": "Concentração, até 1 minuto",
+    "concentration": true,
+    "ritual": false,
+    "summary": "Cria uma nuvem de fumaça e brasas que obscurece a visão e causa 10d8 de dano de fogo.",
+    "description": "Uma esfera de 6 m de raio cheia de fumaça e brasas incandescentes surge em um ponto no alcance. A nuvem contorna esquinas e deixa a área fortemente obscurecida. Quando surge, cada criatura dentro dela faz um teste de resistência de Destreza, sofrendo 10d8 de dano de fogo se falhar ou metade se obtiver sucesso. Uma criatura também faz esse teste quando entra na área pela primeira vez em um turno ou termina seu turno nela. No início de cada um dos seus turnos, a nuvem se move 3 m em uma direção que você escolher, afastando-se diretamente de você. Um vento moderado ou mais forte a dispersa.",
+    "effect_summary": "Nuvem de 6 m de raio, fortemente obscurecida, que causa 10d8 de fogo na área.",
+    "saving_throw": "Destreza",
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_page": 253,
+    "tags": [
+      "fogo",
+      "dano",
+      "obscurecimento",
+      "concentração"
+    ],
+    "source_ids": [
+      "phb-2014"
+    ],
+    "damage": {
+      "formula": "10d8",
+      "type": "fogo",
+      "application": "Teste de Destreza na aparição, ao entrar na área pela primeira vez no turno ou ao terminar o turno nela; metade no sucesso."
+    },
+    "attack_type": null,
+    "healing": null
+  },
+  {
+    "id": "maze",
+    "name": "Labirinto",
+    "original_name": "Maze",
+    "level": 8,
+    "school": "Conjuração",
+    "casting_time": "1 ação",
+    "range": "18,3 m",
+    "components": [
+      "V",
+      "S"
+    ],
+    "material_components": null,
+    "duration": "Concentração, até 10 minutos",
+    "concentration": true,
+    "ritual": false,
+    "summary": "Bane uma criatura para um semiplano labiríntico do qual ela precisa escapar com um teste de Inteligência CD 20.",
+    "description": "Você bane uma criatura que possa ver no alcance para um semiplano labiríntico. Ela permanece lá até escapar ou até a magia terminar. Usando uma ação, o alvo pode tentar escapar com um teste de Inteligência CD 20; em um sucesso, retorna ao espaço que deixou ou ao espaço desocupado mais próximo. Um minotauro ou goristro escapa automaticamente.",
+    "effect_summary": "Bane uma criatura para um labirinto extradimensional; teste de Inteligência CD 20 para escapar.",
+    "saving_throw": "Teste de Inteligência CD 20 para escapar (não é teste de resistência)",
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_page": 258,
+    "tags": [
+      "banimento",
+      "controle",
+      "plano"
+    ],
+    "source_ids": [
+      "phb-2014"
+    ],
+    "damage": null,
+    "attack_type": null,
+    "healing": null
+  },
+  {
+    "id": "mind-blank",
+    "name": "Mente Vazia",
+    "original_name": "Mind Blank",
+    "level": 8,
+    "school": "Abjuração",
+    "casting_time": "1 ação",
+    "range": "Toque",
+    "components": [
+      "V",
+      "S"
+    ],
+    "material_components": null,
+    "duration": "24 horas",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Protege uma criatura contra dano psíquico, leitura de pensamentos, detecção de emoções, adivinhação e enfeitiçamento.",
+    "description": "Uma criatura voluntária tocada fica imune a dano psíquico, a efeitos que tentem detectar suas emoções ou ler seus pensamentos, a magias de adivinhação e à condição enfeitiçado. A proteção também frustra desejo e magias ou efeitos de poder semelhante quando usados para afetar a mente do alvo ou obter informações sobre ele.",
+    "effect_summary": "Imunidade a dano psíquico, adivinhação, leitura mental, detecção de emoções e condição enfeitiçado por 24 horas.",
+    "saving_throw": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_page": 259,
+    "tags": [
+      "proteção",
+      "mente",
+      "adivinhação"
+    ],
+    "source_ids": [
+      "phb-2014"
+    ],
+    "damage": null,
+    "attack_type": null,
+    "healing": null
+  },
+  {
+    "id": "power-word-stun",
+    "name": "Palavra de Poder: Atordoar",
+    "original_name": "Power Word Stun",
+    "level": 8,
+    "school": "Encantamento",
+    "casting_time": "1 ação",
+    "range": "18,3 m",
+    "components": [
+      "V"
+    ],
+    "material_components": null,
+    "duration": "Instantânea; o atordoamento pode persistir",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Atordoa instantaneamente uma criatura que tenha 150 PV ou menos.",
+    "description": "Você pronuncia uma palavra de poder contra uma criatura que possa ver no alcance. Se o alvo tiver 150 pontos de vida ou menos, fica atordoado. Ao final de cada um dos turnos dele, deve fazer um teste de resistência de Constituição; em um sucesso, o atordoamento termina. Se tiver mais de 150 PV, a magia não produz efeito.",
+    "effect_summary": "Atordoa um alvo com até 150 PV; teste de Constituição ao fim de cada turno para encerrar.",
+    "saving_throw": "Constituição (repetido ao final de cada turno)",
+    "conditions": [
+      "stunned"
+    ],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_page": 267,
+    "tags": [
+      "controle",
+      "atordoamento",
+      "palavra de poder"
+    ],
+    "source_ids": [
+      "phb-2014"
+    ],
+    "damage": null,
+    "attack_type": null,
+    "healing": null
+  },
+  {
+    "id": "sunburst",
+    "name": "Explosão Solar",
+    "original_name": "Sunburst",
+    "level": 8,
+    "school": "Evocação",
+    "casting_time": "1 ação",
+    "range": "45,7 m",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "material_components": "fogo e um pedaço de pedra-do-sol",
+    "duration": "Instantânea",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Libera luz solar em um raio de 18,3 m, causando 12d6 de dano radiante e podendo cegar as criaturas atingidas.",
+    "description": "Uma luz solar brilhante explode em uma esfera de 18,3 m de raio centrada em um ponto no alcance. Cada criatura na área faz um teste de resistência de Constituição, sofrendo 12d6 de dano radiante e ficando cega por 1 minuto se falhar, ou sofrendo metade do dano e não ficando cega se obtiver sucesso. Mortos-vivos e limos fazem o teste com desvantagem. Uma criatura cega por esta magia pode repetir o teste de Constituição ao final de cada turno, encerrando a cegueira em um sucesso. A magia dissipa escuridão criada por magia na área.",
+    "effect_summary": "12d6 de dano radiante em raio de 18,3 m; falha no teste também causa cegueira por 1 minuto.",
+    "saving_throw": "Constituição",
+    "conditions": [
+      "blinded"
+    ],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_page": 279,
+    "tags": [
+      "dano",
+      "radiante",
+      "luz",
+      "área"
+    ],
+    "source_ids": [
+      "phb-2014"
+    ],
+    "damage": {
+      "formula": "12d6",
+      "type": "radiante",
+      "application": "Esfera de 18,3 m de raio; teste de Constituição para metade do dano e evitar cegueira."
+    },
+    "attack_type": null,
+    "healing": null
+  },
+  {
+    "id": "telepathy",
+    "name": "Telepatia",
+    "original_name": "Telepathy",
+    "level": 8,
+    "school": "Evocação",
+    "casting_time": "1 ação",
+    "range": "Ilimitado (mesmo plano)",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "material_components": "um par de anéis de prata interligados",
+    "duration": "24 horas",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Cria um vínculo telepático de 24 horas com uma criatura familiar e voluntária em qualquer lugar do mesmo plano.",
+    "description": "Você estabelece um vínculo telepático com uma criatura voluntária que conheça, onde quer que ela esteja no mesmo plano de existência. Durante 24 horas, vocês podem compartilhar instantaneamente palavras, imagens, sons e outras mensagens sensoriais. O alvo reconhece você como a criatura com quem está se comunicando. Qualquer criatura com Inteligência 1 ou maior compreende o significado das mensagens recebidas.",
+    "effect_summary": "Comunicação telepática instantânea e bidirecional por 24 horas, sem limite de distância no mesmo plano.",
+    "saving_throw": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_page": 281,
+    "tags": [
+      "telepatia",
+      "comunicação",
+      "utilidade"
+    ],
+    "source_ids": [
+      "phb-2014"
+    ],
+    "damage": null,
+    "attack_type": null,
+    "healing": null
+  },
+  {
+    "id": "tsunami",
+    "name": "Tsunami",
+    "original_name": "Tsunami",
+    "level": 8,
+    "school": "Conjuração",
+    "casting_time": "1 minuto",
+    "range": "Visão",
+    "components": [
+      "V",
+      "S"
+    ],
+    "material_components": null,
+    "duration": "Concentração, até 6 rodadas",
+    "concentration": true,
+    "ritual": false,
+    "summary": "Ergue uma muralha colossal de água que avança, causa dano contundente e arrasta criaturas em seu caminho.",
+    "description": "Uma muralha de água surge em um ponto que você possa ver, com até 91,4 m de comprimento, 91,4 m de altura e 15,2 m de espessura. Quando aparece, cada criatura em sua área faz um teste de resistência de Força, sofrendo 6d10 de dano contundente se falhar ou metade se obtiver sucesso. No início de cada um dos seus turnos seguintes, a muralha e as criaturas dentro dela avançam 15,2 m para longe de você. Criaturas Enormes ou menores dentro da muralha ou cujo espaço ela alcance fazem teste de Força ou sofrem 5d10 de dano contundente. Ao final de cada turno, a altura da muralha diminui 15,2 m e o dano das rodadas seguintes diminui 1d10. Quando a altura chega a zero, a magia termina. Uma criatura presa pode nadar, mas precisa passar em um teste de Força (Atletismo) contra sua CD para se mover.",
+    "effect_summary": "Muralha de água de até 91,4 m × 91,4 m × 15,2 m; 6d10 inicial e até 5d10 nas rodadas seguintes.",
+    "saving_throw": "Força",
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "phb-2014",
+    "source_page": 284,
+    "tags": [
+      "água",
+      "dano",
+      "área",
+      "concentração"
+    ],
+    "source_ids": [
+      "phb-2014"
+    ],
+    "damage": {
+      "formula": "6d10 inicial; até 5d10 nas rodadas seguintes, reduzindo 1d10 por rodada",
+      "type": "contundente",
+      "application": "Testes de Força para metade do dano inicial ou evitar dano da muralha em movimento."
+    },
+    "attack_type": null,
+    "healing": null
+  },
+  {
+    "id": "abi-dalzims-horrid-wilting",
+    "name": "Murchamento Horrendo de Abi-Dalzim",
+    "original_name": "Abi-Dalzim's Horrid Wilting",
+    "level": 8,
+    "school": "Necromancia",
+    "casting_time": "1 ação",
+    "range": "45,7 m",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "material_components": "um pedaço de esponja",
+    "duration": "Instantânea",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Extrai a umidade das criaturas em um cubo de 9 m, causando 12d8 de dano necrótico.",
+    "description": "Você drena a umidade de todas as criaturas em um cubo de 9 m centrado em um ponto no alcance. Cada criatura na área faz um teste de resistência de Constituição, sofrendo 12d8 de dano necrótico se falhar ou metade se obtiver sucesso. Constructos e mortos-vivos não são afetados; plantas e elementais da água fazem o teste com desvantagem. Plantas não mágicas que não sejam criaturas, como árvores e arbustos, murcham e morrem instantaneamente.",
+    "effect_summary": "12d8 de dano necrótico em um cubo de 9 m; constructos e mortos-vivos são imunes ao efeito.",
+    "saving_throw": "Constituição",
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "xanathar-2017",
+    "source_page": 150,
+    "tags": [
+      "dano",
+      "necrótico",
+      "plantas",
+      "área"
+    ],
+    "source_ids": [
+      "xanathar-2017"
+    ],
+    "damage": {
+      "formula": "12d8",
+      "type": "necrótico",
+      "application": "Cubo de 9 m; teste de Constituição para metade do dano."
+    },
+    "attack_type": null,
+    "healing": null
+  },
+  {
+    "id": "illusory-dragon",
+    "name": "Dragão Ilusório",
+    "original_name": "Illusory Dragon",
+    "level": 8,
+    "school": "Ilusão",
+    "casting_time": "1 ação",
+    "range": "36,6 m",
+    "components": [
+      "S"
+    ],
+    "material_components": null,
+    "duration": "Concentração, até 1 minuto",
+    "concentration": true,
+    "ritual": false,
+    "summary": "Cria um dragão sombrio Enorme que pode amedrontar inimigos e expelir um sopro de energia escolhido.",
+    "description": "Você reúne sombras para criar um dragão ilusório Enorme em um espaço desocupado que possa ver no alcance. Quando surge, inimigos que o vejam fazem um teste de resistência de Sabedoria ou ficam amedrontados por 1 minuto; uma criatura amedrontada pode repetir o teste se terminar o turno sem linha de visão para o dragão. Como ação bônus, você move a ilusão até 18,3 m. Durante o movimento, pode fazê-la exalar em um cone de 18,3 m um sopro de ácido, frio, fogo, elétrico, necrótico ou veneno, escolhido ao conjurar. Cada criatura no cone faz um teste de resistência de Inteligência, sofrendo 7d6 do tipo escolhido se falhar ou metade se obtiver sucesso. A ilusão é tangível, mas ataques erram automaticamente; ela passa em todos os testes de resistência e é imune a dano e condições. Uma criatura pode usar uma ação para examiná-la com um teste de Inteligência (Investigação) contra sua CD; quem perceber a ilusão tem vantagem nos testes contra o sopro.",
+    "effect_summary": "Dragão ilusório Enorme, amedronta inimigos e sopra em cone de 18,3 m causando 7d6 de um tipo escolhido.",
+    "saving_throw": "Sabedoria (para evitar medo); Inteligência (para resistir ao sopro)",
+    "conditions": [
+      "frightened"
+    ],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "xanathar-2017",
+    "source_page": 157,
+    "tags": [
+      "ilusão",
+      "dragão",
+      "medo",
+      "dano",
+      "concentração"
+    ],
+    "source_ids": [
+      "xanathar-2017"
+    ],
+    "damage": {
+      "formula": "7d6",
+      "type": "ácido, frio, fogo, elétrico, necrótico ou veneno",
+      "application": "Cone de 18,3 m; teste de Inteligência para metade do dano."
+    },
+    "attack_type": null,
+    "healing": null
+  },
+  {
+    "id": "maddening-darkness",
+    "name": "Escuridão Enlouquecedora",
+    "original_name": "Maddening Darkness",
+    "level": 8,
+    "school": "Evocação",
+    "casting_time": "1 ação",
+    "range": "45,7 m",
+    "components": [
+      "V",
+      "M"
+    ],
+    "material_components": "uma gota de piche misturada com uma gota de mercúrio",
+    "duration": "Concentração, até 10 minutos",
+    "concentration": true,
+    "ritual": false,
+    "summary": "Preenche uma esfera de 18,3 m de raio com escuridão mágica que causa 8d8 de dano psíquico por turno.",
+    "description": "Uma escuridão mágica se espalha de um ponto no alcance, preenchendo uma esfera de 18,3 m de raio e contornando esquinas. Criaturas com visão no escuro não conseguem enxergar através dela, e luz não mágica ou criada por magias de 8º círculo ou inferior não ilumina a área. Gritos, murmúrios incoerentes e risadas enlouquecidas podem ser ouvidos dentro da esfera. Sempre que uma criatura começa seu turno na área, faz um teste de resistência de Sabedoria, sofrendo 8d8 de dano psíquico se falhar ou metade se obtiver sucesso.",
+    "effect_summary": "Esfera de escuridão mágica de 18,3 m de raio; 8d8 de dano psíquico no início do turno.",
+    "saving_throw": "Sabedoria",
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "xanathar-2017",
+    "source_page": 160,
+    "tags": [
+      "escuridão",
+      "dano psíquico",
+      "área",
+      "concentração"
+    ],
+    "source_ids": [
+      "xanathar-2017"
+    ],
+    "damage": {
+      "formula": "8d8",
+      "type": "psíquico",
+      "application": "Criaturas que começam o turno dentro da esfera fazem teste de Sabedoria para metade do dano."
+    },
+    "attack_type": null,
+    "healing": null
+  },
+  {
+    "id": "mighty-fortress",
+    "name": "Fortaleza Poderosa",
+    "original_name": "Mighty Fortress",
+    "level": 8,
+    "school": "Conjuração",
+    "casting_time": "1 minuto",
+    "range": "1,6 km",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "material_components": "um diamante no valor de pelo menos 500 PO, consumido pela magia",
+    "duration": "Instantânea; a fortaleza permanece por 7 dias",
+    "concentration": false,
+    "ritual": false,
+    "summary": "Ergue uma fortaleza de pedra completa, com torres, muralhas, torre central, banquete e cem servos invisíveis.",
+    "description": "Uma fortaleza de pedra surge em uma área quadrada de terreno de 36,6 m de lado que você veja no alcance; o local não pode conter construções. Criaturas na área são erguidas com segurança enquanto a fortaleza aparece. Quatro torres de pedra de 6,1 m de lado e 9,1 m de altura ficam nos cantos, ligadas por muralhas de 24,4 m de comprimento e 30 cm de espessura, nas quais você pode colocar até quatro portas. Dentro há uma construção central de 15,2 m de lado, com três andares e escadas, que pode ser dividida em cômodos. Você escolhe a mobília e a decoração; a fortaleza contém comida para um banquete diário para até cem pessoas e cem servos invisíveis que obedecem às criaturas designadas. Os objetos criados desaparecem se forem removidos. As seções de pedra podem ser danificadas (CA 15, 30 PV por 2,5 cm de espessura; imunidade a dano de veneno e psíquico). Após sete dias, ou quando você conjurar a magia em outro lugar, a fortaleza desmorona inofensivamente. Conjurá-la no mesmo local a cada sete dias durante um ano a torna permanente.",
+    "effect_summary": "Fortaleza de pedra com quatro torres, muralhas, construção central, comida para 100 e 100 servos invisíveis.",
+    "saving_throw": null,
+    "conditions": [],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "xanathar-2017",
+    "source_page": 161,
+    "tags": [
+      "construção",
+      "abrigo",
+      "fortificação"
+    ],
+    "source_ids": [
+      "xanathar-2017"
+    ],
+    "damage": null,
+    "attack_type": null,
+    "healing": null
+  },
+  {
+    "id": "dark-star",
+    "name": "Estrela Sombria",
+    "original_name": "Dark Star",
+    "level": 8,
+    "school": "Evocação",
+    "casting_time": "1 ação",
+    "range": "45,7 m",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "material_components": "um fragmento de ônix e uma gota do sangue do conjurador, ambos consumidos",
+    "duration": "Concentração, até 1 minuto",
+    "concentration": true,
+    "ritual": false,
+    "summary": "Cria uma esfera de escuridão e gravidade esmagadora que silencia a área e causa 8d10 de dano de força.",
+    "description": "Você cria uma esfera de até 12,2 m de raio centrada em um ponto no alcance. A área fica em escuridão mágica e sob força gravitacional esmagadora, tornando-se terreno difícil. Visão no escuro não atravessa a escuridão e luz não mágica não a ilumina. Nenhum som pode ser produzido ou atravessar a esfera; criaturas inteiramente dentro dela ficam surdas, são imunes a dano trovejante e não podem conjurar magias com componente verbal. Uma criatura que entre na área pela primeira vez em um turno ou comece o turno nela faz um teste de resistência de Constituição, sofrendo 8d10 de dano de força se falhar ou metade se obtiver sucesso. Uma criatura reduzida a 0 PV por esse dano é desintegrada, junto com seus objetos carregados, exceto itens mágicos.",
+    "effect_summary": "Esfera de até 12,2 m de raio, silêncio absoluto, terreno difícil e 8d10 de dano de força.",
+    "saving_throw": "Constituição",
+    "conditions": [
+      "deafened"
+    ],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "wildemount-2020",
+    "source_page": 186,
+    "tags": [
+      "dunamancia",
+      "gravidade",
+      "escuridão",
+      "dano",
+      "concentração"
+    ],
+    "source_ids": [
+      "wildemount-2020"
+    ],
+    "damage": {
+      "formula": "8d10",
+      "type": "força",
+      "application": "Criaturas que entram pela primeira vez no turno ou começam o turno na esfera fazem teste de Constituição para metade do dano."
+    },
+    "attack_type": null,
+    "healing": null
+  },
+  {
+    "id": "reality-break",
+    "name": "Ruptura da Realidade",
+    "original_name": "Reality Break",
+    "level": 8,
+    "school": "Conjuração",
+    "casting_time": "1 ação",
+    "range": "18,3 m",
+    "components": [
+      "V",
+      "S",
+      "M"
+    ],
+    "material_components": "um prisma de cristal",
+    "duration": "Concentração, até 1 minuto",
+    "concentration": true,
+    "ritual": false,
+    "summary": "Rasga a realidade ao redor de uma criatura, impedindo reações e provocando efeitos caóticos de planos e linhas temporais.",
+    "description": "Escolha uma criatura no alcance. Ela faz um teste de resistência de Sabedoria; se falhar, não pode realizar reações enquanto a magia durar. No início de cada turno do alvo, role 1d10 para determinar o efeito: 1–2, Visão do Reino Distante — sofre 6d12 de dano psíquico e fica atordoado até o fim do turno; 3–5, Fenda Dilacerante — faz teste de Destreza, sofrendo 8d12 de dano de força se falhar ou metade se obtiver sucesso; 6–8, Buraco de Minhoca — é teletransportado até 9,1 m para um espaço desocupado que você veja, sofre 10d12 de dano de força e cai; 9–10, Frio do Vazio Sombrio — sofre 10d12 de dano de frio e fica cego até o fim do turno. Ao final de cada turno, o alvo pode repetir o teste de Sabedoria, encerrando a magia em um sucesso.",
+    "effect_summary": "Impede reações e, a cada turno, provoca um efeito aleatório com dano, atordoamento, cegueira ou teleporte.",
+    "saving_throw": "Sabedoria (efeito inicial e para encerrar); Destreza (Fenda Dilacerante)",
+    "conditions": [
+      "stunned",
+      "caido",
+      "blinded"
+    ],
+    "upcast": null,
+    "scaling": null,
+    "source_id": "wildemount-2020",
+    "source_page": 189,
+    "tags": [
+      "dunamancia",
+      "realidade",
+      "dano",
+      "teleporte",
+      "concentração"
+    ],
+    "source_ids": [
+      "wildemount-2020"
+    ],
+    "damage": {
+      "formula": "6d12 psíquico, 8d12 força, 10d12 força ou 10d12 frio",
+      "type": "variável",
+      "application": "O efeito depende de 1d10 no início do turno do alvo; alguns efeitos exigem testes de resistência."
+    },
+    "attack_type": null,
+    "healing": null
+  }
+]
