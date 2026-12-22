@@ -96,7 +96,9 @@
     "scaling": null,
     "source_id": "phb-2014",
     "source_page": 244,
-    "tags": [],
+    "tags": [
+      "concentração"
+    ],
     "source_ids": [
       "phb-2014"
     ],
@@ -165,20 +167,19 @@
     "scaling": null,
     "source_id": "phb-2014",
     "source_page": 258,
-    "tags": [],
+    "tags": [
+      "cura"
+    ],
     "source_ids": [
       "phb-2014"
     ],
-    "damage": {
-      "formula": "Até 700 PV",
-      "type": "cura",
-      "application": "Distribuídos entre criaturas escolhidas."
-    },
+    "damage": null,
     "attack_type": null,
-    "healing": {
-      "formula": "Até 700 PV",
-      "type": "cura"
-    }
+    "healing": "Distribui até 700 PV entre as criaturas escolhidas.",
+    "conditions_removed": [
+      "blinded",
+      "deafened"
+    ]
   },
   {
     "id": "meteor-swarm",
@@ -241,31 +242,27 @@
     "description": "Uma onda de energia curativa envolve a criatura tocada, restaurando todos os seus pontos de vida. Se ela estiver enfeitiçada, amedrontada, paralisada ou atordoada, a condição termina. Se estiver caída, pode usar sua reação para se levantar. A magia não afeta mortos-vivos nem constructos.",
     "effect_summary": "Restaura todos os pontos de vida de uma criatura e encerra diversas condições debilitantes.",
     "saving_throw": null,
-    "conditions": [
-      "charmed",
-      "frightened",
-      "paralyzed",
-      "stunned",
-      "caido"
-    ],
+    "conditions": [],
     "upcast": null,
     "scaling": null,
     "source_id": "phb-2014",
     "source_page": 266,
-    "tags": [],
+    "tags": [
+      "cura"
+    ],
     "source_ids": [
       "phb-2014"
     ],
-    "damage": {
-      "formula": "Cura todos os PV",
-      "type": "cura",
-      "application": "Restaura todos os pontos de vida de uma criatura."
-    },
+    "damage": null,
     "attack_type": null,
-    "healing": {
-      "formula": "Todos os PV do alvo",
-      "type": "cura"
-    }
+    "healing": "Restaura todos os pontos de vida do alvo.",
+    "conditions_removed": [
+      "charmed",
+      "frightened",
+      "paralyzed",
+      "stunned",
+      "prone"
+    ]
   },
   {
     "id": "power-word-kill",
@@ -336,7 +333,11 @@
     "source_ids": [
       "phb-2014"
     ],
-    "damage": null,
+    "damage": {
+      "formula": "10d6 por camada",
+      "type": "variável por camada",
+      "application": "Cada camada exige teste de Destreza; na falha causa 10d6 do tipo correspondente, ou metade no sucesso. Algumas camadas também aplicam efeitos adicionais."
+    },
     "attack_type": null,
     "healing": null
   },
@@ -366,7 +367,9 @@
     "scaling": null,
     "source_id": "phb-2014",
     "source_page": 274,
-    "tags": [],
+    "tags": [
+      "concentração"
+    ],
     "source_ids": [
       "phb-2014"
     ],
@@ -401,7 +404,10 @@
     "scaling": null,
     "source_id": "phb-2014",
     "source_page": 279,
-    "tags": [],
+    "tags": [
+      "concentração",
+      "dano"
+    ],
     "source_ids": [
       "phb-2014"
     ],
@@ -471,7 +477,9 @@
     "scaling": null,
     "source_id": "phb-2014",
     "source_page": 283,
-    "tags": [],
+    "tags": [
+      "concentração"
+    ],
     "source_ids": [
       "phb-2014"
     ],
@@ -514,7 +522,7 @@
     ],
     "damage": null,
     "attack_type": null,
-    "healing": null
+    "healing": "A criatura retorna à vida com todos os PV."
   },
   {
     "id": "weird",
@@ -543,7 +551,10 @@
     "scaling": null,
     "source_id": "phb-2014",
     "source_page": 288,
-    "tags": [],
+    "tags": [
+      "concentração",
+      "dano"
+    ],
     "source_ids": [
       "phb-2014"
     ],
@@ -617,7 +628,9 @@
     "scaling": null,
     "source_id": "xanathar-2017",
     "source_page": 160,
-    "tags": [],
+    "tags": [
+      "concentração"
+    ],
     "source_ids": [
       "xanathar-2017"
     ],
@@ -651,7 +664,9 @@
     "scaling": null,
     "source_id": "xanathar-2017",
     "source_page": 160,
-    "tags": [],
+    "tags": [
+      "concentração"
+    ],
     "source_ids": [
       "xanathar-2017"
     ],
@@ -685,7 +700,9 @@
     "scaling": null,
     "source_id": "xanathar-2017",
     "source_page": 163,
-    "tags": [],
+    "tags": [
+      "dano"
+    ],
     "source_ids": [
       "xanathar-2017"
     ],
@@ -725,7 +742,8 @@
     "tags": [
       "dunamancia",
       "dano",
-      "força"
+      "força",
+      "concentração"
     ],
     "source_ids": [
       "tasha-2020"
@@ -769,7 +787,8 @@
     "tags": [
       "dunamancia",
       "gravidade",
-      "dano"
+      "dano",
+      "concentração"
     ],
     "source_ids": [
       "wildemount-2020"
